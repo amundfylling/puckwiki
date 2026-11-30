@@ -1,4 +1,5 @@
- Totalt 13 lag deltok i Lag-NM
+![](../../images/Lag_fin1.jpg)
+Totalt 13 lag deltok i Lag-NM
 2001.
 
 Finalen stod mellom Trondheim BHKs førstelag (Yngve Aasheim, Pål Bakken

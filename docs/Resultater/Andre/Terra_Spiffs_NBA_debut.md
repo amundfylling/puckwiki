@@ -31,6 +31,7 @@ De var store fryktinngytende og født med hockeybrett på beina: «SE ! De
 har på seg ordentlige hockey trøyer» «Dæven dutte, de er sikkert dritt
 bra, kom så stikker vi».
 
+![Lars E Waagard og Dr Nilsen fra Terra Spiff](../../images/T_s_l_o_.jpg)
 *Lars E Waagard og Dr Nilsen fra Terra Spiff* Frykten viste seg å være helt
 ubegrunnet. Ikke fordi de ikke var gode, bevare meg vel, men fordi vi
 ble meget godt mottatt. På innsiden av disse hockey fantomene fant vi
@@ -50,6 +51,7 @@ ingen rolle om de derre back- center greiene hadde vært lov eller ikke.
 For den saks skyld hadde det vel heller ikke spilt noen rolle om vi
 hadde våknet opp med en eller to armer. Her var det juling i vente.
 
+![Nypolerte spill på Trondheim Open](../../images/T_open97.jpg)
 *Nypolerte spill på Trondheim Open* «Hva gjør vi nå?» medlemmene i Terra Spiff satt seg
 ned og diskuterte nye taktikker for Trondheim Open. Et forslag gikk ut
 på å legge alle mann i forsvar og kontre inn mål. Vi kunne jo legge om

@@ -26,7 +26,11 @@ hadde derfor ingen soleklare forhåndsfavoritter.\
 Den lokale kjøtt-pusheren på hjørnet stilte som vanlig opp med spekemat.
 Etter behørig traktering ved langbordet ble puljespillet trukket... og
 alt lå klart for oppstart av den etter hvert litt beduggede
-turneringen... *«Åååå ungdomstid, du slette tid» (fritt etter Terje Tysland) Brett, lyskaster, høy musikk, god drikke.*
+turneringen...
+
+![«Åååå ungdomstid, du slette tid» (fritt etter Terje Tysland)](../images/Underv_1.jpg)
+*«Åååå ungdomstid, du slette tid» (fritt etter Terje Tysland) Brett, lyskaster, høy musikk, god drikke.*
+![Marius Torsvik og Sturla E Hovdal i dyp konsentrasjon.](../images/Mar_stu.jpg)
 *Marius Torsvik og Sturla E Hovdal i dyp konsentrasjon.*\
 \
 \
@@ -82,7 +86,9 @@ på hodet og se at det ikke var noen store overraskelser i innledende
 runder. Med Bertils rop til Pål og Bård om å føre slektas ære videre,
 var det klart for kvartfinaler:
 
+![Under vellystige kamprop påkalles hjelp fra de høyere makter. Fra venstre: Sturla Enge Hovdal, Reidar Sliper og Øyvind Eggen.](../images/Natas.jpg)
 *Under vellystige kamprop påkalles hjelp fra de høyere makter. Fra venstre: Sturla Enge Hovdal, Reidar Sliper og Øyvind Eggen.*
+![Noen tok det periodevis litt roligere...](../images/Gammon.jpg)
 *Noen tok det periodevis litt roligere...*
 
 **Kvartfinaler:**\
@@ -139,5 +145,7 @@ presise høyreskyffler var hovedforskjellen på de to spillerne.
 Etter finalespillet ble natta lang, det kom enda mer etnisk drikke på
 bordet, og man diskuterte og mimret til sola gikk opp og hanen galte.
 
+![Og så ble det klart: Sigbjørn Strømsnes er vinner av TBHKs veteranblot 1999. Til venstre Pål Bakken, til høyre Terje Lynnebakken, som begge applauderer i seierens øyeblikk.](../images/Finalen.jpg)
 *Og så ble det klart: Sigbjørn Strømsnes er vinner av TBHKs veteranblot 1999. Til venstre Pål Bakken, til høyre Terje Lynnebakken, som begge applauderer i seierens øyeblikk.*
+![Oi oi oi... hva skjuler det seg i de koppene? Ganske så etnisk vil jeg tro.](../images/Karsk.jpg)
 *Oi oi oi... hva skjuler det seg i de koppene? Ganske så etnisk vil jeg tro.*

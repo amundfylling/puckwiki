@@ -36,6 +36,7 @@ konjakk og sigarer til vertens spesialimporterte kaffe. Gode og mette
 satt alle på slutten av måltidet og hørte Espen deklamere kjenslevare
 dikt av Daniel Wallén.
 
+![Mye digg å velge i på matbordet denne gangen... her begynte det å bli utplukket.](../images/Bl00mat1.jpg)
 *Mye digg å velge i på matbordet denne gangen... her begynte det å bli utplukket.* ![Kveldens konfransier Pål Bakken (IL Sverre), her avbildet med Sigar og Pokal.](../images/Bl00pal1.jpg)
 *Kveldens konfransier Pål Bakken (IL Sverre), her avbildet med Sigar og Pokal.*
 
@@ -69,6 +70,7 @@ Christiansen lever i dag i beste velgående i Enebakk!\
 *Som vanlig når TBHKs storheter møtes: stor spilleglede!*
 
 
+![Som vanlig når TBHKs storheter møtes: generell fyllerør!](../images/Bl00ror1.jpg)
 *Som vanlig når TBHKs storheter møtes: generell fyllerør!*\
 \
 \
@@ -87,7 +89,11 @@ Christiansen lever i dag i beste velgående i Enebakk!\
 04. Bertil Rognes 2 - 0 - 3 7 - 13 4\
 05. Terje Lynnebakken 1 - 1 - 3 8 - 11 3\
 06. Reidar Sliper 0 - 2 - 3 6 - 11 2\
-*Vinnerlaget avbildet i fylkeskommunal gledesrus med kveldens premie: Bache Gabrielsen XO (fv. Øyvind Eggen, Jon Anders Drøpping, Bertil Rognes og Ole Frøslie).* *Mye legendari samlet på ett bord: fv. Arne Moe, Terje Lynnebakken, Yngve Aasheim, Reidar Sliper, samt tomålsscorer Øyvind Eggen (ett denne gang, ett fra før!)*
+![Vinnerlaget avbildet i fylkeskommunal gledesrus med kveldens premie: Bache Gabrielsen XO (fv. Øyvind Eggen, Jon Anders Drøpping, Bertil Rognes og Ole Frøslie).](../images/Bl00vinn.jpg)
+*Vinnerlaget avbildet i fylkeskommunal gledesrus med kveldens premie: Bache Gabrielsen XO (fv. Øyvind Eggen, Jon Anders Drøpping, Bertil Rognes og Ole Frøslie).*
+
+![Mye legendari samlet på ett bord: fv. Arne Moe, Terje Lynnebakken, Yngve Aasheim, Reidar Sliper, samt tomålsscorer Øyvind Eggen (ett denne gang, ett fra før!)](../images/Bl00bord.jpg)
+*Mye legendari samlet på ett bord: fv. Arne Moe, Terje Lynnebakken, Yngve Aasheim, Reidar Sliper, samt tomålsscorer Øyvind Eggen (ett denne gang, ett fra før!)*
 
 **Pulje Bragstad**\
 01. Espen Selbæk 5 - 0 - 0 29 - 3 10\

@@ -10,6 +10,7 @@ august/september.
 
 1.  **Pål Bakken, TBHK**
       
+    ![Hva er skilpadde?](../images/P_p_vors.jpg)
     *Hva er skilpadde?*
 
     Man kunne trukket frem flere begrunnelser for at Pål skal være med

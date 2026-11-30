@@ -1,7 +1,7 @@
 ### OSLO OPEN 2003 14.11.2003
 
 <figure>
-<img src="2003_oo-big.jpg" title="2003_oo-big.jpg" />
+<img src="../../images/2003_oo-big.jpg" title="2003_oo-big.jpg" />
 <figcaption>2003_oo-big.jpg</figcaption>
 </figure>
 
