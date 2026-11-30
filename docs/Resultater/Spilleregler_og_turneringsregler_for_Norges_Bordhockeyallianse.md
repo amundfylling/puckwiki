@@ -282,7 +282,7 @@ sesong, gitt i punktene (a) og (b):
 
   
   
-\(a\) De 4 beste WR-poengene fra NBA-turneringer og ITHF World
+(a) De 4 beste WR-poengene fra NBA-turneringer og ITHF World
 Tour-turneringer, der maksimalt 1 av turneringene kan være internasjonal
 turnering (ITHF World Tour-turnering som ikke er arrangert av NBA). Bare
 resultater fra åpne turneringer teller i mesterskapskvalifiseringen
@@ -294,17 +294,33 @@ WR-poengsummen og den tilsvarende poengsummen fra poengskalaen:
 
   
   
-{\| class="wikitable"
+**Garantisum-skala**
 
-\|+Garantisum-skala \|- \|Pl \|Poeng \|- \|1 \|600 \|- \|2 \|550 \|- \|3
-\|500 \|- \|4 \|450 \|- \|5 \|400 \|- \|6 \|350 \|- \|7 \|300 \|- \|8
-\|260 \|- \|9 \|230 \|- \|10 \|210 \|- \|11 \|200 \|- \|... \| \|- \|21
-\|100 \|- \|22 \|94 \|- \|... \| \|- \|31 \|40 \|- \|32 \|36 \|- \|...
-\| \|- \|40 \|4 \|}
+| Pl | Poeng |
+|----|----|
+| 1 | 600 |
+| 2 | 550 |
+| 3 | 500 |
+| 4 | 450 |
+| 5 | 400 |
+| 6 | 350 |
+| 7 | 300 |
+| 8 | 260 |
+| 9 | 230 |
+| 10 | 210 |
+| 11 | 200 |
+| ... |  |
+| 21 | 100 |
+| 22 | 94 |
+| ... |  |
+| 31 | 40 |
+| 32 | 36 |
+| ... |  |
+| 40 | 4 |
 
   
   
-\(b\) Rankingpoeng fra plassering i sertifiserte lokalligaer fra og
+(b) Rankingpoeng fra plassering i sertifiserte lokalligaer fra og
 med 15. august året før det aktuelle mesterskapet og fram til datoen for
 landslagsuttaket. Rankingpoengene gis etter garantipoengskalaen fra
 punkt (a) delt på 2 (spillere som ikke deltar i lokalliga får 0 poeng og
@@ -314,13 +330,29 @@ det ses bort fra utenlandske spillere):
 
   
   
-{\| class="wikitable"
+**Lokalligaranking-skala**
 
-\|+Lokalligaranking-skala \|- \|Pl \|Poeng \|- \|1 \|300 \|- \|2 \|275
-\|- \|3 \|250 \|- \|4 \|225 \|- \|5 \|200 \|- \|6 \|175 \|- \|7 \|150
-\|- \|8 \|130 \|- \|9 \|115 \|- \|10 \|105 \|- \|11 \|100 \|- \|... \|
-\|- \|21 \|50 \|- \|22 \|47 \|- \|... \| \|- \|31 \|20 \|- \|32 \|18 \|-
-\|... \| \|- \|40 \|2 \|}
+| Pl | Poeng |
+|----|----|
+| 1 | 300 |
+| 2 | 275 |
+| 3 | 250 |
+| 4 | 225 |
+| 5 | 200 |
+| 6 | 175 |
+| 7 | 150 |
+| 8 | 130 |
+| 9 | 115 |
+| 10 | 105 |
+| 11 | 100 |
+| ... |  |
+| 21 | 50 |
+| 22 | 47 |
+| ... |  |
+| 31 | 20 |
+| 32 | 18 |
+| ... |  |
+| 40 | 2 |
 
   
   
@@ -332,13 +364,13 @@ det ses bort fra utenlandske spillere):
   
 NBA-styret sertifiserer lokalligaer basert på følgende 2 kriterium:
 
-\(a\) Det må gjennomføres minst 10 godkjente runder fra 15. august og
+(a) Det må gjennomføres minst 10 godkjente runder fra 15. august og
 fram til datoen for landslagsuttak. En godkjent runde må ha minst 4
 deltakere, og bare 1 runde kan være tellende per uke. Kretsmesterskap
 kan inkluderes i en lokalliga og kan arrangeres samme uke som en ordinær
 runde.
 
-\(b\) Det kan kun sertifiseres 1 lokalliga per miljø.
+(b) Det kan kun sertifiseres 1 lokalliga per miljø.
 
 <!-- -->
 

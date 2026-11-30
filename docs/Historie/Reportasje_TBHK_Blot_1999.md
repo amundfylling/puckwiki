@@ -26,7 +26,7 @@ hadde derfor ingen soleklare forhåndsfavoritter.\
 Den lokale kjøtt-pusheren på hjørnet stilte som vanlig opp med spekemat.
 Etter behørig traktering ved langbordet ble puljespillet trukket... og
 alt lå klart for oppstart av den etter hvert litt beduggede
-turneringen... *&lt;&lt;Åååå ungdomstid, du slette tid&gt;&gt; (fritt etter Terje Tysland) Brett, lyskaster, høy musikk, god drikke.*
+turneringen... *«Åååå ungdomstid, du slette tid» (fritt etter Terje Tysland) Brett, lyskaster, høy musikk, god drikke.*
 *Marius Torsvik og Sturla E Hovdal i dyp konsentrasjon.*\
 \
 \
@@ -93,8 +93,8 @@ Jon Anders-Pål 1-6, 4-3, 5-3\
 En klassiker innen TBHK var i kampen JonA-Pål, der Pål etter en
 knallåpning, med mange sarvmål og en skamfull seierherre, måtte kaste
 inn håndkledet da Jon Anders tok fram sitt ess i ermet - senterfinten.
-Dette satte ut modne Bakken totalt og høylydte rop om at \<\<du skal
-ikke kjøre senterfinter\>\> kunne ikke forhindre at JonA avanserte. En
+Dette satte ut modne Bakken totalt og høylydte rop om at «du skal
+ikke kjøre senterfinter» kunne ikke forhindre at JonA avanserte. En
 annen overraskelse var at Terje slo ut Ole etter Oles sterke innsats i
 gruppespillet. Dette skyldes nok at unge Frøslie hadde hatt et raskt og
 fuktig møte med svigers tidligere på aftenen og var mer opptatt av gin

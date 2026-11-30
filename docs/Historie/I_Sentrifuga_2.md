@@ -5,7 +5,7 @@ meg de siste fintene han har lært seg på bordhockeybrettet, da blir en
 tobarnsmor noe betenkt. Men når samboeren min heter Egil Berg, blir jeg
 ikke overrasket, bare betenkt. Han er tross alt far til mine to barn.
 
-Dere kjenner meg kanskje aller best som \<\<dragen\>\>, men jeg er
+Dere kjenner meg kanskje aller best som «dragen», men jeg er
 egentlig en tålmodig sjel som føler at jeg ved enkelte situasjoner bare
 må få lov til å si i fra. Berg gikk glipp av de tre første årene til vår
 eldste datter da han spilte fotball i 1. div. med trening hver eneste
@@ -41,7 +41,7 @@ er det innredet med fotballdrakter, skjerf og vimpler fra hele verden. I
 det ene hjørnet er det laget en bar, og midt på gulvet står det til en
 hver tid 2 spesialbord med til sammen 4 bordhockeybrett klar til bruk.
 
-\<\<Det ble jo et lekerom\>\>, sa Berg når det var ferdig!
+«Det ble jo et lekerom», sa Berg når det var ferdig!
 
 Snart er det ny sesong har jeg hørt, i NBA eller hva det nå heter. Jeg
 skal prøve å ikke være til hinder for Berg\`s deltagelse, men

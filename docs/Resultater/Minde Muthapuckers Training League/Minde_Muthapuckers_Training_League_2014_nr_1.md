@@ -2,9 +2,8 @@
 
 **Tabell Gruppespill**
 
-|     |                                     |     |     |     |     |     |     |     |     |
-|-----|-------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Espen Eidsnes, Minde Muthapuckers   | 12  | 9   | 2   | 1   | 47  | 15  | 32  | 20  |
 | 2\. | Svein Arne Fure, Minde Muthapuckers | 12  | 7   | 2   | 3   | 30  | 14  | 16  | 16  |
 | 3\. | Vegard Flatoy, Minde Muthapuckers   | 12  | 5   | 2   | 5   | 28  | 38  | -10 | 12  |
@@ -55,9 +54,8 @@ Espen Eidsnes - Vegard Flatoy 3-0
 
 **Tabell Gruppespill runde 1**
 
-|     |                                     |     |     |     |     |     |     |     |     |
-|-----|-------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Espen Eidsnes, Minde Muthapuckers   | 4   | 3   | 1   | 0   | 13  | 2   | 11  | 7   |
 | 2\. | Svein Arne Fure, Minde Muthapuckers | 4   | 2   | 2   | 0   | 14  | 4   | 10  | 6   |
 | 3\. | Vegard Flatoy, Minde Muthapuckers   | 4   | 2   | 1   | 1   | 11  | 7   | 4   | 5   |
@@ -108,16 +106,15 @@ Morten Aarflot - Svein Arne Fure 0-1
 
 **Tabell Gruppespill runde 2**
 
-|      |                                     |     |     |     |     |     |     |     |     |
-|------|-------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl   | Navn                                | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|------|-------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\.  | Espen Eidsnes, Minde Muthapuckers   | 8   | 7   | 1   | 0   | 29  | 6   | 23  | 15  |
 | 2\.  | Svein Arne Fure, Minde Muthapuckers | 8   | 5   | 2   | 1   | 22  | 8   | 14  | 12  |
 | 3\.  | Vegard Flatoy, Minde Muthapuckers   | 8   | 3   | 2   | 3   | 19  | 22  | -3  | 8   |
 | 4\.  | Darko Mrdalj, Minde Muthapuckers    | 8   | 2   | 1   | 5   | 11  | 22  | -11 | 5   |
 | 5\.  | Morten Aarflot, Minde Muthapuckers  | 8   | 0   | 0   | 8   | 6   | 29  | -23 | 0   |
 |      |                                     |     |     |     |     |     |     |     |     |
-| '''R | esultater Gruppespill runde 3'''    |     |     |     |     |     |     |     |     |
+| **Resultater Gruppespill runde 3** |  |     |     |     |     |     |     |     |     |
 
 Espen Eidsnes - Darko Mrdalj 3-3
 

@@ -2,9 +2,8 @@
 
 **Tabell Best av 7-grunnspel**
 
-|     |                                         |     |     |     |     |     |     |     |     |
-|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                    | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Svein Olav Humberset, Stigarevolusjonen | 3   | 3   | 0   | 0   | 12  | 6   | 6   | 6   |
 | 2\. | Andreas Roren, Stigarevolusjonen        | 3   | 2   | 0   | 1   | 11  | 7   | 4   | 4   |
 | 3\. | Arne Johannes Holmin, Stigarevolusjonen | 3   | 1   | 0   | 2   | 8   | 10  | -2  | 2   |

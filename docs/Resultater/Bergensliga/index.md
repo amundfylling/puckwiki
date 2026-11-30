@@ -1720,9 +1720,10 @@ fylgjande system:
 I alt 8 spelarar har vunne Bergensligameisterskapen, med Bjorn Hagerup
 Røken som den fyrste og Espen Eidsnes som den siste:
 
-|  |  |  |  |  |  |
-|----|----|----|----|----|----|
+**Medaljestatistikk Bergensligameisterskapen**
+
 | **Sesong** | **Gull** | **Sylv** | **Bronse** | **Gyldige** | **Totalt** |
+|----|----|----|----|----|----|
 | V2018 | Espen Eidsnes | Hans Christian Lønne | Arne Johannes Holmin | 23 | 38 |
 | V2017 | Espen Eidsnes | Arne Johannes Holmin | Trond Ove Gangsøy | 13 | 22 |
 | H2016 | Espen Eidsnes | Arne Johannes Holmin | Trond Ove Gangsøy | 13 | 18 |
@@ -1757,14 +1758,13 @@ Røken som den fyrste og Espen Eidsnes som den siste:
 | <s>V2004</s> | <s>Bjorn Hagerup Roken</s> | <s>Trond Selseng</s> | <s>Ewoud van Veen</s> | <s>8</s> | <s>14</s> |
 | <s>H2003</s> | <s>Bjorn Hagerup Roken</s> | <s>Trond Selseng</s> | <s>Ewoud van Veen</s> | <s>8</s> | <s>10</s> |
 
-Medaljestatistikk Bergensligameisterskapen
-
 I medaljestatistikken for Bergensligameisterskapen er Sunnmøre sterkt
 representert:
 
-|        |                        |          |          |            |            |
-|--------|------------------------|----------|----------|------------|------------|
+**Medaljestatistikk Bergensligameisterskapen**
+
 | **Pl** | **Namn**               | **Gull** | **Sylv** | **Bronse** | **Totalt** |
+|--------|------------------------|----------|----------|------------|------------|
 | 1\.    | Arne Johannes Holmin   | 7        | 7        | 5\*        | 19\*       |
 | 2\.    | Andreas Røren          | 5        | 1        | 0          | 6          |
 | 3\.    | \| Espen Eidsnes       | 4\*      | 2        | 3          | 9\*        |
@@ -1779,8 +1779,6 @@ representert:
 | 12\.   | \| Anne Grethe Gangsøy | 0        | 0        | 2          | 2          |
 | 13\.   | Jon Andreas Hestad     | 0        | 0        | 1\*        | 1\*        |
 
-Medaljestatistikk Bergensligameisterskapen
-
 Stjerne (\*) indikerar heilsesongar, ei stjerne per pallplassering.
 
 ### Deltakarutvikling
@@ -1789,7 +1787,7 @@ Stjerne (\*) indikerar heilsesongar, ei stjerne per pallplassering.
 <img src="Bergensligaen_Deltakarar.png"
 title="&#39;&#39;Deltakarutvikling i Bergensligaen samanlikna med verdas største liga, Nevskaya Hockey League i St. Petersburg (oppdatert 2016-04-12).&quot;"
 width="1200" />
-<figcaption>''Deltakarutvikling i Bergensligaen samanlikna med verdas
+<figcaption>Deltakarutvikling i Bergensligaen samanlikna med verdas
 største liga, Nevskaya Hockey League i St. Petersburg (oppdatert
 2016-04-12)."</figcaption>
 </figure>
@@ -1804,9 +1802,10 @@ spelelokala for
 og for [KM i
 Bergen](http://ithf.info/stiga/ithf/ranking/serial.aspx?ID=220039)\]
 
-|  |  |  |
-|----|----|----|
+**Spelelokale Bergensligaen**
+
 | **Frå** | **Til** | **Lokale** |
+|----|----|----|
 | 2003.09.10 |  | Jobben til Trond Selseng sin far, Kloppedalsveien 5 |
 | 2003.09.17 | 2004.05.20 | Bjørn Hagerup sitt kollektiv, Jon Smørs Gate 9 |
 | 2004.09.01 | 2005.05.18 | Merkantilt Institutt, Torggaten 7 |
@@ -1824,19 +1823,16 @@ Bergen](http://ithf.info/stiga/ithf/ranking/serial.aspx?ID=220039)\]
 | 2017.05.20 |  | Arne Johannes Holmin sin bustad, Von der Ohes Vei 1 |
 | 2017.12.18 |  | Arne Johannes Holmin sin bustad, Von der Ohes Vei 1 |
 
-Spelelokale Bergensligaen
+**Spelelokale KM i Bergen**
 
-|            |                                            |
-|------------|--------------------------------------------|
 | **Frå**    | **Lokale**                                 |
+|------------|--------------------------------------------|
 | 2014.06.14 | Studentsenteret, ute på plassen bak bygget |
 | 2009.03.14 | Grans Villa, Jahnebakken 6                 |
 | 2008.02.02 | Grans Villa, Jahnebakken 6                 |
 | 2007.01.27 | Grans Villa, Jahnebakken 6                 |
 | 2006.02.18 | Kroepeliens Hus, Jahnebakken 8             |
 | 2005.03.12 | Merkantilt Institutt, Torggaten 7          |
-
-Spelelokale KM i Bergen
 
 ## Trond Oves Supertorsdag
 
@@ -1845,9 +1841,10 @@ den gjevaste utgåva av Bergensligaen. I motsetnad til det vanlege
 oppsettet med gruppespel og sluttspel, skal alle kampane telja på ein
 Supertorsdag, og det vert difor berre spela gruppespel.
 
-|  |  |  |  |  |  |
-|----|----|----|----|----|----|
+**Medaljestatistikk Trond Oves Supertorsdag per 2016-11-04:**
+
 | **Pl** | **Namn** | **Gull** | **Sylv** | **Bronse** | **Totalt** |
+|----|----|----|----|----|----|
 | 1\. | Arne Johannes Holmin, Stigarevolusjonen | 12 | 10 | 6 | 28 |
 | 2\. | Trond Ove Gangsøy, Bergen Bordhockey | 11 | 10 | 6 | 27 |
 | 3\. | Espen Eidsnes, Brent Plast BHK | 8 | 8 | 5 | 21 |
@@ -1860,8 +1857,6 @@ Supertorsdag, og det vert difor berre spela gruppespel.
 | 10\. | Edgars Caics, BJC Laimite | 0 | 1 | 0 | 1 |
 | 11\. | Darko Mrdalj, Minde Muthapuckers | 0 | 0 | 2 | 2 |
 | 12\. | Vegard Klippen, Jæren Bordhockey | 0 | 0 | 1 | 1 |
-
-Medaljestatistikk Trond Oves Supertorsdag per 2016-11-04:
 
 ## Resultat
 
@@ -1890,29 +1885,19 @@ title="Bergensligaen anti-Hjemåstabell 2018-19." width="1200" />
 2018-19.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [http://tablehockey.me/eng/tournament/id/2922/
-2018.10.17, Bergensliga Autumn 2019 nr 9](http://tablehockey.me/eng/tournament/id/2922/_2018.10.17,_Bergensliga_Autumn_2019_nr_9.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
-| [http://tablehockey.me/eng/tournament/id/2915/
-2018.10.10, Bergensliga Autumn 2019 nr 8](http://tablehockey.me/eng/tournament/id/2915/_2018.10.10,_Bergensliga_Autumn_2019_nr_8.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2906/
-2018.10.04, Bergensliga Autumn 2019 nr 7](http://tablehockey.me/eng/tournament/id/2906/_2018.10.04,_Bergensliga_Autumn_2019_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
-| [http://tablehockey.me/eng/tournament/id/2883/
-2018.09.19, Bergensliga Autumn 2019 nr 6](http://tablehockey.me/eng/tournament/id/2883/_2018.09.19,_Bergensliga_Autumn_2019_nr_6.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2868/
-2018.09.12, Bergensliga Autumn 2019 nr 5](http://tablehockey.me/eng/tournament/id/2868/_2018.09.12,_Bergensliga_Autumn_2019_nr_5.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 3 |
-| [http://tablehockey.me/eng/tournament/id/2857/
-2018.09.05, Bergensliga Autumn 2019 nr 4](http://tablehockey.me/eng/tournament/id/2857/_2018.09.05,_Bergensliga_Autumn_2019_nr_4.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 3 |
-| [http://tablehockey.me/eng/tournament/id/2847/
-2018.08.28, Bergensliga Autumn 2019 nr 3](http://tablehockey.me/eng/tournament/id/2847/_2018.08.28,_Bergensliga_Autumn_2019_nr_3.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 4 |
-| [http://tablehockey.me/eng/tournament/id/2836/
-2018.08.22, Bergensliga Autumn 2019 nr 2](http://tablehockey.me/eng/tournament/id/2836/_2018.08.22,_Bergensliga_Autumn_2019_nr_2.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2826/
-2018.08.15, Bergensliga Autumn 2019 nr 1](http://tablehockey.me/eng/tournament/id/2826/_2018.08.15,_Bergensliga_Autumn_2019_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
+**2018-19**
 
-2018-19
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [http://tablehockey.me/eng/tournament/id/2922/ 2018.10.17, Bergensliga Autumn 2019 nr 9](http://tablehockey.me/eng/tournament/id/2922/_2018.10.17,_Bergensliga_Autumn_2019_nr_9.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
+| [http://tablehockey.me/eng/tournament/id/2915/ 2018.10.10, Bergensliga Autumn 2019 nr 8](http://tablehockey.me/eng/tournament/id/2915/_2018.10.10,_Bergensliga_Autumn_2019_nr_8.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2906/ 2018.10.04, Bergensliga Autumn 2019 nr 7](http://tablehockey.me/eng/tournament/id/2906/_2018.10.04,_Bergensliga_Autumn_2019_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
+| [http://tablehockey.me/eng/tournament/id/2883/ 2018.09.19, Bergensliga Autumn 2019 nr 6](http://tablehockey.me/eng/tournament/id/2883/_2018.09.19,_Bergensliga_Autumn_2019_nr_6.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2868/ 2018.09.12, Bergensliga Autumn 2019 nr 5](http://tablehockey.me/eng/tournament/id/2868/_2018.09.12,_Bergensliga_Autumn_2019_nr_5.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 3 |
+| [http://tablehockey.me/eng/tournament/id/2857/ 2018.09.05, Bergensliga Autumn 2019 nr 4](http://tablehockey.me/eng/tournament/id/2857/_2018.09.05,_Bergensliga_Autumn_2019_nr_4.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 3 |
+| [http://tablehockey.me/eng/tournament/id/2847/ 2018.08.28, Bergensliga Autumn 2019 nr 3](http://tablehockey.me/eng/tournament/id/2847/_2018.08.28,_Bergensliga_Autumn_2019_nr_3.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 4 |
+| [http://tablehockey.me/eng/tournament/id/2836/ 2018.08.22, Bergensliga Autumn 2019 nr 2](http://tablehockey.me/eng/tournament/id/2836/_2018.08.22,_Bergensliga_Autumn_2019_nr_2.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2826/ 2018.08.15, Bergensliga Autumn 2019 nr 1](http://tablehockey.me/eng/tournament/id/2826/_2018.08.15,_Bergensliga_Autumn_2019_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
 
 ### 2017 - 2018
 
@@ -1931,87 +1916,48 @@ title="Bergensligaen anti-Hjemåstabell 2017-18." width="1200" />
 2017-18.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [http://tablehockey.me/eng/tournament/id/2775/
-2018.06.06, Bergensliga Autumn 2018 nr 20](http://tablehockey.me/eng/tournament/id/2775/_2018.06.06,_Bergensliga_Autumn_2018_nr_20.md) | [Darko Mrdalj](http://ithf.info/stiga/ithf/ranking/player.aspx?id=250001) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2752/
-2018.05.30, Bergensliga Autumn 2018 nr 19](http://tablehockey.me/eng/tournament/id/2752/_2018.05.30,_Bergensliga_Autumn_2018_nr_19.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2739/
-2018.05.23, Bergensliga Autumn 2018 nr 18](http://tablehockey.me/eng/tournament/id/2739/_2018.05.23,_Bergensliga_Autumn_2018_nr_18.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 4 |
-| [http://tablehockey.me/eng/tournament/id/2724/
-2018.05.15, Bergensliga Autumn 2018 nr 17](http://tablehockey.me/eng/tournament/id/2724/_2018.05.15,_Bergensliga_Autumn_2018_nr_17.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [http://tablehockey.me/eng/tournament/id/2711/
-2018.05.09, Bergensliga Autumn 2018 nr 16](http://tablehockey.me/eng/tournament/id/2711/_2018.05.09,_Bergensliga_Autumn_2018_nr_16.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2700/
-2018.05.02, Bergensliga Autumn 2018 nr 15](http://tablehockey.me/eng/tournament/id/2700/_2018.05.02,_Bergensliga_Autumn_2018_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [http://tablehockey.me/eng/tournament/id/2689/
-2018.04.25, Bergensliga Autumn 2018 nr 14](http://tablehockey.me/eng/tournament/id/2689/_2018.04.25,_Bergensliga_Autumn_2018_nr_14.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2674/
-2018.04.18, Bergensliga Autumn 2018 nr 13](http://tablehockey.me/eng/tournament/id/2674/_2018.04.18,_Bergensliga_Autumn_2018_nr_13.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2651/
-2018.04.11, Bergensliga Autumn 2018 nr 12](http://tablehockey.me/eng/tournament/id/2651/_2018.04.11,_Bergensliga_Autumn_2018_nr_12.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2635/
-2018.04.04, Bergensliga Autumn 2018 nr 11](http://tablehockey.me/eng/tournament/id/2635/_2018.04.04,_Bergensliga_Autumn_2018_nr_11.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2617/
-2018.03.21, Bergensliga Autumn 2018 nr 10](http://tablehockey.me/eng/tournament/id/2617/_2018.03.21,_Bergensliga_Autumn_2018_nr_10.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2608/
-2018.03.14, Bergensliga Autumn 2018 nr 9](http://tablehockey.me/eng/tournament/id/2608/_2018.03.14,_Bergensliga_Autumn_2018_nr_9.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2590/
-2018.03.07, Bergensliga Autumn 2018 nr 8](http://tablehockey.me/eng/tournament/id/2590/_2018.03.07,_Bergensliga_Autumn_2018_nr_8.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2576/
-2018.02.28, Bergensliga Autumn 2018 nr 7](http://tablehockey.me/eng/tournament/id/2576/_2018.02.28,_Bergensliga_Autumn_2018_nr_7.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2535/
-2018.02.14, Bergensliga Autumn 2018 nr 6](http://tablehockey.me/eng/tournament/id/2535/_2018.02.14,_Bergensliga_Autumn_2018_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2517/
-2018.02.07, Bergensliga Autumn 2018 nr 5](http://tablehockey.me/eng/tournament/id/2517/_2018.02.07,_Bergensliga_Autumn_2018_nr_5.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2499/
-2018.01.31, Bergensliga Autumn 2018 nr 4](http://tablehockey.me/eng/tournament/id/2499/_2018.01.31,_Bergensliga_Autumn_2018_nr_4.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2478/
-2018.01.24, Bergensliga Autumn 2018 nr 3](http://tablehockey.me/eng/tournament/id/2478/_2018.01.24,_Bergensliga_Autumn_2018_nr_3.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2462/
-2018.01.17, Bergensliga Autumn 2018 nr 2](http://tablehockey.me/eng/tournament/id/2462/_2018.01.17,_Bergensliga_Autumn_2018_nr_2.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2450/
-2018.01.10, Bergensliga Autumn 2018 nr 1](http://tablehockey.me/eng/tournament/id/2450/_2018.01.10,_Bergensliga_Autumn_2018_nr_1.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2406/
-2017.12.18, Bergensliga Autumn 2017 nr 18](http://tablehockey.me/eng/tournament/id/2406/_2017.12.18,_Bergensliga_Autumn_2017_nr_18.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
-| [http://tablehockey.me/eng/tournament/id/2384/
-2017.12.06, Bergensliga Autumn 2017 nr 17](http://tablehockey.me/eng/tournament/id/2384/_2017.12.06,_Bergensliga_Autumn_2017_nr_17.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| [http://tablehockey.me/eng/tournament/id/2366/
-2017.11.29, Bergensliga Autumn 2017 nr 16](http://tablehockey.me/eng/tournament/id/2366/_2017.11.29,_Bergensliga_Autumn_2017_nr_16.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2337/
-2017.11.22, Bergensliga Autumn 2017 nr 15](http://tablehockey.me/eng/tournament/id/2337/_2017.11.22,_Bergensliga_Autumn_2017_nr_15.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2317/
-2017.11.15, Bergensliga Autumn 2017 nr 14](http://tablehockey.me/eng/tournament/id/2317/_2017.11.15,_Bergensliga_Autumn_2017_nr_14.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2294/
-2017.11.08, Bergensliga Autumn 2017 nr 13](http://tablehockey.me/eng/tournament/id/2294/_2017.11.08,_Bergensliga_Autumn_2017_nr_13.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| [http://tablehockey.me/eng/tournament/id/2282/
-2017.11.01, Bergensliga Autumn 2017 nr 12](http://tablehockey.me/eng/tournament/id/2282/_2017.11.01,_Bergensliga_Autumn_2017_nr_12.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2265/
-2017.10.25, Bergensliga Autumn 2017 nr 11](http://tablehockey.me/eng/tournament/id/2265/_2017.10.25,_Bergensliga_Autumn_2017_nr_11.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2244/
-2017.10.18, Bergensliga Autumn 2017 nr 10](http://tablehockey.me/eng/tournament/id/2244/_2017.10.18,_Bergensliga_Autumn_2017_nr_10.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2232/
-2017.10.11, Bergensliga Autumn 2017 nr 9](http://tablehockey.me/eng/tournament/id/2232/_2017.10.11,_Bergensliga_Autumn_2017_nr_9.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
-| [http://tablehockey.me/eng/tournament/id/2195/
-2017.10.04, Bergensliga Autumn 2017 nr 8](http://tablehockey.me/eng/tournament/id/2195/_2017.10.04,_Bergensliga_Autumn_2017_nr_8.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
-| [http://tablehockey.me/eng/tournament/id/2213/
-2017.09.27, Bergensliga Autumn 2017 nr 7](http://tablehockey.me/eng/tournament/id/2213/_2017.09.27,_Bergensliga_Autumn_2017_nr_7.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| [http://tablehockey.me/eng/tournament/id/2184/
-2017.09.20, Bergensliga Autumn 2017 nr 6](http://tablehockey.me/eng/tournament/id/2184/_2017.09.20,_Bergensliga_Autumn_2017_nr_6.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2153/
-2017.09.13, Bergensliga Autumn 2017 nr 5](http://tablehockey.me/eng/tournament/id/2153/_2017.09.13,_Bergensliga_Autumn_2017_nr_5.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2140/
-2017.09.06, Bergensliga Autumn 2017 nr 4](http://tablehockey.me/eng/tournament/id/2140/_2017.09.06,_Bergensliga_Autumn_2017_nr_4.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
-| [http://tablehockey.me/eng/tournament/id/2130/
-2017.08.30, Bergensliga Autumn 2017 nr 3](http://tablehockey.me/eng/tournament/id/2130/_2017.08.30,_Bergensliga_Autumn_2017_nr_3.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
-| [http://tablehockey.me/eng/tournament/id/2120/
-2017.08.23, Bergensliga Autumn 2017 nr 2](http://tablehockey.me/eng/tournament/id/2120/_2017.08.23,_Bergensliga_Autumn_2017_nr_2.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| [http://tablehockey.me/eng/tournament/id/2113/
-2017.08.16, Bergensliga Autumn 2017 nr 1](http://tablehockey.me/eng/tournament/id/2113/_2017.08.16,_Bergensliga_Autumn_2017_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
+**2017-18**
 
-2017-18
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [http://tablehockey.me/eng/tournament/id/2775/ 2018.06.06, Bergensliga Autumn 2018 nr 20](http://tablehockey.me/eng/tournament/id/2775/_2018.06.06,_Bergensliga_Autumn_2018_nr_20.md) | [Darko Mrdalj](http://ithf.info/stiga/ithf/ranking/player.aspx?id=250001) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2752/ 2018.05.30, Bergensliga Autumn 2018 nr 19](http://tablehockey.me/eng/tournament/id/2752/_2018.05.30,_Bergensliga_Autumn_2018_nr_19.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2739/ 2018.05.23, Bergensliga Autumn 2018 nr 18](http://tablehockey.me/eng/tournament/id/2739/_2018.05.23,_Bergensliga_Autumn_2018_nr_18.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 4 |
+| [http://tablehockey.me/eng/tournament/id/2724/ 2018.05.15, Bergensliga Autumn 2018 nr 17](http://tablehockey.me/eng/tournament/id/2724/_2018.05.15,_Bergensliga_Autumn_2018_nr_17.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [http://tablehockey.me/eng/tournament/id/2711/ 2018.05.09, Bergensliga Autumn 2018 nr 16](http://tablehockey.me/eng/tournament/id/2711/_2018.05.09,_Bergensliga_Autumn_2018_nr_16.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2700/ 2018.05.02, Bergensliga Autumn 2018 nr 15](http://tablehockey.me/eng/tournament/id/2700/_2018.05.02,_Bergensliga_Autumn_2018_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [http://tablehockey.me/eng/tournament/id/2689/ 2018.04.25, Bergensliga Autumn 2018 nr 14](http://tablehockey.me/eng/tournament/id/2689/_2018.04.25,_Bergensliga_Autumn_2018_nr_14.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2674/ 2018.04.18, Bergensliga Autumn 2018 nr 13](http://tablehockey.me/eng/tournament/id/2674/_2018.04.18,_Bergensliga_Autumn_2018_nr_13.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2651/ 2018.04.11, Bergensliga Autumn 2018 nr 12](http://tablehockey.me/eng/tournament/id/2651/_2018.04.11,_Bergensliga_Autumn_2018_nr_12.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2635/ 2018.04.04, Bergensliga Autumn 2018 nr 11](http://tablehockey.me/eng/tournament/id/2635/_2018.04.04,_Bergensliga_Autumn_2018_nr_11.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2617/ 2018.03.21, Bergensliga Autumn 2018 nr 10](http://tablehockey.me/eng/tournament/id/2617/_2018.03.21,_Bergensliga_Autumn_2018_nr_10.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2608/ 2018.03.14, Bergensliga Autumn 2018 nr 9](http://tablehockey.me/eng/tournament/id/2608/_2018.03.14,_Bergensliga_Autumn_2018_nr_9.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2590/ 2018.03.07, Bergensliga Autumn 2018 nr 8](http://tablehockey.me/eng/tournament/id/2590/_2018.03.07,_Bergensliga_Autumn_2018_nr_8.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2576/ 2018.02.28, Bergensliga Autumn 2018 nr 7](http://tablehockey.me/eng/tournament/id/2576/_2018.02.28,_Bergensliga_Autumn_2018_nr_7.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2535/ 2018.02.14, Bergensliga Autumn 2018 nr 6](http://tablehockey.me/eng/tournament/id/2535/_2018.02.14,_Bergensliga_Autumn_2018_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2517/ 2018.02.07, Bergensliga Autumn 2018 nr 5](http://tablehockey.me/eng/tournament/id/2517/_2018.02.07,_Bergensliga_Autumn_2018_nr_5.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2499/ 2018.01.31, Bergensliga Autumn 2018 nr 4](http://tablehockey.me/eng/tournament/id/2499/_2018.01.31,_Bergensliga_Autumn_2018_nr_4.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2478/ 2018.01.24, Bergensliga Autumn 2018 nr 3](http://tablehockey.me/eng/tournament/id/2478/_2018.01.24,_Bergensliga_Autumn_2018_nr_3.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2462/ 2018.01.17, Bergensliga Autumn 2018 nr 2](http://tablehockey.me/eng/tournament/id/2462/_2018.01.17,_Bergensliga_Autumn_2018_nr_2.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2450/ 2018.01.10, Bergensliga Autumn 2018 nr 1](http://tablehockey.me/eng/tournament/id/2450/_2018.01.10,_Bergensliga_Autumn_2018_nr_1.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2406/ 2017.12.18, Bergensliga Autumn 2017 nr 18](http://tablehockey.me/eng/tournament/id/2406/_2017.12.18,_Bergensliga_Autumn_2017_nr_18.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
+| [http://tablehockey.me/eng/tournament/id/2384/ 2017.12.06, Bergensliga Autumn 2017 nr 17](http://tablehockey.me/eng/tournament/id/2384/_2017.12.06,_Bergensliga_Autumn_2017_nr_17.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| [http://tablehockey.me/eng/tournament/id/2366/ 2017.11.29, Bergensliga Autumn 2017 nr 16](http://tablehockey.me/eng/tournament/id/2366/_2017.11.29,_Bergensliga_Autumn_2017_nr_16.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2337/ 2017.11.22, Bergensliga Autumn 2017 nr 15](http://tablehockey.me/eng/tournament/id/2337/_2017.11.22,_Bergensliga_Autumn_2017_nr_15.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2317/ 2017.11.15, Bergensliga Autumn 2017 nr 14](http://tablehockey.me/eng/tournament/id/2317/_2017.11.15,_Bergensliga_Autumn_2017_nr_14.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2294/ 2017.11.08, Bergensliga Autumn 2017 nr 13](http://tablehockey.me/eng/tournament/id/2294/_2017.11.08,_Bergensliga_Autumn_2017_nr_13.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| [http://tablehockey.me/eng/tournament/id/2282/ 2017.11.01, Bergensliga Autumn 2017 nr 12](http://tablehockey.me/eng/tournament/id/2282/_2017.11.01,_Bergensliga_Autumn_2017_nr_12.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2265/ 2017.10.25, Bergensliga Autumn 2017 nr 11](http://tablehockey.me/eng/tournament/id/2265/_2017.10.25,_Bergensliga_Autumn_2017_nr_11.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2244/ 2017.10.18, Bergensliga Autumn 2017 nr 10](http://tablehockey.me/eng/tournament/id/2244/_2017.10.18,_Bergensliga_Autumn_2017_nr_10.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2232/ 2017.10.11, Bergensliga Autumn 2017 nr 9](http://tablehockey.me/eng/tournament/id/2232/_2017.10.11,_Bergensliga_Autumn_2017_nr_9.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
+| [http://tablehockey.me/eng/tournament/id/2195/ 2017.10.04, Bergensliga Autumn 2017 nr 8](http://tablehockey.me/eng/tournament/id/2195/_2017.10.04,_Bergensliga_Autumn_2017_nr_8.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
+| [http://tablehockey.me/eng/tournament/id/2213/ 2017.09.27, Bergensliga Autumn 2017 nr 7](http://tablehockey.me/eng/tournament/id/2213/_2017.09.27,_Bergensliga_Autumn_2017_nr_7.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| [http://tablehockey.me/eng/tournament/id/2184/ 2017.09.20, Bergensliga Autumn 2017 nr 6](http://tablehockey.me/eng/tournament/id/2184/_2017.09.20,_Bergensliga_Autumn_2017_nr_6.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2153/ 2017.09.13, Bergensliga Autumn 2017 nr 5](http://tablehockey.me/eng/tournament/id/2153/_2017.09.13,_Bergensliga_Autumn_2017_nr_5.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2140/ 2017.09.06, Bergensliga Autumn 2017 nr 4](http://tablehockey.me/eng/tournament/id/2140/_2017.09.06,_Bergensliga_Autumn_2017_nr_4.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
+| [http://tablehockey.me/eng/tournament/id/2130/ 2017.08.30, Bergensliga Autumn 2017 nr 3](http://tablehockey.me/eng/tournament/id/2130/_2017.08.30,_Bergensliga_Autumn_2017_nr_3.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
+| [http://tablehockey.me/eng/tournament/id/2120/ 2017.08.23, Bergensliga Autumn 2017 nr 2](http://tablehockey.me/eng/tournament/id/2120/_2017.08.23,_Bergensliga_Autumn_2017_nr_2.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| [http://tablehockey.me/eng/tournament/id/2113/ 2017.08.16, Bergensliga Autumn 2017 nr 1](http://tablehockey.me/eng/tournament/id/2113/_2017.08.16,_Bergensliga_Autumn_2017_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
 
 ### 2016 - 2017
 
@@ -2028,53 +1974,31 @@ title="Bergensligaen anti-Hjemåstabell vår 2017." width="1200" />
 2017.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [http://tablehockey.me/eng/tournament/id/2048/
-2017.06.14, Bergensliga Spring 2017 nr 21](http://tablehockey.me/eng/tournament/id/2048/_2017.06.14,_Bergensliga_Spring_2017_nr_21.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [http://tablehockey.me/eng/tournament/id/2037/
-2017.06.07, Bergensliga Spring 2017 nr 20](http://tablehockey.me/eng/tournament/id/2037/_2017.06.07,_Bergensliga_Spring_2017_nr_20.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2023/
-2017.05.31, Bergensliga Spring 2017 nr 19](http://tablehockey.me/eng/tournament/id/2023/_2017.05.31,_Bergensliga_Spring_2017_nr_19.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [http://tablehockey.me/eng/tournament/id/2012/
-2017.05.24, Bergensliga Spring 2017 nr 18](http://tablehockey.me/eng/tournament/id/2012/_2017.05.24,_Bergensliga_Spring_2017_nr_18.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
-| [http://tablehockey.me/eng/tournament/id/2005/
-2017.05.20, Bergensliga Spring 2017 nr 17](http://tablehockey.me/eng/tournament/id/2005/_2017.05.20,_Bergensliga_Spring_2017_nr_17.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
-| [http://tablehockey.me/eng/tournament/id/1984/
-2017.05.10, Bergensliga Spring 2017 nr 16](http://tablehockey.me/eng/tournament/id/1984/_2017.05.10,_Bergensliga_Spring_2017_nr_16.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 5 |
-| [http://tablehockey.me/eng/tournament/id/2006/
-2017.05.03, Bergensliga Spring 2017 nr 15](http://tablehockey.me/eng/tournament/id/2006/_2017.05.03,_Bergensliga_Spring_2017_nr_15.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
-| [2017.04.19,
-Bergensliga Spring 2017 nr 14](2017.04.19,_Bergensliga_Spring_2017_nr_14.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
-| [2017.04.05,
-Bergensliga Spring 2017 nr 13](2017.04.05,_Bergensliga_Spring_2017_nr_13.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 5 |
-| [2017.03.29,
-Bergensliga Spring 2017 nr 12](2017.03.29,_Bergensliga_Spring_2017_nr_12.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
-| [2017.03.22,
-Bergensliga Spring 2017 nr 11](2017.03.22,_Bergensliga_Spring_2017_nr_11.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
-| [2017.03.15,
-Bergensliga Spring 2017 nr 10](2017.03.15,_Bergensliga_Spring_2017_nr_10.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [2017.03.08, Bergensliga
-Spring 2017 nr 9](2017.03.08,_Bergensliga_Spring_2017_nr_9.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
-| [2017.03.01, Bergensliga
-Spring 2017 nr 8](2017.03.01,_Bergensliga_Spring_2017_nr_8.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
-| [2017.02.21, Bergensliga
-Spring 2017 nr 7](2017.02.21,_Bergensliga_Spring_2017_nr_7.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
-| [2017.02.15, Bergensliga
-Spring 2017 nr 6](2017.02.15,_Bergensliga_Spring_2017_nr_6.md) | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 8 |
-| [2017.02.08, Bergensliga
-Spring 2017 nr 5](2017.02.08,_Bergensliga_Spring_2017_nr_5.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
-| [2017.02.01, Bergensliga
-Spring 2017 nr 4](2017.02.01,_Bergensliga_Spring_2017_nr_4.md) | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 13 |
-| [2017.01.25, Bergensliga
-Spring 2017 nr 3](2017.01.25,_Bergensliga_Spring_2017_nr_3.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
-| [2017.01.18, Bergensliga
-Spring 2017 nr 2](2017.01.18,_Bergensliga_Spring_2017_nr_2.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
-| [2017.01.11, Bergensliga
-Spring 2017 nr 1](2017.01.11,_Bergensliga_Spring_2017_nr_1.md) | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 12 |
+**Vår 2017**
 
-Vår 2017
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [http://tablehockey.me/eng/tournament/id/2048/ 2017.06.14, Bergensliga Spring 2017 nr 21](http://tablehockey.me/eng/tournament/id/2048/_2017.06.14,_Bergensliga_Spring_2017_nr_21.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [http://tablehockey.me/eng/tournament/id/2037/ 2017.06.07, Bergensliga Spring 2017 nr 20](http://tablehockey.me/eng/tournament/id/2037/_2017.06.07,_Bergensliga_Spring_2017_nr_20.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2023/ 2017.05.31, Bergensliga Spring 2017 nr 19](http://tablehockey.me/eng/tournament/id/2023/_2017.05.31,_Bergensliga_Spring_2017_nr_19.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [http://tablehockey.me/eng/tournament/id/2012/ 2017.05.24, Bergensliga Spring 2017 nr 18](http://tablehockey.me/eng/tournament/id/2012/_2017.05.24,_Bergensliga_Spring_2017_nr_18.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
+| [http://tablehockey.me/eng/tournament/id/2005/ 2017.05.20, Bergensliga Spring 2017 nr 17](http://tablehockey.me/eng/tournament/id/2005/_2017.05.20,_Bergensliga_Spring_2017_nr_17.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
+| [http://tablehockey.me/eng/tournament/id/1984/ 2017.05.10, Bergensliga Spring 2017 nr 16](http://tablehockey.me/eng/tournament/id/1984/_2017.05.10,_Bergensliga_Spring_2017_nr_16.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 5 |
+| [http://tablehockey.me/eng/tournament/id/2006/ 2017.05.03, Bergensliga Spring 2017 nr 15](http://tablehockey.me/eng/tournament/id/2006/_2017.05.03,_Bergensliga_Spring_2017_nr_15.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
+| [2017.04.19, Bergensliga Spring 2017 nr 14](2017.04.19,_Bergensliga_Spring_2017_nr_14.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
+| [2017.04.05, Bergensliga Spring 2017 nr 13](2017.04.05,_Bergensliga_Spring_2017_nr_13.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 5 |
+| [2017.03.29, Bergensliga Spring 2017 nr 12](2017.03.29,_Bergensliga_Spring_2017_nr_12.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
+| [2017.03.22, Bergensliga Spring 2017 nr 11](2017.03.22,_Bergensliga_Spring_2017_nr_11.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
+| [2017.03.15, Bergensliga Spring 2017 nr 10](2017.03.15,_Bergensliga_Spring_2017_nr_10.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [2017.03.08, Bergensliga Spring 2017 nr 9](2017.03.08,_Bergensliga_Spring_2017_nr_9.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
+| [2017.03.01, Bergensliga Spring 2017 nr 8](2017.03.01,_Bergensliga_Spring_2017_nr_8.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
+| [2017.02.21, Bergensliga Spring 2017 nr 7](2017.02.21,_Bergensliga_Spring_2017_nr_7.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
+| [2017.02.15, Bergensliga Spring 2017 nr 6](2017.02.15,_Bergensliga_Spring_2017_nr_6.md) | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 8 |
+| [2017.02.08, Bergensliga Spring 2017 nr 5](2017.02.08,_Bergensliga_Spring_2017_nr_5.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
+| [2017.02.01, Bergensliga Spring 2017 nr 4](2017.02.01,_Bergensliga_Spring_2017_nr_4.md) | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 13 |
+| [2017.01.25, Bergensliga Spring 2017 nr 3](2017.01.25,_Bergensliga_Spring_2017_nr_3.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
+| [2017.01.18, Bergensliga Spring 2017 nr 2](2017.01.18,_Bergensliga_Spring_2017_nr_2.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
+| [2017.01.11, Bergensliga Spring 2017 nr 1](2017.01.11,_Bergensliga_Spring_2017_nr_1.md) | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 12 |
 
 <figure>
 <img src="BL201612_cropped.png"
@@ -2091,47 +2015,28 @@ width="1200" />
 Serbisk-nederlandsk invasjon</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2016.12.15 Bergensliga
-Autumn 2016 nr 18](2016.12.15_Bergensliga_Autumn_2016_nr_18.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
-| [2016.12.08 Bergensliga
-Autumn 2016 nr 17](2016.12.08_Bergensliga_Autumn_2016_nr_17.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
-| **[2016.12.01 Bergensliga
-Autumn 2016 nr 16](2016.12.01_Bergensliga_Autumn_2016_nr_16.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
-| [2016.11.24 Bergensliga
-Autumn 2016 nr 15](2016.11.24_Bergensliga_Autumn_2016_nr_15.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
-| [2016.11.17 Bergensliga
-Autumn 2016 nr 14](2016.11.17_Bergensliga_Autumn_2016_nr_14.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
-| [2016.11.10 Bergensliga
-Autumn 2016 nr 13](2016.11.10_Bergensliga_Autumn_2016_nr_13.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| **[2016.11.03 Bergensliga
-Autumn 2016 nr 12](2016.11.03_Bergensliga_Autumn_2016_nr_12.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
-| [2016.10.27 Bergensliga
-Autumn 2016 nr 11](2016.10.27_Bergensliga_Autumn_2016_nr_11.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
-| [2016.10.20 Bergensliga
-Autumn 2016 nr 10](2016.10.20_Bergensliga_Autumn_2016_nr_10.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| [2016.10.13 Bergensliga
-Autumn 2016 nr 9](2016.10.13_Bergensliga_Autumn_2016_nr_9.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
-| **[2016.10.06 Bergensliga
-Autumn 2016 nr 8](2016.10.06_Bergensliga_Autumn_2016_nr_8.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
-| [2016.09.29 Bergensliga
-Autumn 2016 nr 7](2016.09.29_Bergensliga_Autumn_2016_nr_7.md) | [Darko Mrdalj](http://ithf.info/stiga/ithf/ranking/player.aspx?id=250001) | 4 |
-| [2016.09.22 Bergensliga
-Autumn 2016 nr 6](2016.09.22_Bergensliga_Autumn_2016_nr_6.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 9 |
-| [2016.09.15 Bergensliga
-Autumn 2016 nr 5](2016.09.15_Bergensliga_Autumn_2016_nr_5.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 7 |
-| [2016.09.08, Bergensliga
-Autumn 2016 nr 4](2016.09.08,_Bergensliga_Autumn_2016_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 8 |
-| **[2016.09.01, Bergensliga
-Autumn 2016 nr 3](2016.09.01,_Bergensliga_Autumn_2016_nr_3.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
-| [2016.08.25, Bergensliga
-Autumn 2016 nr 2](2016.08.25,_Bergensliga_Autumn_2016_nr_2.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| [2016.08.17, Bergensliga
-Autumn 2016 nr 1](2016.08.17,_Bergensliga_Autumn_2016_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
+**Haust 2016**
 
-Haust 2016
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2016.12.15 Bergensliga Autumn 2016 nr 18](2016.12.15_Bergensliga_Autumn_2016_nr_18.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
+| [2016.12.08 Bergensliga Autumn 2016 nr 17](2016.12.08_Bergensliga_Autumn_2016_nr_17.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
+| **[2016.12.01 Bergensliga Autumn 2016 nr 16](2016.12.01_Bergensliga_Autumn_2016_nr_16.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
+| [2016.11.24 Bergensliga Autumn 2016 nr 15](2016.11.24_Bergensliga_Autumn_2016_nr_15.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
+| [2016.11.17 Bergensliga Autumn 2016 nr 14](2016.11.17_Bergensliga_Autumn_2016_nr_14.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 5 |
+| [2016.11.10 Bergensliga Autumn 2016 nr 13](2016.11.10_Bergensliga_Autumn_2016_nr_13.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| **[2016.11.03 Bergensliga Autumn 2016 nr 12](2016.11.03_Bergensliga_Autumn_2016_nr_12.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
+| [2016.10.27 Bergensliga Autumn 2016 nr 11](2016.10.27_Bergensliga_Autumn_2016_nr_11.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
+| [2016.10.20 Bergensliga Autumn 2016 nr 10](2016.10.20_Bergensliga_Autumn_2016_nr_10.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| [2016.10.13 Bergensliga Autumn 2016 nr 9](2016.10.13_Bergensliga_Autumn_2016_nr_9.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
+| **[2016.10.06 Bergensliga Autumn 2016 nr 8](2016.10.06_Bergensliga_Autumn_2016_nr_8.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
+| [2016.09.29 Bergensliga Autumn 2016 nr 7](2016.09.29_Bergensliga_Autumn_2016_nr_7.md) | [Darko Mrdalj](http://ithf.info/stiga/ithf/ranking/player.aspx?id=250001) | 4 |
+| [2016.09.22 Bergensliga Autumn 2016 nr 6](2016.09.22_Bergensliga_Autumn_2016_nr_6.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 9 |
+| [2016.09.15 Bergensliga Autumn 2016 nr 5](2016.09.15_Bergensliga_Autumn_2016_nr_5.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 7 |
+| [2016.09.08, Bergensliga Autumn 2016 nr 4](2016.09.08,_Bergensliga_Autumn_2016_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 8 |
+| **[2016.09.01, Bergensliga Autumn 2016 nr 3](2016.09.01,_Bergensliga_Autumn_2016_nr_3.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
+| [2016.08.25, Bergensliga Autumn 2016 nr 2](2016.08.25,_Bergensliga_Autumn_2016_nr_2.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| [2016.08.17, Bergensliga Autumn 2016 nr 1](2016.08.17,_Bergensliga_Autumn_2016_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 4 |
 
 ### 2015 - 2016
 
@@ -2141,55 +2046,32 @@ width="1200" />
 <figcaption><em>Bergensligaen vår 2016. Tjossa!</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2016.06.09 Bergensliga
-Spring 2016 nr 22](2016.06.09_Bergensliga_Spring_2016_nr_22.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| **[2016.06.02 Bergensliga
-Spring 2016 nr 21](2016.06.02_Bergensliga_Spring_2016_nr_21.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| [2016.05.26 Bergensliga
-Spring 2016 nr 20](2016.05.26_Bergensliga_Spring_2016_nr_20.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [2016.05.19 Bergensliga
-Spring 2016 nr 19](2016.05.19_Bergensliga_Spring_2016_nr_19.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 5 |
-| [2016.05.12 Bergensliga
-Spring 2016 nr 18](2016.05.12_Bergensliga_Spring_2016_nr_18.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| [2016.05.04 Bergensliga
-Spring 2016 nr 17](2016.05.04_Bergensliga_Spring_2016_nr_17.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
-| [2016.04.28 Bergensliga
-Spring 2016 nr 16](2016.04.28_Bergensliga_Spring_2016_nr_16.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [2016.04.21 Bergensliga
-Spring 2016 nr 15](2016.04.21_Bergensliga_Spring_2016_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 8 |
-| [2016.04.14 Bergensliga
-Spring 2016 nr 14](2016.04.14_Bergensliga_Spring_2016_nr_14.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 10 |
-| **[2016.04.07 Bergensliga
-Spring 2016 nr 13](2016.04.07_Bergensliga_Spring_2016_nr_13.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| [2016.03.31 Bergensliga
-Spring 2016 nr 12](2016.03.31_Bergensliga_Spring_2016_nr_12.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 10 |
-| [2016.03.17 Bergensliga
-Spring 2016 nr 11](2016.03.17_Bergensliga_Spring_2016_nr_11.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| [2016.03.10 Bergensliga
-Spring 2016 nr 10](2016.03.10_Bergensliga_Spring_2016_nr_10.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
-| **[2016.03.03 Bergensliga
-Spring 2016 nr 9](2016.03.03_Bergensliga_Spring_2016_nr_9.md)** | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
-| [2016.02.25 Bergensliga
-Spring 2016 nr 8](2016.02.25_Bergensliga_Spring_2016_nr_8.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
-| [2016.02.18 Bergensliga
-Spring 2016 nr 7](2016.02.18_Bergensliga_Spring_2016_nr_7.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 5 |
-| [2016.02.11 Bergensliga
-Spring 2016 nr 6](2016.02.11_Bergensliga_Spring_2016_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 9 |
-| **[2016.02.04 Bergensliga
-Spring 2016 nr 5](2016.02.04_Bergensliga_Spring_2016_nr_5.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
-| [2016.01.28 Bergensliga
-Spring 2016 nr 4](2016.01.28_Bergensliga_Spring_2016_nr_4.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
-| [2016.01.21, Bergensliga
-Spring 2016 nr 3](2016.01.21,_Bergensliga_Spring_2016_nr_3.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 7 |
-| [2016.01.14, Bergensliga
-Spring 2016 nr 2](2016.01.14,_Bergensliga_Spring_2016_nr_2.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 10 |
-| [2016.01.06, Bergensliga
-Spring 2016 nr 1](2016.01.06,_Bergensliga_Spring_2016_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
+**Vår 2016**
 
-Vår 2016
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2016.06.09 Bergensliga Spring 2016 nr 22](2016.06.09_Bergensliga_Spring_2016_nr_22.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| **[2016.06.02 Bergensliga Spring 2016 nr 21](2016.06.02_Bergensliga_Spring_2016_nr_21.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| [2016.05.26 Bergensliga Spring 2016 nr 20](2016.05.26_Bergensliga_Spring_2016_nr_20.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [2016.05.19 Bergensliga Spring 2016 nr 19](2016.05.19_Bergensliga_Spring_2016_nr_19.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 5 |
+| [2016.05.12 Bergensliga Spring 2016 nr 18](2016.05.12_Bergensliga_Spring_2016_nr_18.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| [2016.05.04 Bergensliga Spring 2016 nr 17](2016.05.04_Bergensliga_Spring_2016_nr_17.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
+| [2016.04.28 Bergensliga Spring 2016 nr 16](2016.04.28_Bergensliga_Spring_2016_nr_16.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [2016.04.21 Bergensliga Spring 2016 nr 15](2016.04.21_Bergensliga_Spring_2016_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 8 |
+| [2016.04.14 Bergensliga Spring 2016 nr 14](2016.04.14_Bergensliga_Spring_2016_nr_14.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 10 |
+| **[2016.04.07 Bergensliga Spring 2016 nr 13](2016.04.07_Bergensliga_Spring_2016_nr_13.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| [2016.03.31 Bergensliga Spring 2016 nr 12](2016.03.31_Bergensliga_Spring_2016_nr_12.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 10 |
+| [2016.03.17 Bergensliga Spring 2016 nr 11](2016.03.17_Bergensliga_Spring_2016_nr_11.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| [2016.03.10 Bergensliga Spring 2016 nr 10](2016.03.10_Bergensliga_Spring_2016_nr_10.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
+| **[2016.03.03 Bergensliga Spring 2016 nr 9](2016.03.03_Bergensliga_Spring_2016_nr_9.md)** | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
+| [2016.02.25 Bergensliga Spring 2016 nr 8](2016.02.25_Bergensliga_Spring_2016_nr_8.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
+| [2016.02.18 Bergensliga Spring 2016 nr 7](2016.02.18_Bergensliga_Spring_2016_nr_7.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 5 |
+| [2016.02.11 Bergensliga Spring 2016 nr 6](2016.02.11_Bergensliga_Spring_2016_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 9 |
+| **[2016.02.04 Bergensliga Spring 2016 nr 5](2016.02.04_Bergensliga_Spring_2016_nr_5.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
+| [2016.01.28 Bergensliga Spring 2016 nr 4](2016.01.28_Bergensliga_Spring_2016_nr_4.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
+| [2016.01.21, Bergensliga Spring 2016 nr 3](2016.01.21,_Bergensliga_Spring_2016_nr_3.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 7 |
+| [2016.01.14, Bergensliga Spring 2016 nr 2](2016.01.14,_Bergensliga_Spring_2016_nr_2.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 10 |
+| [2016.01.06, Bergensliga Spring 2016 nr 1](2016.01.06,_Bergensliga_Spring_2016_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
 
 <figure>
 <img src="BL201512_cropped.png"
@@ -2199,47 +2081,28 @@ width="1200" />
 (Tvedtet)</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2015.12.17,
-Bergensliga Autumn 2015 nr 18](2015.12.17,_Bergensliga_Autumn_2015_nr_18.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
-| [2015.12.10,
-Bergensliga Autumn 2015 nr 17](2015.12.10,_Bergensliga_Autumn_2015_nr_17.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 9 |
-| **[2015.12.03,
-Bergensliga Autumn 2015 nr 16](2015.12.03,_Bergensliga_Autumn_2015_nr_16.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
-| [2015.11.26,
-Bergensliga Autumn 2015 nr 15](2015.11.26,_Bergensliga_Autumn_2015_nr_15.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
-| [2015.11.19,
-Bergensliga Autumn 2015 nr 14](2015.11.19,_Bergensliga_Autumn_2015_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
-| [2015.11.12,
-Bergensliga Autumn 2015 nr 13](2015.11.12,_Bergensliga_Autumn_2015_nr_13.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 9 |
-| **[2015.11.05,
-Bergensliga Autumn 2015 nr 12](2015.11.05,_Bergensliga_Autumn_2015_nr_12.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
-| [2015.10.29,
-Bergensliga Autumn 2015 nr 11](2015.10.29,_Bergensliga_Autumn_2015_nr_11.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
-| [2015.10.22,
-Bergensliga Autumn 2015 nr 10](2015.10.22,_Bergensliga_Autumn_2015_nr_10.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
-| [2015.10.15, Bergensliga
-Autumn 2015 nr 9](2015.10.15,_Bergensliga_Autumn_2015_nr_9.md) | [Svein Arne Fure](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657436) | 4 |
-| [2015.10.08, Bergensliga
-Autumn 2015 nr 8](2015.10.08,_Bergensliga_Autumn_2015_nr_8.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
-| **[2015.10.01, Bergensliga
-Autumn 2015 nr 7](2015.10.01,_Bergensliga_Autumn_2015_nr_7.md)** | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
-| [2015.09.24, Bergensliga
-Autumn 2015 nr 6](2015.09.24,_Bergensliga_Autumn_2015_nr_6.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
-| [2015.09.17, Bergensliga
-Autumn 2015 nr 5](2015.09.17,_Bergensliga_Autumn_2015_nr_5.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 10 |
-| [2015.09.10, Bergensliga
-Autumn 2015 nr 4](2015.09.10,_Bergensliga_Autumn_2015_nr_4.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
-| **[2015.09.03, Bergensliga
-Autumn 2015 nr 3](2015.09.03,_Bergensliga_Autumn_2015_nr_3.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| [2015.08.27, Bergensliga
-Autumn 2015 nr 2](2015.08.27,_Bergensliga_Autumn_2015_nr_2.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
-| [2015.08.20, Bergensliga
-Autumn 2015 nr 1](2015.08.20,_Bergensliga_Autumn_2015_nr_1.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 9 |
+**Haust 2015**
 
-Haust 2015
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2015.12.17, Bergensliga Autumn 2015 nr 18](2015.12.17,_Bergensliga_Autumn_2015_nr_18.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
+| [2015.12.10, Bergensliga Autumn 2015 nr 17](2015.12.10,_Bergensliga_Autumn_2015_nr_17.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 9 |
+| **[2015.12.03, Bergensliga Autumn 2015 nr 16](2015.12.03,_Bergensliga_Autumn_2015_nr_16.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
+| [2015.11.26, Bergensliga Autumn 2015 nr 15](2015.11.26,_Bergensliga_Autumn_2015_nr_15.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
+| [2015.11.19, Bergensliga Autumn 2015 nr 14](2015.11.19,_Bergensliga_Autumn_2015_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
+| [2015.11.12, Bergensliga Autumn 2015 nr 13](2015.11.12,_Bergensliga_Autumn_2015_nr_13.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 9 |
+| **[2015.11.05, Bergensliga Autumn 2015 nr 12](2015.11.05,_Bergensliga_Autumn_2015_nr_12.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
+| [2015.10.29, Bergensliga Autumn 2015 nr 11](2015.10.29,_Bergensliga_Autumn_2015_nr_11.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
+| [2015.10.22, Bergensliga Autumn 2015 nr 10](2015.10.22,_Bergensliga_Autumn_2015_nr_10.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
+| [2015.10.15, Bergensliga Autumn 2015 nr 9](2015.10.15,_Bergensliga_Autumn_2015_nr_9.md) | [Svein Arne Fure](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657436) | 4 |
+| [2015.10.08, Bergensliga Autumn 2015 nr 8](2015.10.08,_Bergensliga_Autumn_2015_nr_8.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
+| **[2015.10.01, Bergensliga Autumn 2015 nr 7](2015.10.01,_Bergensliga_Autumn_2015_nr_7.md)** | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
+| [2015.09.24, Bergensliga Autumn 2015 nr 6](2015.09.24,_Bergensliga_Autumn_2015_nr_6.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
+| [2015.09.17, Bergensliga Autumn 2015 nr 5](2015.09.17,_Bergensliga_Autumn_2015_nr_5.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 10 |
+| [2015.09.10, Bergensliga Autumn 2015 nr 4](2015.09.10,_Bergensliga_Autumn_2015_nr_4.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
+| **[2015.09.03, Bergensliga Autumn 2015 nr 3](2015.09.03,_Bergensliga_Autumn_2015_nr_3.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| [2015.08.27, Bergensliga Autumn 2015 nr 2](2015.08.27,_Bergensliga_Autumn_2015_nr_2.md) | [Trond Ove Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
+| [2015.08.20, Bergensliga Autumn 2015 nr 1](2015.08.20,_Bergensliga_Autumn_2015_nr_1.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 9 |
 
 ### 2014 - 2015
 
@@ -2247,113 +2110,70 @@ Haust 2015
 <img src="BL201506_cropped.png"
 title="&#39;&#39;Bergensligaen vår 2015. &quot;Back in the game&quot;&quot;"
 width="1200" />
-<figcaption>''Bergensligaen vår 2015. "Back in the game""</figcaption>
+<figcaption>Bergensligaen vår 2015. "Back in the game"</figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2015.06.11,
-Bergensliga Spring 2015 nr 22](2015.06.11,_Bergensliga_Spring_2015_nr_22.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094)\] | 9 |
-| **[2015.06.04,
-Bergensliga Spring 2015 nr 21](2015.06.04,_Bergensliga_Spring_2015_nr_21.md)** | [Svein Arne Fure](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657436)\] | 10 |
-| [2015.05.28,
-Bergensliga Spring 2015 nr 20](2015.05.28,_Bergensliga_Spring_2015_nr_20.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858)\] | 5 |
-| [2015.05.21,
-Bergensliga Spring 2015 nr 19](2015.05.21,_Bergensliga_Spring_2015_nr_19.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001)\]\] | 11 |
-| [2015.05.13,
-Bergensliga Spring 2015 nr 18](2015.05.13,_Bergensliga_Spring_2015_nr_18.md) | [Darko Mrdalj](http://ithf.info/stiga/ithf/ranking/player.aspx?id=250001)\]\] | 3 |
-| **[2015.05.07,
-Bergensliga Spring 2015 nr 17](2015.05.07,_Bergensliga_Spring_2015_nr_17.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135)\] | 10 |
-| [2015.04.30,
-Bergensliga Spring 2015 nr 16](2015.04.30,_Bergensliga_Spring_2015_nr_16.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
-| [2015.04.23,
-Bergensliga Spring 2015 nr 15](2015.04.23,_Bergensliga_Spring_2015_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
-| [2015.04.16,
-Bergensliga Spring 2015 nr 14](2015.04.16,_Bergensliga_Spring_2015_nr_14.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 9 |
-| [2015.04.09,
-Bergensliga Spring 2015 nr 13](2015.04.09,_Bergensliga_Spring_2015_nr_13.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 13 |
-| [2015.03.26,
-Bergensliga Spring 2015 nr 12](2015.03.26,_Bergensliga_Spring_2015_nr_12.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 11 |
-| [2015.03.19,
-Bergensliga Spring 2015 nr 11](2015.03.19,_Bergensliga_Spring_2015_nr_11.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 12 |
-| [2015.03.12,
-Bergensliga Spring 2015 nr 10](2015.03.12,_Bergensliga_Spring_2015_nr_10.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
-| **[2015.03.05, Bergensliga
-Spring 2015 nr 9](2015.03.05,_Bergensliga_Spring_2015_nr_9.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 7 |
-| [2015.02.26, Bergensliga
-Spring 2015 nr 8](2015.02.26,_Bergensliga_Spring_2015_nr_8.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
-| [2015.02.19, Bergensliga
-Spring 2015 nr 7](2015.02.19,_Bergensliga_Spring_2015_nr_7.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
-| [2015.02.12, Bergensliga
-Spring 2015 nr 6](2015.02.12,_Bergensliga_Spring_2015_nr_6.md) | [Vegard Flatøy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 10 |
-| **[2015.02.05, Bergensliga
-Spring 2015 nr 5](2015.02.05,_Bergensliga_Spring_2015_nr_5.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
-| [2015.01.29, Bergensliga
-Spring 2015 nr 4](2015.01.29,_Bergensliga_Spring_2015_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| [2015.01.22, Bergensliga
-Spring 2015 nr 3](2015.01.22,_Bergensliga_Spring_2015_nr_3.md) | [Vegard Flatøy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 12 |
-| [2015.01.15, Bergensliga
-Spring 2015 nr 2](2015.01.15,_Bergensliga_Spring_2015_nr_2.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 10 |
-| [2015.01.08, Bergensliga
-Spring 2015 nr 1](2015.01.08,_Bergensliga_Spring_2015_nr_1.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
+**Vår 2015**
 
-Vår 2015
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2015.06.11, Bergensliga Spring 2015 nr 22](2015.06.11,_Bergensliga_Spring_2015_nr_22.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094)\] | 9 |
+| **[2015.06.04, Bergensliga Spring 2015 nr 21](2015.06.04,_Bergensliga_Spring_2015_nr_21.md)** | [Svein Arne Fure](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657436)\] | 10 |
+| [2015.05.28, Bergensliga Spring 2015 nr 20](2015.05.28,_Bergensliga_Spring_2015_nr_20.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858)\] | 5 |
+| [2015.05.21, Bergensliga Spring 2015 nr 19](2015.05.21,_Bergensliga_Spring_2015_nr_19.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001)\]\] | 11 |
+| [2015.05.13, Bergensliga Spring 2015 nr 18](2015.05.13,_Bergensliga_Spring_2015_nr_18.md) | [Darko Mrdalj](http://ithf.info/stiga/ithf/ranking/player.aspx?id=250001)\]\] | 3 |
+| **[2015.05.07, Bergensliga Spring 2015 nr 17](2015.05.07,_Bergensliga_Spring_2015_nr_17.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135)\] | 10 |
+| [2015.04.30, Bergensliga Spring 2015 nr 16](2015.04.30,_Bergensliga_Spring_2015_nr_16.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+| [2015.04.23, Bergensliga Spring 2015 nr 15](2015.04.23,_Bergensliga_Spring_2015_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
+| [2015.04.16, Bergensliga Spring 2015 nr 14](2015.04.16,_Bergensliga_Spring_2015_nr_14.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 9 |
+| [2015.04.09, Bergensliga Spring 2015 nr 13](2015.04.09,_Bergensliga_Spring_2015_nr_13.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 13 |
+| [2015.03.26, Bergensliga Spring 2015 nr 12](2015.03.26,_Bergensliga_Spring_2015_nr_12.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 11 |
+| [2015.03.19, Bergensliga Spring 2015 nr 11](2015.03.19,_Bergensliga_Spring_2015_nr_11.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 12 |
+| [2015.03.12, Bergensliga Spring 2015 nr 10](2015.03.12,_Bergensliga_Spring_2015_nr_10.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 9 |
+| **[2015.03.05, Bergensliga Spring 2015 nr 9](2015.03.05,_Bergensliga_Spring_2015_nr_9.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 7 |
+| [2015.02.26, Bergensliga Spring 2015 nr 8](2015.02.26,_Bergensliga_Spring_2015_nr_8.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
+| [2015.02.19, Bergensliga Spring 2015 nr 7](2015.02.19,_Bergensliga_Spring_2015_nr_7.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
+| [2015.02.12, Bergensliga Spring 2015 nr 6](2015.02.12,_Bergensliga_Spring_2015_nr_6.md) | [Vegard Flatøy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 10 |
+| **[2015.02.05, Bergensliga Spring 2015 nr 5](2015.02.05,_Bergensliga_Spring_2015_nr_5.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
+| [2015.01.29, Bergensliga Spring 2015 nr 4](2015.01.29,_Bergensliga_Spring_2015_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| [2015.01.22, Bergensliga Spring 2015 nr 3](2015.01.22,_Bergensliga_Spring_2015_nr_3.md) | [Vegard Flatøy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 12 |
+| [2015.01.15, Bergensliga Spring 2015 nr 2](2015.01.15,_Bergensliga_Spring_2015_nr_2.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 10 |
+| [2015.01.08, Bergensliga Spring 2015 nr 1](2015.01.08,_Bergensliga_Spring_2015_nr_1.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
 
 <figure>
 <img src="BL201412_cropped.png"
 title="&#39;&#39;Bergensligaen haust 2014. For fyrste gong sidan våren 2010 vart Holmin vippa ned frå topp-to, då ein hardtsatsande Eidsnes med ei sers god periode i oktober (3 fyrste-, 1 andre- og 1 tredjeplass) kapra sylvet og var nær å ta att den enorme forspranget Lønne skaffa seg etter 12(!)&quot;"
 width="1200" />
-<figcaption>''Bergensligaen haust 2014. For fyrste gong sidan våren 2010
+<figcaption>Bergensligaen haust 2014. For fyrste gong sidan våren 2010
 vart Holmin vippa ned frå topp-to, då ein hardtsatsande Eidsnes med ei
 sers god periode i oktober (3 fyrste-, 1 andre- og 1 tredjeplass) kapra
 sylvet og var nær å ta att den enorme forspranget Lønne skaffa seg etter
 12(!)"</figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2014.12.18,
-Bergensliga Autumn 2014 nr 18](2014.12.18,_Bergensliga_Autumn_2014_nr_18.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 10 |
-| [2014.12.11,
-Bergensliga Autumn 2014 nr 17](2014.12.11,_Bergensliga_Autumn_2014_nr_17.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 13 |
-| **[2014.12.04,
-Bergensliga Autumn 2014 nr 16](2014.12.04,_Bergensliga_Autumn_2014_nr_16.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
-| [2014.11.27,
-Bergensliga Autumn 2014 nr 15](2014.11.27,_Bergensliga_Autumn_2014_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
-| [2014.11.20,
-Bergensliga Autumn 2014 nr 14](2014.11.20,_Bergensliga_Autumn_2014_nr_14.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 13 |
-| [2014.11.13,
-Bergensliga Autumn 2014 nr 13](2014.11.13,_Bergensliga_Autumn_2014_nr_13.md) | [Svein Arne Fure](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657436) | 13 |
-| **[2014.11.06,
-Bergensliga Autumn 2014 nr 12](2014.11.06,_Bergensliga_Autumn_2014_nr_12.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
-| [2014.10.30,
-Bergensliga Autumn 2014 nr 11](2014.10.30,_Bergensliga_Autumn_2014_nr_11.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
-| [2014.10.23,
-Bergensliga Autumn 2014 nr 10](2014.10.23,_Bergensliga_Autumn_2014_nr_10.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 11 |
-| [2014.10.16, Bergensliga
-Autumn 2014 nr 9](2014.10.16,_Bergensliga_Autumn_2014_nr_9.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 12 |
-| [2014.10.09, Bergensliga
-Autumn 2014 nr 8](2014.10.09,_Bergensliga_Autumn_2014_nr_8.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 10 |
-| **[2014.10.02, Bergensliga
-Autumn 2014 nr 7](2014.10.02,_Bergensliga_Autumn_2014_nr_7.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 10 |
-| [2014.09.25, Bergensliga
-Autumn 2014 nr 6](2014.09.25,_Bergensliga_Autumn_2014_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
-| [2014.09.18, Bergensliga
-Autumn 2014 nr 5](2014.09.18,_Bergensliga_Autumn_2014_nr_5.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 7 |
-| [2014.09.11, Bergensliga
-Autumn 2014 nr 4](2014.09.11,_Bergensliga_Autumn_2014_nr_4.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 11 |
-| [2014.09.06,
-Bergen Championships Autumn 2014 Students](../Bergen Championships/2014.09.06,_Bergen_Championships_Autumn_2014_Students.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 14 |
-| **[2014.09.04, Bergensliga
-Autumn 2014 nr 3](2014.09.04,_Bergensliga_Autumn_2014_nr_3.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| [2014.08.28, Bergensliga
-Autumn 2014 nr 2](2014.08.28,_Bergensliga_Autumn_2014_nr_2.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 16 |
-| [2014.08.21, Bergensliga
-Autumn 2014 nr 1](2014.08.21,_Bergensliga_Autumn_2014_nr_1.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
+**Haust 2014**
 
-Haust 2014
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2014.12.18, Bergensliga Autumn 2014 nr 18](2014.12.18,_Bergensliga_Autumn_2014_nr_18.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 10 |
+| [2014.12.11, Bergensliga Autumn 2014 nr 17](2014.12.11,_Bergensliga_Autumn_2014_nr_17.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 13 |
+| **[2014.12.04, Bergensliga Autumn 2014 nr 16](2014.12.04,_Bergensliga_Autumn_2014_nr_16.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
+| [2014.11.27, Bergensliga Autumn 2014 nr 15](2014.11.27,_Bergensliga_Autumn_2014_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
+| [2014.11.20, Bergensliga Autumn 2014 nr 14](2014.11.20,_Bergensliga_Autumn_2014_nr_14.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 13 |
+| [2014.11.13, Bergensliga Autumn 2014 nr 13](2014.11.13,_Bergensliga_Autumn_2014_nr_13.md) | [Svein Arne Fure](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657436) | 13 |
+| **[2014.11.06, Bergensliga Autumn 2014 nr 12](2014.11.06,_Bergensliga_Autumn_2014_nr_12.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
+| [2014.10.30, Bergensliga Autumn 2014 nr 11](2014.10.30,_Bergensliga_Autumn_2014_nr_11.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
+| [2014.10.23, Bergensliga Autumn 2014 nr 10](2014.10.23,_Bergensliga_Autumn_2014_nr_10.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 11 |
+| [2014.10.16, Bergensliga Autumn 2014 nr 9](2014.10.16,_Bergensliga_Autumn_2014_nr_9.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 12 |
+| [2014.10.09, Bergensliga Autumn 2014 nr 8](2014.10.09,_Bergensliga_Autumn_2014_nr_8.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 10 |
+| **[2014.10.02, Bergensliga Autumn 2014 nr 7](2014.10.02,_Bergensliga_Autumn_2014_nr_7.md)** | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 10 |
+| [2014.09.25, Bergensliga Autumn 2014 nr 6](2014.09.25,_Bergensliga_Autumn_2014_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
+| [2014.09.18, Bergensliga Autumn 2014 nr 5](2014.09.18,_Bergensliga_Autumn_2014_nr_5.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 7 |
+| [2014.09.11, Bergensliga Autumn 2014 nr 4](2014.09.11,_Bergensliga_Autumn_2014_nr_4.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 11 |
+| [2014.09.06, Bergen Championships Autumn 2014 Students](../Bergen Championships/2014.09.06,_Bergen_Championships_Autumn_2014_Students.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 14 |
+| **[2014.09.04, Bergensliga Autumn 2014 nr 3](2014.09.04,_Bergensliga_Autumn_2014_nr_3.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| [2014.08.28, Bergensliga Autumn 2014 nr 2](2014.08.28,_Bergensliga_Autumn_2014_nr_2.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 16 |
+| [2014.08.21, Bergensliga Autumn 2014 nr 1](2014.08.21,_Bergensliga_Autumn_2014_nr_1.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
 
 ### 2013 - 2014
 
@@ -2363,56 +2183,33 @@ width="1200" />
 <figcaption><em>Bergensligaen vår 2014</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2014.06.32, KM Bergen 2014](../KM Bergen/2014.06.32,_KM_Bergen_2014.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 7 |
-| [2014.06.12,
-Bergensliga Spring 2014 nr 22](2014.06.12,_Bergensliga_Spring_2014_nr_22.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
-| **[2014.06.05,
-Bergensliga Spring 2014 nr 21](2014.06.05,_Bergensliga_Spring_2014_nr_21.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 7 |
-| [2014.05.28,
-Bergensliga Spring 2014 nr 20](2014.05.28,_Bergensliga_Spring_2014_nr_20.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
-| [2014.05.22,
-Bergensliga Spring 2014 nr 19](2014.05.22,_Bergensliga_Spring_2014_nr_19.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 16 |
-| [2014.05.15,
-Bergensliga Spring 2014 nr 18](2014.05.15,_Bergensliga_Spring_2014_nr_18.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
-| [2014.05.08,
-Bergensliga Spring 2014 nr 17](2014.05.08,_Bergensliga_Spring_2014_nr_17.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 12 |
-| **[2014.04.30,
-Bergensliga Spring 2014 nr 16](2014.04.30,_Bergensliga_Spring_2014_nr_16.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 13 |
-| [2014.04.24,
-Bergensliga Spring 2014 nr 15](2014.04.24,_Bergensliga_Spring_2014_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
-| [2014.04.10,
-Bergensliga Spring 2014 nr 14](2014.04.10,_Bergensliga_Spring_2014_nr_14.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 12 |
-| **[2014.04.03,
-Bergensliga Spring 2014 nr 13](2014.04.03,_Bergensliga_Spring_2014_nr_13.md)** | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 14 |
-| [2014.03.27,
-Bergensliga Spring 2014 nr 12](2014.03.27,_Bergensliga_Spring_2014_nr_12.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
-| [2014.03.20,
-Bergensliga Spring 2014 nr 11](2014.03.20,_Bergensliga_Spring_2014_nr_11.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
-| [2014.03.13,
-Bergensliga Spring 2014 nr 10](2014.03.13,_Bergensliga_Spring_2014_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
-| **[2014.03.06, Bergensliga
-Spring 2014 nr 9](2014.03.06,_Bergensliga_Spring_2014_nr_9.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 17 |
-| [2014.02.27, Bergensliga
-Spring 2014 nr 8](2014.02.27,_Bergensliga_Spring_2014_nr_8.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 13 |
-| [2014.02.20, Bergensliga
-Spring 2014 nr 7](2014.02.20,_Bergensliga_Spring_2014_nr_7.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 13 |
-| [2014.02.13, Bergensliga
-Spring 2014 nr 6](2014.02.13,_Bergensliga_Spring_2014_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| **[2014.02.06, Bergensliga
-Spring 2014 nr 5](2014.02.06,_Bergensliga_Spring_2014_nr_5.md)** | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 12 |
-| [2014.01.30, Bergensliga
-Spring 2014 nr 4](2014.01.30,_Bergensliga_Spring_2014_nr_4.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 9 |
-| [2014.01.23, Bergensliga
-Spring 2014 nr 3](2014.01.23,_Bergensliga_Spring_2014_nr_3.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 14 |
-| [2014.01.16, Bergensliga
-Spring 2014 nr 2](2014.01.16,_Bergensliga_Spring_2014_nr_2.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
-| [2014.01.09, Bergensliga
-Spring 2014 nr 1](2014.01.09,_Bergensliga_Spring_2014_nr_1.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
+**Vår 2014**
 
-Vår 2014
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2014.06.32, KM Bergen 2014](../KM Bergen/2014.06.32,_KM_Bergen_2014.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 7 |
+| [2014.06.12, Bergensliga Spring 2014 nr 22](2014.06.12,_Bergensliga_Spring_2014_nr_22.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
+| **[2014.06.05, Bergensliga Spring 2014 nr 21](2014.06.05,_Bergensliga_Spring_2014_nr_21.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 7 |
+| [2014.05.28, Bergensliga Spring 2014 nr 20](2014.05.28,_Bergensliga_Spring_2014_nr_20.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
+| [2014.05.22, Bergensliga Spring 2014 nr 19](2014.05.22,_Bergensliga_Spring_2014_nr_19.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 16 |
+| [2014.05.15, Bergensliga Spring 2014 nr 18](2014.05.15,_Bergensliga_Spring_2014_nr_18.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
+| [2014.05.08, Bergensliga Spring 2014 nr 17](2014.05.08,_Bergensliga_Spring_2014_nr_17.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 12 |
+| **[2014.04.30, Bergensliga Spring 2014 nr 16](2014.04.30,_Bergensliga_Spring_2014_nr_16.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 13 |
+| [2014.04.24, Bergensliga Spring 2014 nr 15](2014.04.24,_Bergensliga_Spring_2014_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
+| [2014.04.10, Bergensliga Spring 2014 nr 14](2014.04.10,_Bergensliga_Spring_2014_nr_14.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 12 |
+| **[2014.04.03, Bergensliga Spring 2014 nr 13](2014.04.03,_Bergensliga_Spring_2014_nr_13.md)** | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 14 |
+| [2014.03.27, Bergensliga Spring 2014 nr 12](2014.03.27,_Bergensliga_Spring_2014_nr_12.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
+| [2014.03.20, Bergensliga Spring 2014 nr 11](2014.03.20,_Bergensliga_Spring_2014_nr_11.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
+| [2014.03.13, Bergensliga Spring 2014 nr 10](2014.03.13,_Bergensliga_Spring_2014_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
+| **[2014.03.06, Bergensliga Spring 2014 nr 9](2014.03.06,_Bergensliga_Spring_2014_nr_9.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 17 |
+| [2014.02.27, Bergensliga Spring 2014 nr 8](2014.02.27,_Bergensliga_Spring_2014_nr_8.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 13 |
+| [2014.02.20, Bergensliga Spring 2014 nr 7](2014.02.20,_Bergensliga_Spring_2014_nr_7.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 13 |
+| [2014.02.13, Bergensliga Spring 2014 nr 6](2014.02.13,_Bergensliga_Spring_2014_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| **[2014.02.06, Bergensliga Spring 2014 nr 5](2014.02.06,_Bergensliga_Spring_2014_nr_5.md)** | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 12 |
+| [2014.01.30, Bergensliga Spring 2014 nr 4](2014.01.30,_Bergensliga_Spring_2014_nr_4.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 9 |
+| [2014.01.23, Bergensliga Spring 2014 nr 3](2014.01.23,_Bergensliga_Spring_2014_nr_3.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 14 |
+| [2014.01.16, Bergensliga Spring 2014 nr 2](2014.01.16,_Bergensliga_Spring_2014_nr_2.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
+| [2014.01.09, Bergensliga Spring 2014 nr 1](2014.01.09,_Bergensliga_Spring_2014_nr_1.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
 
 <figure>
 <img src="BL201312_cropped.png" title="Bergensligaen haust 2013"
@@ -2420,49 +2217,29 @@ width="1200" />
 <figcaption><em>Bergensligaen haust 2013</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2013.12.19,
-Bergensliga Autumn 2013 nr 19](2013.12.19,_Bergensliga_Autumn_2013_nr_19.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 14 |
-| [2013.12.12,
-Bergensliga Autumn 2013 nr 18](2013.12.12,_Bergensliga_Autumn_2013_nr_18.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
-| **[2013.12.05,
-Bergensliga Autumn 2013 nr 17](2013.12.05,_Bergensliga_Autumn_2013_nr_17.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| [2013.11.28,
-Bergensliga Autumn 2013 nr 16](2013.11.28,_Bergensliga_Autumn_2013_nr_16.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| [2013.11.21,
-Bergensliga Autumn 2013 nr 15](2013.11.21,_Bergensliga_Autumn_2013_nr_15.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
-| [2013.11.14,
-Bergensliga Autumn 2013 nr 14](2013.11.14,_Bergensliga_Autumn_2013_nr_14.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
-| **[2013.11.07,
-Bergensliga Autumn 2013 nr 13](2013.11.07,_Bergensliga_Autumn_2013_nr_13.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 12 |
-| [2013.10.31,
-Bergensliga Autumn 2013 nr 12](2013.10.31,_Bergensliga_Autumn_2013_nr_12.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
-| [2013.10.24,
-Bergensliga Autumn 2013 nr 11](2013.10.24,_Bergensliga_Autumn_2013_nr_11.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 13 |
-| [2013.10.17,
-Bergensliga Autumn 2013 nr 10](2013.10.17,_Bergensliga_Autumn_2013_nr_10.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 10 |
-| [2013.10.10, Bergensliga
-Autumn 2013 nr 9](2013.10.10,_Bergensliga_Autumn_2013_nr_9.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 18 |
-| **[2013.10.03, Bergensliga
-Autumn 2013 nr 8](2013.10.03,_Bergensliga_Autumn_2013_nr_8.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
-| [2013.09.26, Bergensliga
-Autumn 2013 nr 7](2013.09.26,_Bergensliga_Autumn_2013_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
-| [2013.09.19, Bergensliga
-Autumn 2013 nr 6](2013.09.19,_Bergensliga_Autumn_2013_nr_6.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 13 |
-| [2013.09.12, Bergensliga
-Autumn 2013 nr 5](2013.09.12,_Bergensliga_Autumn_2013_nr_5.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 14 |
-| **[2013.09.05, Bergensliga
-Autumn 2013 nr 4](2013.09.05,_Bergensliga_Autumn_2013_nr_4.md)** | [Atis Silis](http://ithf.info/stiga/ithf/ranking/player.aspx?id=200250) | 22 |
-| [2013.08.29, Bergensliga
-Autumn 2013 nr 3](2013.08.29,_Bergensliga_Autumn_2013_nr_3.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
-| [2013.08.22, Bergensliga
-Autumn 2013 nr 2](2013.08.22,_Bergensliga_Autumn_2013_nr_2.md) | [Svein Arne Fure](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657436) | 14 |
-| [2013.08.15, Bergensliga
-Autumn 2013 nr 1](2013.08.15,_Bergensliga_Autumn_2013_nr_1.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
+**Haust 2013**
 
-Haust 2013
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2013.12.19, Bergensliga Autumn 2013 nr 19](2013.12.19,_Bergensliga_Autumn_2013_nr_19.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 14 |
+| [2013.12.12, Bergensliga Autumn 2013 nr 18](2013.12.12,_Bergensliga_Autumn_2013_nr_18.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
+| **[2013.12.05, Bergensliga Autumn 2013 nr 17](2013.12.05,_Bergensliga_Autumn_2013_nr_17.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| [2013.11.28, Bergensliga Autumn 2013 nr 16](2013.11.28,_Bergensliga_Autumn_2013_nr_16.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| [2013.11.21, Bergensliga Autumn 2013 nr 15](2013.11.21,_Bergensliga_Autumn_2013_nr_15.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
+| [2013.11.14, Bergensliga Autumn 2013 nr 14](2013.11.14,_Bergensliga_Autumn_2013_nr_14.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
+| **[2013.11.07, Bergensliga Autumn 2013 nr 13](2013.11.07,_Bergensliga_Autumn_2013_nr_13.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 12 |
+| [2013.10.31, Bergensliga Autumn 2013 nr 12](2013.10.31,_Bergensliga_Autumn_2013_nr_12.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 11 |
+| [2013.10.24, Bergensliga Autumn 2013 nr 11](2013.10.24,_Bergensliga_Autumn_2013_nr_11.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 13 |
+| [2013.10.17, Bergensliga Autumn 2013 nr 10](2013.10.17,_Bergensliga_Autumn_2013_nr_10.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 10 |
+| [2013.10.10, Bergensliga Autumn 2013 nr 9](2013.10.10,_Bergensliga_Autumn_2013_nr_9.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 18 |
+| **[2013.10.03, Bergensliga Autumn 2013 nr 8](2013.10.03,_Bergensliga_Autumn_2013_nr_8.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
+| [2013.09.26, Bergensliga Autumn 2013 nr 7](2013.09.26,_Bergensliga_Autumn_2013_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
+| [2013.09.19, Bergensliga Autumn 2013 nr 6](2013.09.19,_Bergensliga_Autumn_2013_nr_6.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 13 |
+| [2013.09.12, Bergensliga Autumn 2013 nr 5](2013.09.12,_Bergensliga_Autumn_2013_nr_5.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 14 |
+| **[2013.09.05, Bergensliga Autumn 2013 nr 4](2013.09.05,_Bergensliga_Autumn_2013_nr_4.md)** | [Atis Silis](http://ithf.info/stiga/ithf/ranking/player.aspx?id=200250) | 22 |
+| [2013.08.29, Bergensliga Autumn 2013 nr 3](2013.08.29,_Bergensliga_Autumn_2013_nr_3.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
+| [2013.08.22, Bergensliga Autumn 2013 nr 2](2013.08.22,_Bergensliga_Autumn_2013_nr_2.md) | [Svein Arne Fure](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657436) | 14 |
+| [2013.08.15, Bergensliga Autumn 2013 nr 1](2013.08.15,_Bergensliga_Autumn_2013_nr_1.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
 
 ### 2012 - 2013
 
@@ -2472,55 +2249,32 @@ width="1200" />
 <figcaption><em>Bergensligaen vår 2013</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2013.06.13,
-Bergensliga Spring 2013 nr 22](2013.06.13,_Bergensliga_Spring_2013_nr_22.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 14 |
-| **[2013.06.06,
-Bergensliga Spring 2013 nr 21](2013.06.06,_Bergensliga_Spring_2013_nr_21.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 8 |
-| [2013.05.30,
-Bergensliga Spring 2013 nr 20](2013.05.30,_Bergensliga_Spring_2013_nr_20.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| [2013.05.23,
-Bergensliga Spring 2013 nr 19](2013.05.23,_Bergensliga_Spring_2013_nr_19.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 11 |
-| [2013.05.16,
-Bergensliga Spring 2013 nr 18](2013.05.16,_Bergensliga_Spring_2013_nr_18.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 12 |
-| [2013.05.08,
-Bergensliga Spring 2013 nr 17](2013.05.08,_Bergensliga_Spring_2013_nr_17.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| **[2013.05.02,
-Bergensliga Spring 2013 nr 16](2013.05.02,_Bergensliga_Spring_2013_nr_16.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
-| [2013.04.25,
-Bergensliga Spring 2013 nr 15](2013.04.25,_Bergensliga_Spring_2013_nr_15.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 13 |
-| [2013.04.18,
-Bergensliga Spring 2013 nr 14](2013.04.18,_Bergensliga_Spring_2013_nr_14.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 14 |
-| [2013.04.11,
-Bergensliga Spring 2013 nr 13](2013.04.11,_Bergensliga_Spring_2013_nr_13.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 17 |
-| **[2013.04.04,
-Bergensliga Spring 2013 nr 12](2013.04.04,_Bergensliga_Spring_2013_nr_12.md)** | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 14 |
-| [2013.03.21,
-Bergensliga Spring 2013 nr 11](2013.03.21,_Bergensliga_Spring_2013_nr_11.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| [2013.03.14,
-Bergensliga Spring 2013 nr 10](2013.03.14,_Bergensliga_Spring_2013_nr_10.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
-| **[2013.03.07, Bergensliga
-Spring 2013 nr 9](2013.03.07,_Bergensliga_Spring_2013_nr_9.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 15 |
-| [2013.02.28, Bergensliga
-Spring 2013 nr 8](2013.02.28,_Bergensliga_Spring_2013_nr_8.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
-| [2013.02.21, Bergensliga
-Spring 2013 nr 7](2013.02.21,_Bergensliga_Spring_2013_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 20 |
-| [2013.02.14, Bergensliga
-Spring 2013 nr 6](2013.02.14,_Bergensliga_Spring_2013_nr_6.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 15 |
-| **[2013.02.07, Bergensliga
-Spring 2013 nr 5](2013.02.07,_Bergensliga_Spring_2013_nr_5.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 15 |
-| [2013.01.31, Bergensliga
-Spring 2013 nr 4](2013.01.31,_Bergensliga_Spring_2013_nr_4.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 13 |
-| [2013.01.24, Bergensliga
-Spring 2013 nr 3](2013.01.24,_Bergensliga_Spring_2013_nr_3.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 13 |
-| [2013.01.17, Bergensliga
-Spring 2013 nr 2](2013.01.17,_Bergensliga_Spring_2013_nr_2.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 13 |
-| [2013.01.10, Bergensliga
-Spring 2013 nr 1](2013.01.10,_Bergensliga_Spring_2013_nr_1.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 12 |
+**Vår 2013**
 
-Vår 2013
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2013.06.13, Bergensliga Spring 2013 nr 22](2013.06.13,_Bergensliga_Spring_2013_nr_22.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 14 |
+| **[2013.06.06, Bergensliga Spring 2013 nr 21](2013.06.06,_Bergensliga_Spring_2013_nr_21.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 8 |
+| [2013.05.30, Bergensliga Spring 2013 nr 20](2013.05.30,_Bergensliga_Spring_2013_nr_20.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| [2013.05.23, Bergensliga Spring 2013 nr 19](2013.05.23,_Bergensliga_Spring_2013_nr_19.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 11 |
+| [2013.05.16, Bergensliga Spring 2013 nr 18](2013.05.16,_Bergensliga_Spring_2013_nr_18.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 12 |
+| [2013.05.08, Bergensliga Spring 2013 nr 17](2013.05.08,_Bergensliga_Spring_2013_nr_17.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| **[2013.05.02, Bergensliga Spring 2013 nr 16](2013.05.02,_Bergensliga_Spring_2013_nr_16.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
+| [2013.04.25, Bergensliga Spring 2013 nr 15](2013.04.25,_Bergensliga_Spring_2013_nr_15.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 13 |
+| [2013.04.18, Bergensliga Spring 2013 nr 14](2013.04.18,_Bergensliga_Spring_2013_nr_14.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 14 |
+| [2013.04.11, Bergensliga Spring 2013 nr 13](2013.04.11,_Bergensliga_Spring_2013_nr_13.md) | [Vegard Flatoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=654237) | 17 |
+| **[2013.04.04, Bergensliga Spring 2013 nr 12](2013.04.04,_Bergensliga_Spring_2013_nr_12.md)** | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 14 |
+| [2013.03.21, Bergensliga Spring 2013 nr 11](2013.03.21,_Bergensliga_Spring_2013_nr_11.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| [2013.03.14, Bergensliga Spring 2013 nr 10](2013.03.14,_Bergensliga_Spring_2013_nr_10.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
+| **[2013.03.07, Bergensliga Spring 2013 nr 9](2013.03.07,_Bergensliga_Spring_2013_nr_9.md)** | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 15 |
+| [2013.02.28, Bergensliga Spring 2013 nr 8](2013.02.28,_Bergensliga_Spring_2013_nr_8.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
+| [2013.02.21, Bergensliga Spring 2013 nr 7](2013.02.21,_Bergensliga_Spring_2013_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 20 |
+| [2013.02.14, Bergensliga Spring 2013 nr 6](2013.02.14,_Bergensliga_Spring_2013_nr_6.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 15 |
+| **[2013.02.07, Bergensliga Spring 2013 nr 5](2013.02.07,_Bergensliga_Spring_2013_nr_5.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 15 |
+| [2013.01.31, Bergensliga Spring 2013 nr 4](2013.01.31,_Bergensliga_Spring_2013_nr_4.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 13 |
+| [2013.01.24, Bergensliga Spring 2013 nr 3](2013.01.24,_Bergensliga_Spring_2013_nr_3.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 13 |
+| [2013.01.17, Bergensliga Spring 2013 nr 2](2013.01.17,_Bergensliga_Spring_2013_nr_2.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 13 |
+| [2013.01.10, Bergensliga Spring 2013 nr 1](2013.01.10,_Bergensliga_Spring_2013_nr_1.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 12 |
 
 <figure>
 <img src="BL201212_cropped.png" title="Bergensligaen haust 2012"
@@ -2528,49 +2282,29 @@ width="1200" />
 <figcaption><em>Bergensligaen haust 2012</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2012.12.13,
-Bergensliga Autumn 2012 nr 18](2012.12.13,_Bergensliga_Autumn_2012_nr_18.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 13 |
-| [2012.12.08,
-Bergen Championships Autumn 2012 Students](../Bergen Championships/2012.12.08,_Bergen_Championships_Autumn_2012_Students.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
-| **[2012.12.06,
-Bergensliga Autumn 2012 nr 17](2012.12.06,_Bergensliga_Autumn_2012_nr_17.md)** | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 14 |
-| [2012.11.29,
-Bergensliga Autumn 2012 nr 16](2012.11.29,_Bergensliga_Autumn_2012_nr_16.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 14 |
-| [2012.11.22,
-Bergensliga Autumn 2012 nr 15](2012.11.22,_Bergensliga_Autumn_2012_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
-| [2012.11.15,
-Bergensliga Autumn 2012 nr 14](2012.11.15,_Bergensliga_Autumn_2012_nr_14.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 15 |
-| [2012.11.08,
-Bergensliga Autumn 2012 nr 13](2012.11.08,_Bergensliga_Autumn_2012_nr_13.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 12 |
-| **[2012.11.01,
-Bergensliga Autumn 2012 nr 12](2012.11.01,_Bergensliga_Autumn_2012_nr_12.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
-| [2012.10.25,
-Bergensliga Autumn 2012 nr 11](2012.10.25,_Bergensliga_Autumn_2012_nr_11.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
-| [2012.10.18,
-Bergensliga Autumn 2012 nr 10](2012.10.18,_Bergensliga_Autumn_2012_nr_10.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 13 |
-| [2012.10.11, Bergensliga
-Autumn 2012 nr 9](2012.10.11,_Bergensliga_Autumn_2012_nr_9.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 21 |
-| **[2012.10.04, Bergensliga
-Autumn 2012 nr 8](2012.10.04,_Bergensliga_Autumn_2012_nr_8.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 22 |
-| [2012.09.27, Bergensliga
-Autumn 2012 nr 7](2012.09.27,_Bergensliga_Autumn_2012_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 17 |
-| [2012.09.20, Bergensliga
-Autumn 2012 nr 6](2012.09.20,_Bergensliga_Autumn_2012_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
-| [2012.09.13, Bergensliga
-Autumn 2012 nr 5](2012.09.13,_Bergensliga_Autumn_2012_nr_5.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| **[2012.09.06, Bergensliga
-Autumn 2012 nr 4](2012.09.06,_Bergensliga_Autumn_2012_nr_4.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 17 |
-| [2012.08.30, Bergensliga
-Autumn 2012 nr 3](2012.08.30,_Bergensliga_Autumn_2012_nr_3.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 15 |
-| [2012.08.23, Bergensliga
-Autumn 2012 nr 2](2012.08.23,_Bergensliga_Autumn_2012_nr_2.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 18 |
-| [2012.08.16, Bergensliga
-Autumn 2012 nr 1](2012.08.16,_Bergensliga_Autumn_2012_nr_1.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+**Haust 2012**
 
-Haust 2012
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2012.12.13, Bergensliga Autumn 2012 nr 18](2012.12.13,_Bergensliga_Autumn_2012_nr_18.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 13 |
+| [2012.12.08, Bergen Championships Autumn 2012 Students](../Bergen Championships/2012.12.08,_Bergen_Championships_Autumn_2012_Students.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
+| **[2012.12.06, Bergensliga Autumn 2012 nr 17](2012.12.06,_Bergensliga_Autumn_2012_nr_17.md)** | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 14 |
+| [2012.11.29, Bergensliga Autumn 2012 nr 16](2012.11.29,_Bergensliga_Autumn_2012_nr_16.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 14 |
+| [2012.11.22, Bergensliga Autumn 2012 nr 15](2012.11.22,_Bergensliga_Autumn_2012_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
+| [2012.11.15, Bergensliga Autumn 2012 nr 14](2012.11.15,_Bergensliga_Autumn_2012_nr_14.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 15 |
+| [2012.11.08, Bergensliga Autumn 2012 nr 13](2012.11.08,_Bergensliga_Autumn_2012_nr_13.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 12 |
+| **[2012.11.01, Bergensliga Autumn 2012 nr 12](2012.11.01,_Bergensliga_Autumn_2012_nr_12.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
+| [2012.10.25, Bergensliga Autumn 2012 nr 11](2012.10.25,_Bergensliga_Autumn_2012_nr_11.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
+| [2012.10.18, Bergensliga Autumn 2012 nr 10](2012.10.18,_Bergensliga_Autumn_2012_nr_10.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 13 |
+| [2012.10.11, Bergensliga Autumn 2012 nr 9](2012.10.11,_Bergensliga_Autumn_2012_nr_9.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 21 |
+| **[2012.10.04, Bergensliga Autumn 2012 nr 8](2012.10.04,_Bergensliga_Autumn_2012_nr_8.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 22 |
+| [2012.09.27, Bergensliga Autumn 2012 nr 7](2012.09.27,_Bergensliga_Autumn_2012_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 17 |
+| [2012.09.20, Bergensliga Autumn 2012 nr 6](2012.09.20,_Bergensliga_Autumn_2012_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
+| [2012.09.13, Bergensliga Autumn 2012 nr 5](2012.09.13,_Bergensliga_Autumn_2012_nr_5.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| **[2012.09.06, Bergensliga Autumn 2012 nr 4](2012.09.06,_Bergensliga_Autumn_2012_nr_4.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 17 |
+| [2012.08.30, Bergensliga Autumn 2012 nr 3](2012.08.30,_Bergensliga_Autumn_2012_nr_3.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 15 |
+| [2012.08.23, Bergensliga Autumn 2012 nr 2](2012.08.23,_Bergensliga_Autumn_2012_nr_2.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 18 |
+| [2012.08.16, Bergensliga Autumn 2012 nr 1](2012.08.16,_Bergensliga_Autumn_2012_nr_1.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
 
 ### 2011 - 2012
 
@@ -2580,57 +2314,33 @@ width="1200" />
 <figcaption><em>Bergensligaen vår 2012</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| **[2012.06.07,
-Bergensliga Spring 2012 nr 22](2012.06.07,_Bergensliga_Spring_2012_nr_22.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 14 |
-| [2012.05.31,
-Bergensliga Spring 2012 nr 21](2012.05.31,_Bergensliga_Spring_2012_nr_21.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
-| [2012.05.24,
-Bergensliga Spring 2012 nr 20](2012.05.24,_Bergensliga_Spring_2012_nr_20.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
-| [2012.05.18,
-Bergensliga Spring 2012 nr 19](2012.05.18,_Bergensliga_Spring_2012_nr_19.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
-| [2012.05.10,
-Bergensliga Spring 2012 nr 18](2012.05.10,_Bergensliga_Spring_2012_nr_18.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| **[2012.05.03,
-Bergensliga Spring 2012 nr 17](2012.05.03,_Bergensliga_Spring_2012_nr_17.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 13 |
-| [2012.04.26,
-Bergensliga Spring 2012 nr 16](2012.04.26,_Bergensliga_Spring_2012_nr_16.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
-| [2012.04.19,
-Bergensliga Spring 2012 nr 15](2012.04.19,_Bergensliga_Spring_2012_nr_15.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
-| **[2012.04.12,
-Bergensliga Spring 2012 nr 14](2012.04.12,_Bergensliga_Spring_2012_nr_14.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
-| [2012.03.29,
-Bergensliga Spring 2012 nr 13](2012.03.29,_Bergensliga_Spring_2012_nr_13.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 10 |
-| [2012.03.22,
-Bergensliga Spring 2012 nr 12](2012.03.22,_Bergensliga_Spring_2012_nr_12.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 16 |
-| [2012.03.17,
-Bergen Championships Spring 2012 Students](../Bergen Championships/2012.03.17,_Bergen_Championships_Spring_2012_Students.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 13 |
-| [2012.03.15,
-Bergensliga Spring 2012 nr 11](2012.03.15,_Bergensliga_Spring_2012_nr_11.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 12 |
-| [2012.03.08,
-Bergensliga Spring 2012 nr 10](2012.03.08,_Bergensliga_Spring_2012_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 14 |
-| **[2012.03.01, Bergensliga
-Spring 2012 nr 9](2012.03.01,_Bergensliga_Spring_2012_nr_9.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
-| [2012.02.23, Bergensliga
-Spring 2012 nr 8](2012.02.23,_Bergensliga_Spring_2012_nr_8.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
-| [2012.02.16, Bergensliga
-Spring 2012 nr 7](2012.02.16,_Bergensliga_Spring_2012_nr_7.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 13 |
-| [2012.02.09, Bergensliga
-Spring 2012 nr 6](2012.02.09,_Bergensliga_Spring_2012_nr_6.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
-| **[2012.02.02, Bergensliga
-Spring 2012 nr 5](2012.02.02,_Bergensliga_Spring_2012_nr_5.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 13 |
-| [2012.01.26, Bergensliga
-Spring 2012 nr 4](2012.01.26,_Bergensliga_Spring_2012_nr_4.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
-| [2012.01.19, Bergensliga
-Spring 2012 nr 3](2012.01.19,_Bergensliga_Spring_2012_nr_3.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 14 |
-| [2012.01.12, Bergensliga
-Spring 2012 nr 2](2012.01.12,_Bergensliga_Spring_2012_nr_2.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 13 |
-| [2012.01.05, Bergensliga
-Spring 2012 nr 1](2012.01.05,_Bergensliga_Spring_2012_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
+**Vår 2012**
 
-Vår 2012
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| **[2012.06.07, Bergensliga Spring 2012 nr 22](2012.06.07,_Bergensliga_Spring_2012_nr_22.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 14 |
+| [2012.05.31, Bergensliga Spring 2012 nr 21](2012.05.31,_Bergensliga_Spring_2012_nr_21.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
+| [2012.05.24, Bergensliga Spring 2012 nr 20](2012.05.24,_Bergensliga_Spring_2012_nr_20.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
+| [2012.05.18, Bergensliga Spring 2012 nr 19](2012.05.18,_Bergensliga_Spring_2012_nr_19.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
+| [2012.05.10, Bergensliga Spring 2012 nr 18](2012.05.10,_Bergensliga_Spring_2012_nr_18.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| **[2012.05.03, Bergensliga Spring 2012 nr 17](2012.05.03,_Bergensliga_Spring_2012_nr_17.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 13 |
+| [2012.04.26, Bergensliga Spring 2012 nr 16](2012.04.26,_Bergensliga_Spring_2012_nr_16.md) | [Hans Christian Lonne](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657858) | 6 |
+| [2012.04.19, Bergensliga Spring 2012 nr 15](2012.04.19,_Bergensliga_Spring_2012_nr_15.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
+| **[2012.04.12, Bergensliga Spring 2012 nr 14](2012.04.12,_Bergensliga_Spring_2012_nr_14.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
+| [2012.03.29, Bergensliga Spring 2012 nr 13](2012.03.29,_Bergensliga_Spring_2012_nr_13.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 10 |
+| [2012.03.22, Bergensliga Spring 2012 nr 12](2012.03.22,_Bergensliga_Spring_2012_nr_12.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 16 |
+| [2012.03.17, Bergen Championships Spring 2012 Students](../Bergen Championships/2012.03.17,_Bergen_Championships_Spring_2012_Students.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 13 |
+| [2012.03.15, Bergensliga Spring 2012 nr 11](2012.03.15,_Bergensliga_Spring_2012_nr_11.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 12 |
+| [2012.03.08, Bergensliga Spring 2012 nr 10](2012.03.08,_Bergensliga_Spring_2012_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 14 |
+| **[2012.03.01, Bergensliga Spring 2012 nr 9](2012.03.01,_Bergensliga_Spring_2012_nr_9.md)** | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
+| [2012.02.23, Bergensliga Spring 2012 nr 8](2012.02.23,_Bergensliga_Spring_2012_nr_8.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
+| [2012.02.16, Bergensliga Spring 2012 nr 7](2012.02.16,_Bergensliga_Spring_2012_nr_7.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 13 |
+| [2012.02.09, Bergensliga Spring 2012 nr 6](2012.02.09,_Bergensliga_Spring_2012_nr_6.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
+| **[2012.02.02, Bergensliga Spring 2012 nr 5](2012.02.02,_Bergensliga_Spring_2012_nr_5.md)** | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 13 |
+| [2012.01.26, Bergensliga Spring 2012 nr 4](2012.01.26,_Bergensliga_Spring_2012_nr_4.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
+| [2012.01.19, Bergensliga Spring 2012 nr 3](2012.01.19,_Bergensliga_Spring_2012_nr_3.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 14 |
+| [2012.01.12, Bergensliga Spring 2012 nr 2](2012.01.12,_Bergensliga_Spring_2012_nr_2.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 13 |
+| [2012.01.05, Bergensliga Spring 2012 nr 1](2012.01.05,_Bergensliga_Spring_2012_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
 
 <figure>
 <img src="BL201112_cropped.png" title="Bergensligaen vår 2011"
@@ -2638,51 +2348,30 @@ width="1200" />
 <figcaption><em>Bergensligaen vår 2011</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2011.12.15,
-Bergensliga Autumn 2011 nr 19](2011.12.15,_Bergensliga_Autumn_2011_nr_19.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
-| [2011.12.08,
-Bergensliga Autumn 2011 nr 18](2011.12.08,_Bergensliga_Autumn_2011_nr_18.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
-| [2011.12.01,
-Bergensliga Autumn 2011 nr 17](2011.12.01,_Bergensliga_Autumn_2011_nr_17.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 8 |
-| [2011.11.26,
-Bergen Championships Autumn 2011 Students](../Bergen Championships/2011.11.26,_Bergen_Championships_Autumn_2011_Students.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 18 |
-| [2011.11.24,
-Bergensliga Autumn 2011 nr 16](2011.11.24,_Bergensliga_Autumn_2011_nr_16.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 17 |
-| [2011.11.17,
-Bergensliga Autumn 2011 nr 15](2011.11.17,_Bergensliga_Autumn_2011_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 20 |
-| [2011.11.10,
-Bergensliga Autumn 2011 nr 14](2011.11.10,_Bergensliga_Autumn_2011_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 9 |
-| [2011.11.03,
-Bergensliga Autumn 2011 nr 13](2011.11.03,_Bergensliga_Autumn_2011_nr_13.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
-| [2011.10.27,
-Bergensliga Autumn 2011 nr 12](2011.10.27,_Bergensliga_Autumn_2011_nr_12.md) | [Geir Berentsen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=652914) | 8 |
-| [2011.10.20,
-Bergensliga Autumn 2011 nr 11](2011.10.20,_Bergensliga_Autumn_2011_nr_11.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 5 |
-| [2011.10.13,
-Bergensliga Autumn 2011 nr 10](2011.10.13,_Bergensliga_Autumn_2011_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 9 |
-| [2011.10.06, Bergensliga
-Autumn 2011 nr 9](2011.10.06,_Bergensliga_Autumn_2011_nr_9.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
-| [2011.09.29, Bergensliga
-Autumn 2011 nr 8](2011.09.29,_Bergensliga_Autumn_2011_nr_8.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
-| [2011.09.22, Bergensliga
-Autumn 2011 nr 7](2011.09.22,_Bergensliga_Autumn_2011_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
-| [2011.09.15, Bergensliga
-Autumn 2011 nr 6](2011.09.15,_Bergensliga_Autumn_2011_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
-| [2011.09.08, Bergensliga
-Autumn 2011 nr 5](2011.09.08,_Bergensliga_Autumn_2011_nr_5.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 7 |
-| [2011.09.01, Bergensliga
-Autumn 2011 nr 4](2011.09.01,_Bergensliga_Autumn_2011_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 9 |
-| [2011.08.25, Bergensliga
-Autumn 2011 nr 3](2011.08.25,_Bergensliga_Autumn_2011_nr_3.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 11 |
-| [2011.08.18, Bergensliga
-Autumn 2011 nr 2](2011.08.18,_Bergensliga_Autumn_2011_nr_2.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
-| [2011.08.11, Bergensliga
-Autumn 2011 nr 1](2011.08.11,_Bergensliga_Autumn_2011_nr_1.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 3 |
+**Haust 2011**
 
-Haust 2011
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2011.12.15, Bergensliga Autumn 2011 nr 19](2011.12.15,_Bergensliga_Autumn_2011_nr_19.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
+| [2011.12.08, Bergensliga Autumn 2011 nr 18](2011.12.08,_Bergensliga_Autumn_2011_nr_18.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
+| [2011.12.01, Bergensliga Autumn 2011 nr 17](2011.12.01,_Bergensliga_Autumn_2011_nr_17.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 8 |
+| [2011.11.26, Bergen Championships Autumn 2011 Students](../Bergen Championships/2011.11.26,_Bergen_Championships_Autumn_2011_Students.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 18 |
+| [2011.11.24, Bergensliga Autumn 2011 nr 16](2011.11.24,_Bergensliga_Autumn_2011_nr_16.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 17 |
+| [2011.11.17, Bergensliga Autumn 2011 nr 15](2011.11.17,_Bergensliga_Autumn_2011_nr_15.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 20 |
+| [2011.11.10, Bergensliga Autumn 2011 nr 14](2011.11.10,_Bergensliga_Autumn_2011_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 9 |
+| [2011.11.03, Bergensliga Autumn 2011 nr 13](2011.11.03,_Bergensliga_Autumn_2011_nr_13.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 7 |
+| [2011.10.27, Bergensliga Autumn 2011 nr 12](2011.10.27,_Bergensliga_Autumn_2011_nr_12.md) | [Geir Berentsen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=652914) | 8 |
+| [2011.10.20, Bergensliga Autumn 2011 nr 11](2011.10.20,_Bergensliga_Autumn_2011_nr_11.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 5 |
+| [2011.10.13, Bergensliga Autumn 2011 nr 10](2011.10.13,_Bergensliga_Autumn_2011_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 9 |
+| [2011.10.06, Bergensliga Autumn 2011 nr 9](2011.10.06,_Bergensliga_Autumn_2011_nr_9.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
+| [2011.09.29, Bergensliga Autumn 2011 nr 8](2011.09.29,_Bergensliga_Autumn_2011_nr_8.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
+| [2011.09.22, Bergensliga Autumn 2011 nr 7](2011.09.22,_Bergensliga_Autumn_2011_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 6 |
+| [2011.09.15, Bergensliga Autumn 2011 nr 6](2011.09.15,_Bergensliga_Autumn_2011_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
+| [2011.09.08, Bergensliga Autumn 2011 nr 5](2011.09.08,_Bergensliga_Autumn_2011_nr_5.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 7 |
+| [2011.09.01, Bergensliga Autumn 2011 nr 4](2011.09.01,_Bergensliga_Autumn_2011_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 9 |
+| [2011.08.25, Bergensliga Autumn 2011 nr 3](2011.08.25,_Bergensliga_Autumn_2011_nr_3.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 11 |
+| [2011.08.18, Bergensliga Autumn 2011 nr 2](2011.08.18,_Bergensliga_Autumn_2011_nr_2.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 11 |
+| [2011.08.11, Bergensliga Autumn 2011 nr 1](2011.08.11,_Bergensliga_Autumn_2011_nr_1.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 3 |
 
 ### 2010 - 2011
 
@@ -2695,59 +2384,34 @@ ljos i tunellen, som alle skapte optimisme for ein levande Bergensliga
 òg i framtida:</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2011.06.30,
-Bergensliga Spring 2011 nr 23](2011.06.30,_Bergensliga_Spring_2011_nr_23.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [2011.06.21,
-Bergensliga Spring 2011 nr 22](2011.06.21,_Bergensliga_Spring_2011_nr_22.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
-| [2011.06.16,
-Bergensliga Spring 2011 nr 21](2011.06.16,_Bergensliga_Spring_2011_nr_21.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 6 |
-| [2011.06.09,
-Bergensliga Spring 2011 nr 20](2011.06.09,_Bergensliga_Spring_2011_nr_20.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2011.06.07,
-Bergensliga Spring 2011 nr 19](2011.06.07,_Bergensliga_Spring_2011_nr_19.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
-| [2011.06.02,
-Bergensliga Spring 2011 nr 18](2011.06.02,_Bergensliga_Spring_2011_nr_18.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
-| [2011.05.19,
-Bergensliga Spring 2011 nr 17](2011.05.19,_Bergensliga_Spring_2011_nr_17.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 6 |
-| [2011.05.12,
-Bergensliga Spring 2011 nr 16](2011.05.12,_Bergensliga_Spring_2011_nr_16.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
-| [2011.05.05,
-Bergensliga Spring 2011 nr 15](2011.05.05,_Bergensliga_Spring_2011_nr_15.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 8 |
-| [2011.04.28,
-Bergensliga Spring 2011 nr 14](2011.04.28,_Bergensliga_Spring_2011_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [2011.04.14,
-Bergensliga Spring 2011 nr 13](2011.04.14,_Bergensliga_Spring_2011_nr_13.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 4 |
-| [2011.04.07,
-Bergensliga Spring 2011 nr 12](2011.04.07,_Bergensliga_Spring_2011_nr_12.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 11 |
-| [2011.03.31,
-Bergensliga Spring 2011 nr 11](2011.03.31,_Bergensliga_Spring_2011_nr_11.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 6 |
-| [2011.03.24,
-Bergen Championships Spring 2011 Students](../Bergen Championships/2011.03.24,_Bergen_Championships_Spring_2011_Students.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 23 |
-| [2011.03.17,
-Bergensliga Spring 2011 nr 10](2011.03.17,_Bergensliga_Spring_2011_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
-| [2011.03.10,
-Bergensliga Spring 2011 nr 9 (ufullstendig, grunnspel manglar)](2011.03.10,_Bergensliga_Spring_2011_nr_9_(ufullstendig,_grunnspel_manglar).md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
-| [2011.03.03, Bergensliga
-Spring 2011 nr 8](2011.03.03,_Bergensliga_Spring_2011_nr_8.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
-| [2011.02.24, Bergensliga
-Spring 2011 nr 7](2011.02.24,_Bergensliga_Spring_2011_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [2011.02.17, Bergensliga
-Spring 2011 nr 6](2011.02.17,_Bergensliga_Spring_2011_nr_6.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 7 |
-| [2011.02.10, Bergensliga
-Spring 2011 nr 5](2011.02.10,_Bergensliga_Spring_2011_nr_5.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
-| [2011.02.03, Bergensliga
-Spring 2011 nr 4](2011.02.03,_Bergensliga_Spring_2011_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
-| [2011.01.25, Bergensliga
-Spring 2011 nr 3](2011.01.25,_Bergensliga_Spring_2011_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
-| [2011.01.18, Bergensliga
-Spring 2011 nr 2](2011.01.18,_Bergensliga_Spring_2011_nr_2.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
-| [2011.01.11, Bergensliga
-Spring 2011 nr 1](2011.01.11,_Bergensliga_Spring_2011_nr_1.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
+**Vår 2011**
 
-Vår 2011
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2011.06.30, Bergensliga Spring 2011 nr 23](2011.06.30,_Bergensliga_Spring_2011_nr_23.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [2011.06.21, Bergensliga Spring 2011 nr 22](2011.06.21,_Bergensliga_Spring_2011_nr_22.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
+| [2011.06.16, Bergensliga Spring 2011 nr 21](2011.06.16,_Bergensliga_Spring_2011_nr_21.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 6 |
+| [2011.06.09, Bergensliga Spring 2011 nr 20](2011.06.09,_Bergensliga_Spring_2011_nr_20.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2011.06.07, Bergensliga Spring 2011 nr 19](2011.06.07,_Bergensliga_Spring_2011_nr_19.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
+| [2011.06.02, Bergensliga Spring 2011 nr 18](2011.06.02,_Bergensliga_Spring_2011_nr_18.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
+| [2011.05.19, Bergensliga Spring 2011 nr 17](2011.05.19,_Bergensliga_Spring_2011_nr_17.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 6 |
+| [2011.05.12, Bergensliga Spring 2011 nr 16](2011.05.12,_Bergensliga_Spring_2011_nr_16.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
+| [2011.05.05, Bergensliga Spring 2011 nr 15](2011.05.05,_Bergensliga_Spring_2011_nr_15.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 8 |
+| [2011.04.28, Bergensliga Spring 2011 nr 14](2011.04.28,_Bergensliga_Spring_2011_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [2011.04.14, Bergensliga Spring 2011 nr 13](2011.04.14,_Bergensliga_Spring_2011_nr_13.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 4 |
+| [2011.04.07, Bergensliga Spring 2011 nr 12](2011.04.07,_Bergensliga_Spring_2011_nr_12.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 11 |
+| [2011.03.31, Bergensliga Spring 2011 nr 11](2011.03.31,_Bergensliga_Spring_2011_nr_11.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 6 |
+| [2011.03.24, Bergen Championships Spring 2011 Students](../Bergen Championships/2011.03.24,_Bergen_Championships_Spring_2011_Students.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 23 |
+| [2011.03.17, Bergensliga Spring 2011 nr 10](2011.03.17,_Bergensliga_Spring_2011_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
+| [2011.03.10, Bergensliga Spring 2011 nr 9 (ufullstendig, grunnspel manglar)](2011.03.10,_Bergensliga_Spring_2011_nr_9_(ufullstendig,_grunnspel_manglar).md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 10 |
+| [2011.03.03, Bergensliga Spring 2011 nr 8](2011.03.03,_Bergensliga_Spring_2011_nr_8.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
+| [2011.02.24, Bergensliga Spring 2011 nr 7](2011.02.24,_Bergensliga_Spring_2011_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [2011.02.17, Bergensliga Spring 2011 nr 6](2011.02.17,_Bergensliga_Spring_2011_nr_6.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 7 |
+| [2011.02.10, Bergensliga Spring 2011 nr 5](2011.02.10,_Bergensliga_Spring_2011_nr_5.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
+| [2011.02.03, Bergensliga Spring 2011 nr 4](2011.02.03,_Bergensliga_Spring_2011_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
+| [2011.01.25, Bergensliga Spring 2011 nr 3](2011.01.25,_Bergensliga_Spring_2011_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
+| [2011.01.18, Bergensliga Spring 2011 nr 2](2011.01.18,_Bergensliga_Spring_2011_nr_2.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
+| [2011.01.11, Bergensliga Spring 2011 nr 1](2011.01.11,_Bergensliga_Spring_2011_nr_1.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
 
 <figure>
 <img src="BL201012_cropped.png"
@@ -2766,39 +2430,24 @@ Det mest positive var at sjettemann denne runda var Vegard
 Flatøy.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2010.12.14,
-Bergensliga Autumn 2010 nr 14](2010.12.14,_Bergensliga_Autumn_2010_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [2010.12.07,
-Bergensliga Autumn 2010 nr 13](2010.12.07,_Bergensliga_Autumn_2010_nr_13.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [2010.11.30,
-Bergensliga Autumn 2010 nr 12](2010.11.30,_Bergensliga_Autumn_2010_nr_12.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
-| [2010.11.23,
-Bergensliga Autumn 2010 nr 11](2010.11.23,_Bergensliga_Autumn_2010_nr_11.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
-| [2010.11.16,
-Bergensliga Autumn 2010 nr 10](2010.11.16,_Bergensliga_Autumn_2010_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [2010.11.09, Bergensliga
-Autumn 2010 nr 9](2010.11.09,_Bergensliga_Autumn_2010_nr_9.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
-| [2010.10.26, Bergensliga
-Autumn 2010 nr 8](2010.10.26,_Bergensliga_Autumn_2010_nr_8.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2010.10.19, Bergensliga
-Autumn 2010 nr 7](2010.10.19,_Bergensliga_Autumn_2010_nr_7.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
-| [2010.10.05, Bergensliga
-Autumn 2010 nr 6](2010.10.05,_Bergensliga_Autumn_2010_nr_6.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 5 |
-| [2010.09.21, Bergensliga
-Autumn 2010 nr 5](2010.09.21,_Bergensliga_Autumn_2010_nr_5.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 6 |
-| [2010.09.14, Bergensliga
-Autumn 2010 nr 4](2010.09.14,_Bergensliga_Autumn_2010_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [2010.09.07, Bergensliga
-Autumn 2010 nr 3](2010.09.07,_Bergensliga_Autumn_2010_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2010.08.31, Bergensliga
-Autumn 2010 nr 2](2010.08.31,_Bergensliga_Autumn_2010_nr_2.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [2010.08.24, Bergensliga
-Autumn 2010 nr 1](2010.08.24,_Bergensliga_Autumn_2010_nr_1.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 5 |
+**Haust 2010**
 
-Haust 2010
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2010.12.14, Bergensliga Autumn 2010 nr 14](2010.12.14,_Bergensliga_Autumn_2010_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [2010.12.07, Bergensliga Autumn 2010 nr 13](2010.12.07,_Bergensliga_Autumn_2010_nr_13.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [2010.11.30, Bergensliga Autumn 2010 nr 12](2010.11.30,_Bergensliga_Autumn_2010_nr_12.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
+| [2010.11.23, Bergensliga Autumn 2010 nr 11](2010.11.23,_Bergensliga_Autumn_2010_nr_11.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
+| [2010.11.16, Bergensliga Autumn 2010 nr 10](2010.11.16,_Bergensliga_Autumn_2010_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [2010.11.09, Bergensliga Autumn 2010 nr 9](2010.11.09,_Bergensliga_Autumn_2010_nr_9.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
+| [2010.10.26, Bergensliga Autumn 2010 nr 8](2010.10.26,_Bergensliga_Autumn_2010_nr_8.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2010.10.19, Bergensliga Autumn 2010 nr 7](2010.10.19,_Bergensliga_Autumn_2010_nr_7.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
+| [2010.10.05, Bergensliga Autumn 2010 nr 6](2010.10.05,_Bergensliga_Autumn_2010_nr_6.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 5 |
+| [2010.09.21, Bergensliga Autumn 2010 nr 5](2010.09.21,_Bergensliga_Autumn_2010_nr_5.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 6 |
+| [2010.09.14, Bergensliga Autumn 2010 nr 4](2010.09.14,_Bergensliga_Autumn_2010_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [2010.09.07, Bergensliga Autumn 2010 nr 3](2010.09.07,_Bergensliga_Autumn_2010_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2010.08.31, Bergensliga Autumn 2010 nr 2](2010.08.31,_Bergensliga_Autumn_2010_nr_2.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [2010.08.24, Bergensliga Autumn 2010 nr 1](2010.08.24,_Bergensliga_Autumn_2010_nr_1.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 5 |
 
 ### 2009 - 2010
 
@@ -2812,30 +2461,21 @@ stil sin femte halvsesong på rad, med Trond Ove Gangsøy på ein nesten
 like suveren sylvplass, og den tilbakevendte legenda Røken som
 bronsevinnar framføre Anne Grethe Gangsøy. Grunna den ekstremt labre
 bordhockeyinteressa vart det berre gjennomført 8 ligarunder denne våren,
-der den eine av desse var den gjenoppstarta [Studentmeisterskapen](../Bergen Championships/2010.03.25,_Bergen_Championships_Spring_2010_Students.md).</em></figcaption>
+der den eine av desse var den gjenoppstarta <a href="../Bergen Championships/2010.03.25,_Bergen_Championships_Spring_2010_Students/">Studentmeisterskapen</a>.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2010.04.06, Bergensliga
-Spring 2010 nr 7](2010.04.06,_Bergensliga_Spring_2010_nr_7.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 5 |
-| [2010.03.25,
-Bergen Championships Spring 2010 Students](../Bergen Championships/2010.03.25,_Bergen_Championships_Spring_2010_Students.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 19 |
-| [2010.03.23, Bergensliga
-Spring 2010 nr 6](2010.03.23,_Bergensliga_Spring_2010_nr_6.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 4 |
-| [2010.03.09, Bergensliga
-Spring 2010 nr 5](2010.03.09,_Bergensliga_Spring_2010_nr_5.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2010.03.02, Bergensliga
-Spring 2010 nr 4](2010.03.02,_Bergensliga_Spring_2010_nr_4.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2010.02.04, Bergensliga
-Spring 2010 nr 3](2010.02.04,_Bergensliga_Spring_2010_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2010.01.28, Bergensliga
-Spring 2010 nr 2](2010.01.28,_Bergensliga_Spring_2010_nr_2.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
-| [2010.01.19, Bergensliga
-Spring 2010 nr 1](2010.01.19,_Bergensliga_Spring_2010_nr_1.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
+**Vår 2010**
 
-Vår 2010
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2010.04.06, Bergensliga Spring 2010 nr 7](2010.04.06,_Bergensliga_Spring_2010_nr_7.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 5 |
+| [2010.03.25, Bergen Championships Spring 2010 Students](../Bergen Championships/2010.03.25,_Bergen_Championships_Spring_2010_Students.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 19 |
+| [2010.03.23, Bergensliga Spring 2010 nr 6](2010.03.23,_Bergensliga_Spring_2010_nr_6.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 4 |
+| [2010.03.09, Bergensliga Spring 2010 nr 5](2010.03.09,_Bergensliga_Spring_2010_nr_5.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2010.03.02, Bergensliga Spring 2010 nr 4](2010.03.02,_Bergensliga_Spring_2010_nr_4.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2010.02.04, Bergensliga Spring 2010 nr 3](2010.02.04,_Bergensliga_Spring_2010_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2010.01.28, Bergensliga Spring 2010 nr 2](2010.01.28,_Bergensliga_Spring_2010_nr_2.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
+| [2010.01.19, Bergensliga Spring 2010 nr 1](2010.01.19,_Bergensliga_Spring_2010_nr_1.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
 
 <figure>
 <img src="BL200912_cropped.png"
@@ -2849,43 +2489,26 @@ sylvet i god tid før serieavslutting, sjølv om bronsevinnar Trond Ove
 Gangsøy vann dei to siste rundene.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2009.12.15,
-Bergensliga Autumn 2009 nr 16](2009.12.15,_Bergensliga_Autumn_2009_nr_16.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
-| [2009.12.08,
-Bergensliga Autumn 2009 nr 15](2009.12.08,_Bergensliga_Autumn_2009_nr_15.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 5 |
-| [2009.11.24,
-Bergensliga Autumn 2009 nr 14](2009.11.24,_Bergensliga_Autumn_2009_nr_14.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 6 |
-| [2009.11.17,
-Bergensliga Autumn 2009 nr 13](2009.11.17,_Bergensliga_Autumn_2009_nr_13.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2009.11.10,
-Bergensliga Autumn 2009 nr 12](2009.11.10,_Bergensliga_Autumn_2009_nr_12.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2009.11.03,
-Bergensliga Autumn 2009 nr 11](2009.11.03,_Bergensliga_Autumn_2009_nr_11.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2009.10.27,
-Bergensliga Autumn 2009 nr 10](2009.10.27,_Bergensliga_Autumn_2009_nr_10.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
-| [2009.10.20, Bergensliga
-Autumn 2009 nr 9](2009.10.20,_Bergensliga_Autumn_2009_nr_9.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
-| [2009.10.13, Bergensliga
-Autumn 2009 nr 8](2009.10.13,_Bergensliga_Autumn_2009_nr_8.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
-| [2009.10.06, Bergensliga
-Autumn 2009 nr 7](2009.10.06,_Bergensliga_Autumn_2009_nr_7.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 6 |
-| [2009.09.29, Bergensliga
-Autumn 2009 nr 6](2009.09.29,_Bergensliga_Autumn_2009_nr_6.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 5 |
-| [2009.09.22, Bergensliga
-Autumn 2009 nr 5](2009.09.22,_Bergensliga_Autumn_2009_nr_5.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
-| [2009.09.15, Bergensliga
-Autumn 2009 nr 4](2009.09.15,_Bergensliga_Autumn_2009_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [2009.09.08, Bergensliga
-Autumn 2009 nr 3](2009.09.08,_Bergensliga_Autumn_2009_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
-| [2009.09.01, Bergensliga
-Autumn 2009 nr 2](2009.09.01,_Bergensliga_Autumn_2009_nr_2.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
-| [2009.08.25, Bergensliga
-Autumn 2009 nr 1](2009.08.25,_Bergensliga_Autumn_2009_nr_1.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 8 |
+**Haust 2009**
 
-Haust 2009
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2009.12.15, Bergensliga Autumn 2009 nr 16](2009.12.15,_Bergensliga_Autumn_2009_nr_16.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
+| [2009.12.08, Bergensliga Autumn 2009 nr 15](2009.12.08,_Bergensliga_Autumn_2009_nr_15.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 5 |
+| [2009.11.24, Bergensliga Autumn 2009 nr 14](2009.11.24,_Bergensliga_Autumn_2009_nr_14.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 6 |
+| [2009.11.17, Bergensliga Autumn 2009 nr 13](2009.11.17,_Bergensliga_Autumn_2009_nr_13.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2009.11.10, Bergensliga Autumn 2009 nr 12](2009.11.10,_Bergensliga_Autumn_2009_nr_12.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2009.11.03, Bergensliga Autumn 2009 nr 11](2009.11.03,_Bergensliga_Autumn_2009_nr_11.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2009.10.27, Bergensliga Autumn 2009 nr 10](2009.10.27,_Bergensliga_Autumn_2009_nr_10.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
+| [2009.10.20, Bergensliga Autumn 2009 nr 9](2009.10.20,_Bergensliga_Autumn_2009_nr_9.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
+| [2009.10.13, Bergensliga Autumn 2009 nr 8](2009.10.13,_Bergensliga_Autumn_2009_nr_8.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
+| [2009.10.06, Bergensliga Autumn 2009 nr 7](2009.10.06,_Bergensliga_Autumn_2009_nr_7.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 6 |
+| [2009.09.29, Bergensliga Autumn 2009 nr 6](2009.09.29,_Bergensliga_Autumn_2009_nr_6.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 5 |
+| [2009.09.22, Bergensliga Autumn 2009 nr 5](2009.09.22,_Bergensliga_Autumn_2009_nr_5.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
+| [2009.09.15, Bergensliga Autumn 2009 nr 4](2009.09.15,_Bergensliga_Autumn_2009_nr_4.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [2009.09.08, Bergensliga Autumn 2009 nr 3](2009.09.08,_Bergensliga_Autumn_2009_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
+| [2009.09.01, Bergensliga Autumn 2009 nr 2](2009.09.01,_Bergensliga_Autumn_2009_nr_2.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
+| [2009.08.25, Bergensliga Autumn 2009 nr 1](2009.08.25,_Bergensliga_Autumn_2009_nr_1.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 8 |
 
 ### 2008 - 2009
 
@@ -2901,44 +2524,27 @@ Holmin, etter ei sterk avslutting på sesongen. Denne våren var Jeremy
 Winford Koop II sin sterkaste sesong, med 9. plass.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2009.06.10,
-Bergensliga Spring 2009 nr 16](2009.06.10,_Bergensliga_Spring_2009_nr_16.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 4 |
-| [2009.05.20,
-Bergensliga Spring 2009 nr 15](2009.05.20,_Bergensliga_Spring_2009_nr_15.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 5 |
-| [2009.05.13,
-Bergensliga Spring 2009 nr 14](2009.05.13,_Bergensliga_Spring_2009_nr_14.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 3 |
-| [2009.05.06,
-Bergensliga Spring 2009 nr 13](2009.05.06,_Bergensliga_Spring_2009_nr_13.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2009.04.29,
-Bergensliga Spring 2009 nr 12](2009.04.29,_Bergensliga_Spring_2009_nr_12.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
-| [2009.04.22,
-Bergensliga Spring 2009 nr 11](2009.04.22,_Bergensliga_Spring_2009_nr_11.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 5 |
-| [2009.04.01,
-Bergensliga Spring 2009 nr 10](2009.04.01,_Bergensliga_Spring_2009_nr_10.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 4 |
-| [2009.03.14, KM Bergen 2009](../KM Bergen/2009.03.14,_KM_Bergen_2009.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 13 |
-| [2009.03.11, Bergensliga
-Spring 2009 nr 9](2009.03.11,_Bergensliga_Spring_2009_nr_9.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
-| [2009.03.04,
-Bergensliga Spring 2009 nr 8 (ufullstendig, sluttspel manglar)](2009.03.04,_Bergensliga_Spring_2009_nr_8_(ufullstendig,_sluttspel_manglar).md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
-| [2009.02.25, Bergensliga
-Spring 2009 nr 7](2009.02.25,_Bergensliga_Spring_2009_nr_7.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 9 |
-| [2009.02.18, Bergensliga
-Spring 2009 nr 6](2009.02.18,_Bergensliga_Spring_2009_nr_6.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
-| [2009.02.11, Bergensliga
-Spring 2009 nr 5](2009.02.11,_Bergensliga_Spring_2009_nr_5.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
-| [2009.02.04, Bergensliga
-Spring 2009 nr 4](2009.02.04,_Bergensliga_Spring_2009_nr_4.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
-| [2009.01.28, Bergensliga
-Spring 2009 nr 3](2009.01.28,_Bergensliga_Spring_2009_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
-| [2009.01.21, Bergensliga
-Spring 2009 nr 2](2009.01.21,_Bergensliga_Spring_2009_nr_2.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
-| [2009.01.14, Bergensliga
-Spring 2009 nr 1](2009.01.14,_Bergensliga_Spring_2009_nr_1.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
+**Vår 2009**
 
-Vår 2009
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2009.06.10, Bergensliga Spring 2009 nr 16](2009.06.10,_Bergensliga_Spring_2009_nr_16.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 4 |
+| [2009.05.20, Bergensliga Spring 2009 nr 15](2009.05.20,_Bergensliga_Spring_2009_nr_15.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 5 |
+| [2009.05.13, Bergensliga Spring 2009 nr 14](2009.05.13,_Bergensliga_Spring_2009_nr_14.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 3 |
+| [2009.05.06, Bergensliga Spring 2009 nr 13](2009.05.06,_Bergensliga_Spring_2009_nr_13.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2009.04.29, Bergensliga Spring 2009 nr 12](2009.04.29,_Bergensliga_Spring_2009_nr_12.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 4 |
+| [2009.04.22, Bergensliga Spring 2009 nr 11](2009.04.22,_Bergensliga_Spring_2009_nr_11.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 5 |
+| [2009.04.01, Bergensliga Spring 2009 nr 10](2009.04.01,_Bergensliga_Spring_2009_nr_10.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 4 |
+| [2009.03.14, KM Bergen 2009](../KM Bergen/2009.03.14,_KM_Bergen_2009.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 13 |
+| [2009.03.11, Bergensliga Spring 2009 nr 9](2009.03.11,_Bergensliga_Spring_2009_nr_9.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
+| [2009.03.04, Bergensliga Spring 2009 nr 8 (ufullstendig, sluttspel manglar)](2009.03.04,_Bergensliga_Spring_2009_nr_8_(ufullstendig,_sluttspel_manglar).md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
+| [2009.02.25, Bergensliga Spring 2009 nr 7](2009.02.25,_Bergensliga_Spring_2009_nr_7.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 9 |
+| [2009.02.18, Bergensliga Spring 2009 nr 6](2009.02.18,_Bergensliga_Spring_2009_nr_6.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
+| [2009.02.11, Bergensliga Spring 2009 nr 5](2009.02.11,_Bergensliga_Spring_2009_nr_5.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 4 |
+| [2009.02.04, Bergensliga Spring 2009 nr 4](2009.02.04,_Bergensliga_Spring_2009_nr_4.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
+| [2009.01.28, Bergensliga Spring 2009 nr 3](2009.01.28,_Bergensliga_Spring_2009_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
+| [2009.01.21, Bergensliga Spring 2009 nr 2](2009.01.21,_Bergensliga_Spring_2009_nr_2.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
+| [2009.01.14, Bergensliga Spring 2009 nr 1](2009.01.14,_Bergensliga_Spring_2009_nr_1.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
 
 <figure>
 <img src="BL200812_cropped.png"
@@ -2952,39 +2558,24 @@ dei einaste som hadde eit tosifra tal teljande
 oppmøte.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2008.12.03,
-Bergensliga Autumn 2008 nr 14](2008.12.03,_Bergensliga_Autumn_2008_nr_14.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
-| [2008.11.26,
-Bergensliga Autumn 2008 nr 13](2008.11.26,_Bergensliga_Autumn_2008_nr_13.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 9 |
-| [2008.11.19,
-Bergensliga Autumn 2008 nr 12](2008.11.19,_Bergensliga_Autumn_2008_nr_12.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 7 |
-| [2008.11.12,
-Bergensliga Autumn 2008 nr 11](2008.11.12,_Bergensliga_Autumn_2008_nr_11.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
-| [2008.11.05,
-Bergensliga Autumn 2008 nr 10](2008.11.05,_Bergensliga_Autumn_2008_nr_10.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 4 |
-| [2008.10.31, Bergensliga
-Autumn 2008 nr 9](2008.10.31,_Bergensliga_Autumn_2008_nr_9.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
-| [2008.10.22, Bergensliga
-Autumn 2008 nr 8](2008.10.22,_Bergensliga_Autumn_2008_nr_8.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 7 |
-| [2008.10.16, Bergensliga
-Autumn 2008 nr 7](2008.10.16,_Bergensliga_Autumn_2008_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
-| [2008.10.08, Bergensliga
-Autumn 2008 nr 6](2008.10.08,_Bergensliga_Autumn_2008_nr_6.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 8 |
-| [2008.10.01, Bergensliga
-Autumn 2008 nr 5](2008.10.01,_Bergensliga_Autumn_2008_nr_5.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
-| [2008.09.24, Bergensliga
-Autumn 2008 nr 4](2008.09.24,_Bergensliga_Autumn_2008_nr_4.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 9 |
-| [2008.09.17, Bergensliga
-Autumn 2008 nr 3](2008.09.17,_Bergensliga_Autumn_2008_nr_3.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 10 |
-| [2008.09.03, Bergensliga
-Autumn 2008 nr 2](2008.09.03,_Bergensliga_Autumn_2008_nr_2.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
-| [2008.08.27, Bergensliga
-Autumn 2008 nr 1](2008.08.27,_Bergensliga_Autumn_2008_nr_1.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
+**Haust 2008**
 
-Haust 2008
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2008.12.03, Bergensliga Autumn 2008 nr 14](2008.12.03,_Bergensliga_Autumn_2008_nr_14.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
+| [2008.11.26, Bergensliga Autumn 2008 nr 13](2008.11.26,_Bergensliga_Autumn_2008_nr_13.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 9 |
+| [2008.11.19, Bergensliga Autumn 2008 nr 12](2008.11.19,_Bergensliga_Autumn_2008_nr_12.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 7 |
+| [2008.11.12, Bergensliga Autumn 2008 nr 11](2008.11.12,_Bergensliga_Autumn_2008_nr_11.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
+| [2008.11.05, Bergensliga Autumn 2008 nr 10](2008.11.05,_Bergensliga_Autumn_2008_nr_10.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 4 |
+| [2008.10.31, Bergensliga Autumn 2008 nr 9](2008.10.31,_Bergensliga_Autumn_2008_nr_9.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
+| [2008.10.22, Bergensliga Autumn 2008 nr 8](2008.10.22,_Bergensliga_Autumn_2008_nr_8.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 7 |
+| [2008.10.16, Bergensliga Autumn 2008 nr 7](2008.10.16,_Bergensliga_Autumn_2008_nr_7.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 5 |
+| [2008.10.08, Bergensliga Autumn 2008 nr 6](2008.10.08,_Bergensliga_Autumn_2008_nr_6.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 8 |
+| [2008.10.01, Bergensliga Autumn 2008 nr 5](2008.10.01,_Bergensliga_Autumn_2008_nr_5.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
+| [2008.09.24, Bergensliga Autumn 2008 nr 4](2008.09.24,_Bergensliga_Autumn_2008_nr_4.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 9 |
+| [2008.09.17, Bergensliga Autumn 2008 nr 3](2008.09.17,_Bergensliga_Autumn_2008_nr_3.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 10 |
+| [2008.09.03, Bergensliga Autumn 2008 nr 2](2008.09.03,_Bergensliga_Autumn_2008_nr_2.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
+| [2008.08.27, Bergensliga Autumn 2008 nr 1](2008.08.27,_Bergensliga_Autumn_2008_nr_1.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
 
 ### 2007 - 2008
 
@@ -2999,52 +2590,31 @@ utnytta dette til fulle med siger i fem av desse rundene. Holmin vann
 bronsen framføre Gangsøy.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2008.05.28,
-Bergensliga Spring 2008 nr 20](2008.05.28,_Bergensliga_Spring_2008_nr_20.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 7 |
-| [2008.05.21,
-Bergensliga Spring 2008 nr 19](2008.05.21,_Bergensliga_Spring_2008_nr_19.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 8 |
-| [2008.05.14,
-Bergensliga Spring 2008 nr 18](2008.05.14,_Bergensliga_Spring_2008_nr_18.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2008.05.07,
-Bergensliga Spring 2008 nr 17](2008.05.07,_Bergensliga_Spring_2008_nr_17.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 7 |
-| [2008.04.30,
-Bergensliga Spring 2008 nr 16](2008.04.30,_Bergensliga_Spring_2008_nr_16.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
-| [2008.04.23,
-Bergensliga Spring 2008 nr 15](2008.04.23,_Bergensliga_Spring_2008_nr_15.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
-| [2008.04.16,
-Bergensliga Spring 2008 nr 14](2008.04.16,_Bergensliga_Spring_2008_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 13 |
-| [2008.04.09,
-Bergensliga Spring 2008 nr 13](2008.04.09,_Bergensliga_Spring_2008_nr_13.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 10 |
-| [2008.04.02,
-Bergensliga Spring 2008 nr 12](2008.04.02,_Bergensliga_Spring_2008_nr_12.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 9 |
-| [2008.03.26,
-Bergensliga Spring 2008 nr 11](2008.03.26,_Bergensliga_Spring_2008_nr_11.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
-| [2008.03.12,
-Bergensliga Spring 2008 nr 10](2008.03.12,_Bergensliga_Spring_2008_nr_10.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 9 |
-| [2008.03.05, Bergensliga
-Spring 2008 nr 9](2008.03.05,_Bergensliga_Spring_2008_nr_9.md) | [Arne Mahatma Solberg](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220255) | 14 |
-| [2008.02.28, Bergensliga
-Spring 2008 nr 8](2008.02.28,_Bergensliga_Spring_2008_nr_8.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 11 |
-| [2008.02.20, Bergensliga
-Spring 2008 nr 7](2008.02.20,_Bergensliga_Spring_2008_nr_7.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 12 |
-| [2008.02.13, Bergensliga
-Spring 2008 nr 6](2008.02.13,_Bergensliga_Spring_2008_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
-| [2008.02.06, Bergensliga
-Spring 2008 nr 5](2008.02.06,_Bergensliga_Spring_2008_nr_5.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 5 |
-| [2008.02.02, KM Bergen 2008](../KM Bergen/2008.02.02,_KM_Bergen_2008.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 11 |
-| [2008.01.30, Bergensliga
-Spring 2008 nr 4](2008.01.30,_Bergensliga_Spring_2008_nr_4.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 8 |
-| [2008.01.23, Bergensliga
-Spring 2008 nr 3](2008.01.23,_Bergensliga_Spring_2008_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 10 |
-| [2008.01.16, Bergensliga
-Spring 2008 nr 2](2008.01.16,_Bergensliga_Spring_2008_nr_2.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 11 |
-| [2008.01.09, Bergensliga
-Spring 2008 nr 1](2008.01.09,_Bergensliga_Spring_2008_nr_1.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 6 |
+**Vår 2008**
 
-Vår 2008
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2008.05.28, Bergensliga Spring 2008 nr 20](2008.05.28,_Bergensliga_Spring_2008_nr_20.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 7 |
+| [2008.05.21, Bergensliga Spring 2008 nr 19](2008.05.21,_Bergensliga_Spring_2008_nr_19.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 8 |
+| [2008.05.14, Bergensliga Spring 2008 nr 18](2008.05.14,_Bergensliga_Spring_2008_nr_18.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2008.05.07, Bergensliga Spring 2008 nr 17](2008.05.07,_Bergensliga_Spring_2008_nr_17.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 7 |
+| [2008.04.30, Bergensliga Spring 2008 nr 16](2008.04.30,_Bergensliga_Spring_2008_nr_16.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
+| [2008.04.23, Bergensliga Spring 2008 nr 15](2008.04.23,_Bergensliga_Spring_2008_nr_15.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
+| [2008.04.16, Bergensliga Spring 2008 nr 14](2008.04.16,_Bergensliga_Spring_2008_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 13 |
+| [2008.04.09, Bergensliga Spring 2008 nr 13](2008.04.09,_Bergensliga_Spring_2008_nr_13.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 10 |
+| [2008.04.02, Bergensliga Spring 2008 nr 12](2008.04.02,_Bergensliga_Spring_2008_nr_12.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 9 |
+| [2008.03.26, Bergensliga Spring 2008 nr 11](2008.03.26,_Bergensliga_Spring_2008_nr_11.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
+| [2008.03.12, Bergensliga Spring 2008 nr 10](2008.03.12,_Bergensliga_Spring_2008_nr_10.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 9 |
+| [2008.03.05, Bergensliga Spring 2008 nr 9](2008.03.05,_Bergensliga_Spring_2008_nr_9.md) | [Arne Mahatma Solberg](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220255) | 14 |
+| [2008.02.28, Bergensliga Spring 2008 nr 8](2008.02.28,_Bergensliga_Spring_2008_nr_8.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 11 |
+| [2008.02.20, Bergensliga Spring 2008 nr 7](2008.02.20,_Bergensliga_Spring_2008_nr_7.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 12 |
+| [2008.02.13, Bergensliga Spring 2008 nr 6](2008.02.13,_Bergensliga_Spring_2008_nr_6.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 12 |
+| [2008.02.06, Bergensliga Spring 2008 nr 5](2008.02.06,_Bergensliga_Spring_2008_nr_5.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 5 |
+| [2008.02.02, KM Bergen 2008](../KM Bergen/2008.02.02,_KM_Bergen_2008.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 11 |
+| [2008.01.30, Bergensliga Spring 2008 nr 4](2008.01.30,_Bergensliga_Spring_2008_nr_4.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 8 |
+| [2008.01.23, Bergensliga Spring 2008 nr 3](2008.01.23,_Bergensliga_Spring_2008_nr_3.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 10 |
+| [2008.01.16, Bergensliga Spring 2008 nr 2](2008.01.16,_Bergensliga_Spring_2008_nr_2.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 11 |
+| [2008.01.09, Bergensliga Spring 2008 nr 1](2008.01.09,_Bergensliga_Spring_2008_nr_1.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 6 |
 
 <figure>
 <img src="BL200712_cropped.png"
@@ -3060,47 +2630,28 @@ Bergensligaen nokon gong, mannen som starta bordhockeykarriera under NM
 i Bergen 24. mars 2007, Andreas "Ljunet" Røren.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2007.12.12,
-Bergensliga Autumn 2007 nr 18](2007.12.12,_Bergensliga_Autumn_2007_nr_18.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
-| [2007.12.05,
-Bergensliga Autumn 2007 nr 17](2007.12.05,_Bergensliga_Autumn_2007_nr_17.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
-| [2007.11.28,
-Bergensliga Autumn 2007 nr 16 (manglar)](2007.11.28,_Bergensliga_Autumn_2007_nr_16.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
-| [2007.11.21,
-Bergensliga Autumn 2007 nr 15](2007.11.21,_Bergensliga_Autumn_2007_nr_15.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 14 |
-| [2007.11.14,
-Bergensliga Autumn 2007 nr 14](2007.11.14,_Bergensliga_Autumn_2007_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
-| [2007.11.07,
-Bergensliga Autumn 2007 nr 13](2007.11.07,_Bergensliga_Autumn_2007_nr_13.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 18 |
-| [2007.10.31,
-Bergensliga Autumn 2007 nr 12](2007.10.31,_Bergensliga_Autumn_2007_nr_12.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 13 |
-| [2007.10.24,
-Bergensliga Autumn 2007 nr 11](2007.10.24,_Bergensliga_Autumn_2007_nr_11.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 14 |
-| [2007.10.17,
-Bergensliga Autumn 2007 nr 10](2007.10.17,_Bergensliga_Autumn_2007_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
-| [2007.10.10, Bergensliga
-Autumn 2007 nr 9](2007.10.10,_Bergensliga_Autumn_2007_nr_9.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 10 |
-| [2007.10.03, Bergensliga
-Autumn 2007 nr 8](2007.10.03,_Bergensliga_Autumn_2007_nr_8.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 10 |
-| [2007.09.26, Bergensliga
-Autumn 2007 nr 7](2007.09.26,_Bergensliga_Autumn_2007_nr_7.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
-| [2007.09.19, Bergensliga
-Autumn 2007 nr 6](2007.09.19,_Bergensliga_Autumn_2007_nr_6.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 7 |
-| [2007.09.12, Bergensliga
-Autumn 2007 nr 5](2007.09.12,_Bergensliga_Autumn_2007_nr_5.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 10 |
-| [2007.09.05, Bergensliga
-Autumn 2007 nr 4](2007.09.05,_Bergensliga_Autumn_2007_nr_4.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 12 |
-| [2007.08.30, Bergensliga
-Autumn 2007 nr 3](2007.08.30,_Bergensliga_Autumn_2007_nr_3.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
-| [2007.08.22, Bergensliga
-Autumn 2007 nr 2](2007.08.22,_Bergensliga_Autumn_2007_nr_2.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
-| [2007.08.15, Bergensliga
-Autumn 2007 nr 1](2007.08.15,_Bergensliga_Autumn_2007_nr_1.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 8 |
+**Haust 2007**
 
-Haust 2007
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2007.12.12, Bergensliga Autumn 2007 nr 18](2007.12.12,_Bergensliga_Autumn_2007_nr_18.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
+| [2007.12.05, Bergensliga Autumn 2007 nr 17](2007.12.05,_Bergensliga_Autumn_2007_nr_17.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
+| [2007.11.28, Bergensliga Autumn 2007 nr 16 (manglar)](2007.11.28,_Bergensliga_Autumn_2007_nr_16.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
+| [2007.11.21, Bergensliga Autumn 2007 nr 15](2007.11.21,_Bergensliga_Autumn_2007_nr_15.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 14 |
+| [2007.11.14, Bergensliga Autumn 2007 nr 14](2007.11.14,_Bergensliga_Autumn_2007_nr_14.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 15 |
+| [2007.11.07, Bergensliga Autumn 2007 nr 13](2007.11.07,_Bergensliga_Autumn_2007_nr_13.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 18 |
+| [2007.10.31, Bergensliga Autumn 2007 nr 12](2007.10.31,_Bergensliga_Autumn_2007_nr_12.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 13 |
+| [2007.10.24, Bergensliga Autumn 2007 nr 11](2007.10.24,_Bergensliga_Autumn_2007_nr_11.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 14 |
+| [2007.10.17, Bergensliga Autumn 2007 nr 10](2007.10.17,_Bergensliga_Autumn_2007_nr_10.md) | [Arne Johannes Holmin](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220135) | 7 |
+| [2007.10.10, Bergensliga Autumn 2007 nr 9](2007.10.10,_Bergensliga_Autumn_2007_nr_9.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 10 |
+| [2007.10.03, Bergensliga Autumn 2007 nr 8](2007.10.03,_Bergensliga_Autumn_2007_nr_8.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 10 |
+| [2007.09.26, Bergensliga Autumn 2007 nr 7](2007.09.26,_Bergensliga_Autumn_2007_nr_7.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
+| [2007.09.19, Bergensliga Autumn 2007 nr 6](2007.09.19,_Bergensliga_Autumn_2007_nr_6.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 7 |
+| [2007.09.12, Bergensliga Autumn 2007 nr 5](2007.09.12,_Bergensliga_Autumn_2007_nr_5.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 10 |
+| [2007.09.05, Bergensliga Autumn 2007 nr 4](2007.09.05,_Bergensliga_Autumn_2007_nr_4.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 12 |
+| [2007.08.30, Bergensliga Autumn 2007 nr 3](2007.08.30,_Bergensliga_Autumn_2007_nr_3.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
+| [2007.08.22, Bergensliga Autumn 2007 nr 2](2007.08.22,_Bergensliga_Autumn_2007_nr_2.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
+| [2007.08.15, Bergensliga Autumn 2007 nr 1](2007.08.15,_Bergensliga_Autumn_2007_nr_1.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 8 |
 
 ### 2006 - 2007
 
@@ -3117,82 +2668,46 @@ Hestad, som gjorde ein framifrå vårsesong med ni
 topp-2-plasseringar.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2007.05.31,
-Bergensliga Spring 2007 nr 17](2007.05.31,_Bergensliga_Spring_2007_nr_17.md) | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 10 |
-| [2007.05.23,
-Bergensliga Spring 2007 nr 16](2007.05.23,_Bergensliga_Spring_2007_nr_16.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 9 |
-| [2007.04.25,
-Bergensliga Spring 2007 nr 15](2007.04.25,_Bergensliga_Spring_2007_nr_15.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
-| [2007.04.18,
-Bergensliga Spring 2007 nr 14](2007.04.18,_Bergensliga_Spring_2007_nr_14.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 11 |
-| [2007.04.11,
-Bergensliga Spring 2007 nr 13](2007.04.11,_Bergensliga_Spring_2007_nr_13.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 12 |
-| [2007.03.28,
-Bergensliga Spring 2007 nr 12](2007.03.28,_Bergensliga_Spring_2007_nr_12.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
-| [2007.03.21,
-Bergensliga Spring 2007 nr 11](2007.03.21,_Bergensliga_Spring_2007_nr_11.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 11 |
-| [2007.03.14,
-Bergensliga Spring 2007 nr 10](2007.03.14,_Bergensliga_Spring_2007_nr_10.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 14 |
-| [2007.03.07, Bergensliga
-Spring 2007 nr 9](2007.03.07,_Bergensliga_Spring_2007_nr_9.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 8 |
-| [2007.02.28, Bergensliga
-Spring 2007 nr 8](2007.02.28,_Bergensliga_Spring_2007_nr_8.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
-| [2007.02.21, Bergensliga
-Spring 2007 nr 7](2007.02.21,_Bergensliga_Spring_2007_nr_7.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 9 |
-| [2007.02.14, Bergensliga
-Spring 2007 nr 6](2007.02.14,_Bergensliga_Spring_2007_nr_6.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 7 |
-| [2007.02.07, Bergensliga
-Spring 2007 nr 5](2007.02.07,_Bergensliga_Spring_2007_nr_5.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 9 |
-| [2007.01.31, Bergensliga
-Spring 2007 nr 4](2007.01.31,_Bergensliga_Spring_2007_nr_4.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 7 |
-| [2007.01.27, KM Bergen 2007](../KM Bergen/2007.01.27,_KM_Bergen_2007.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 12 |
-| [2007.01.24, Bergensliga
-Spring 2007 nr 3](2007.01.24,_Bergensliga_Spring_2007_nr_3.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
-| [2007.01.17, Bergensliga
-Spring 2007 nr 2](2007.01.17,_Bergensliga_Spring_2007_nr_2.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 11 |
-| [2007.01.10, Bergensliga
-Spring 2007 nr 1](2007.01.10,_Bergensliga_Spring_2007_nr_1.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
-| [2006.12.13,
-Bergensliga Autumn 2006 nr 18](2006.12.13,_Bergensliga_Autumn_2006_nr_18.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 10 |
-| [2006.12.06,
-Bergensliga Autumn 2006 nr 17](2006.12.06,_Bergensliga_Autumn_2006_nr_17.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
-| [2006.11.29,
-Bergensliga Autumn 2006 nr 16](2006.11.29,_Bergensliga_Autumn_2006_nr_16.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 10 |
-| [2006.11.22,
-Bergensliga Autumn 2006 nr 15](2006.11.22,_Bergensliga_Autumn_2006_nr_15.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 7 |
-| [2006.11.15,
-Bergensliga Autumn 2006 nr 14](2006.11.15,_Bergensliga_Autumn_2006_nr_14.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 10 |
-| [2006.11.08,
-Bergensliga Autumn 2006 nr 13](2006.11.08,_Bergensliga_Autumn_2006_nr_13.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 6 |
-| [2006.11.01,
-Bergensliga Autumn 2006 nr 12](2006.11.01,_Bergensliga_Autumn_2006_nr_12.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 8 |
-| [2006.10.25,
-Bergensliga Autumn 2006 nr 11](2006.10.25,_Bergensliga_Autumn_2006_nr_11.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 12 |
-| [2006.10.18,
-Bergensliga Autumn 2006 nr 10](2006.10.18,_Bergensliga_Autumn_2006_nr_10.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 7 |
-| [2006.10.11, Bergensliga
-Autumn 2006 nr 9](2006.10.11,_Bergensliga_Autumn_2006_nr_9.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 14 |
-| [2006.10.04,
-Bergensliga Autumn 2006 nr 8 (manglar)](2006.10.04,_Bergensliga_Autumn_2006_nr_8.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
-| [2006.09.27, Bergensliga
-Autumn 2006 nr 7](2006.09.27,_Bergensliga_Autumn_2006_nr_7.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
-| [2006.09.20, Bergensliga
-Autumn 2006 nr 6](2006.09.20,_Bergensliga_Autumn_2006_nr_6.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
-| [2006.09.13, Bergensliga
-Autumn 2006 nr 5](2006.09.13,_Bergensliga_Autumn_2006_nr_5.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 11 |
-| [2006.09.06, Bergensliga
-Autumn 2006 nr 4](2006.09.06,_Bergensliga_Autumn_2006_nr_4.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
-| [2006.08.30, Bergensliga
-Autumn 2006 nr 3](2006.08.30,_Bergensliga_Autumn_2006_nr_3.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 7 |
-| [2006.08.23, Bergensliga
-Autumn 2006 nr 2](2006.08.23,_Bergensliga_Autumn_2006_nr_2.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 4 |
-| [2006.08.16, Bergensliga
-Autumn 2006 nr 1](2006.08.16,_Bergensliga_Autumn_2006_nr_1.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 7 |
+**2006-2007**
 
-2006-2007
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2007.05.31, Bergensliga Spring 2007 nr 17](2007.05.31,_Bergensliga_Spring_2007_nr_17.md) | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 10 |
+| [2007.05.23, Bergensliga Spring 2007 nr 16](2007.05.23,_Bergensliga_Spring_2007_nr_16.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 9 |
+| [2007.04.25, Bergensliga Spring 2007 nr 15](2007.04.25,_Bergensliga_Spring_2007_nr_15.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
+| [2007.04.18, Bergensliga Spring 2007 nr 14](2007.04.18,_Bergensliga_Spring_2007_nr_14.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 11 |
+| [2007.04.11, Bergensliga Spring 2007 nr 13](2007.04.11,_Bergensliga_Spring_2007_nr_13.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 12 |
+| [2007.03.28, Bergensliga Spring 2007 nr 12](2007.03.28,_Bergensliga_Spring_2007_nr_12.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
+| [2007.03.21, Bergensliga Spring 2007 nr 11](2007.03.21,_Bergensliga_Spring_2007_nr_11.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 11 |
+| [2007.03.14, Bergensliga Spring 2007 nr 10](2007.03.14,_Bergensliga_Spring_2007_nr_10.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 14 |
+| [2007.03.07, Bergensliga Spring 2007 nr 9](2007.03.07,_Bergensliga_Spring_2007_nr_9.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 8 |
+| [2007.02.28, Bergensliga Spring 2007 nr 8](2007.02.28,_Bergensliga_Spring_2007_nr_8.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
+| [2007.02.21, Bergensliga Spring 2007 nr 7](2007.02.21,_Bergensliga_Spring_2007_nr_7.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 9 |
+| [2007.02.14, Bergensliga Spring 2007 nr 6](2007.02.14,_Bergensliga_Spring_2007_nr_6.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 7 |
+| [2007.02.07, Bergensliga Spring 2007 nr 5](2007.02.07,_Bergensliga_Spring_2007_nr_5.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 9 |
+| [2007.01.31, Bergensliga Spring 2007 nr 4](2007.01.31,_Bergensliga_Spring_2007_nr_4.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 7 |
+| [2007.01.27, KM Bergen 2007](../KM Bergen/2007.01.27,_KM_Bergen_2007.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 12 |
+| [2007.01.24, Bergensliga Spring 2007 nr 3](2007.01.24,_Bergensliga_Spring_2007_nr_3.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
+| [2007.01.17, Bergensliga Spring 2007 nr 2](2007.01.17,_Bergensliga_Spring_2007_nr_2.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 11 |
+| [2007.01.10, Bergensliga Spring 2007 nr 1](2007.01.10,_Bergensliga_Spring_2007_nr_1.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
+| [2006.12.13, Bergensliga Autumn 2006 nr 18](2006.12.13,_Bergensliga_Autumn_2006_nr_18.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 10 |
+| [2006.12.06, Bergensliga Autumn 2006 nr 17](2006.12.06,_Bergensliga_Autumn_2006_nr_17.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
+| [2006.11.29, Bergensliga Autumn 2006 nr 16](2006.11.29,_Bergensliga_Autumn_2006_nr_16.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 10 |
+| [2006.11.22, Bergensliga Autumn 2006 nr 15](2006.11.22,_Bergensliga_Autumn_2006_nr_15.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 7 |
+| [2006.11.15, Bergensliga Autumn 2006 nr 14](2006.11.15,_Bergensliga_Autumn_2006_nr_14.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 10 |
+| [2006.11.08, Bergensliga Autumn 2006 nr 13](2006.11.08,_Bergensliga_Autumn_2006_nr_13.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 6 |
+| [2006.11.01, Bergensliga Autumn 2006 nr 12](2006.11.01,_Bergensliga_Autumn_2006_nr_12.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 8 |
+| [2006.10.25, Bergensliga Autumn 2006 nr 11](2006.10.25,_Bergensliga_Autumn_2006_nr_11.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 12 |
+| [2006.10.18, Bergensliga Autumn 2006 nr 10](2006.10.18,_Bergensliga_Autumn_2006_nr_10.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 7 |
+| [2006.10.11, Bergensliga Autumn 2006 nr 9](2006.10.11,_Bergensliga_Autumn_2006_nr_9.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 14 |
+| [2006.10.04, Bergensliga Autumn 2006 nr 8 (manglar)](2006.10.04,_Bergensliga_Autumn_2006_nr_8.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
+| [2006.09.27, Bergensliga Autumn 2006 nr 7](2006.09.27,_Bergensliga_Autumn_2006_nr_7.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
+| [2006.09.20, Bergensliga Autumn 2006 nr 6](2006.09.20,_Bergensliga_Autumn_2006_nr_6.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 8 |
+| [2006.09.13, Bergensliga Autumn 2006 nr 5](2006.09.13,_Bergensliga_Autumn_2006_nr_5.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 11 |
+| [2006.09.06, Bergensliga Autumn 2006 nr 4](2006.09.06,_Bergensliga_Autumn_2006_nr_4.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 6 |
+| [2006.08.30, Bergensliga Autumn 2006 nr 3](2006.08.30,_Bergensliga_Autumn_2006_nr_3.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 7 |
+| [2006.08.23, Bergensliga Autumn 2006 nr 2](2006.08.23,_Bergensliga_Autumn_2006_nr_2.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 4 |
+| [2006.08.16, Bergensliga Autumn 2006 nr 1](2006.08.16,_Bergensliga_Autumn_2006_nr_1.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 7 |
 
 ### 2005 - 2006
 
@@ -3208,74 +2723,42 @@ sylv, med Trond Ove Gangsøy på bronseplass fattige 12 poeng over
 namnebror og regjerande Bergensligameister Selseng.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2006.04.19,
-Bergensliga Spring 2006 nr 14](2006.04.19,_Bergensliga_Spring_2006_nr_14.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 6 |
-| [2006.04.05,
-Bergensliga Spring 2006 nr 13](2006.04.05,_Bergensliga_Spring_2006_nr_13.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 5 |
-| [2006.03.29,
-Bergensliga Spring 2006 nr 12 (manglar)](2006.03.29,_Bergensliga_Spring_2006_nr_12.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 9 |
-| [2006.03.22,
-Bergensliga Spring 2006 nr 11](2006.03.22,_Bergensliga_Spring_2006_nr_11.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 9 |
-| [2006.03.15,
-Bergensliga Spring 2006 nr 10](2006.03.15,_Bergensliga_Spring_2006_nr_10.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
-| [2006.03.08, Bergensliga
-Spring 2006 nr 9](2006.03.08,_Bergensliga_Spring_2006_nr_9.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
-| [2006.03.01,
-Bergensliga Spring 2006 nr 8 (manglar)](2006.03.01,_Bergensliga_Spring_2006_nr_8.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 7 |
-| [2006.02.22,
-Bergensliga Spring 2006 nr 7 (manglar)](2006.02.22,_Bergensliga_Spring_2006_nr_7.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 11 |
-| [2006.02.18, KM Bergen 2006](../KM Bergen/2006.02.18,_KM_Bergen_2006.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 14 |
-| [2006.02.15,
-Bergensliga Spring 2006 nr 6 (manglar)](2006.02.15,_Bergensliga_Spring_2006_nr_6.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 9 |
-| [2006.02.08, Bergensliga
-Spring 2006 nr 5](2006.02.08,_Bergensliga_Spring_2006_nr_5.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
-| [2006.02.01, Bergensliga
-Spring 2006 nr 4](2006.02.01,_Bergensliga_Spring_2006_nr_4.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
-| [2006.01.25, Bergensliga
-Spring 2006 nr 3](2006.01.25,_Bergensliga_Spring_2006_nr_3.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 11 |
-| [2006.01.18, Bergensliga
-Spring 2006 nr 2](2006.01.18,_Bergensliga_Spring_2006_nr_2.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 5 |
-| [2006.01.11, Bergensliga
-Spring 2006 nr 1](2006.01.11,_Bergensliga_Spring_2006_nr_1.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 4 |
-| [2005.12.14,
-Bergensliga Autumn 2005 nr 17](2005.12.14,_Bergensliga_Autumn_2005_nr_17.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 8 |
-| [2005.12.07,
-Bergensliga Autumn 2005 nr 16](2005.12.07,_Bergensliga_Autumn_2005_nr_16.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 9 |
-| [2005.11.30,
-Bergensliga Autumn 2005 nr 15](2005.11.30,_Bergensliga_Autumn_2005_nr_15.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 9 |
-| [2005.11.23,
-Bergensliga Autumn 2005 nr 14](2005.11.23,_Bergensliga_Autumn_2005_nr_14.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 13 |
-| [2005.11.16,
-Bergensliga Autumn 2005 nr 13](2005.11.16,_Bergensliga_Autumn_2005_nr_13.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 7 |
-| [2005.11.09,
-Bergensliga Autumn 2005 nr 12](2005.11.09,_Bergensliga_Autumn_2005_nr_12.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 8 |
-| [2005.11.02,
-Bergensliga Autumn 2005 nr 11](2005.11.02,_Bergensliga_Autumn_2005_nr_11.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 8 |
-| [2005.10.26,
-Bergensliga Autumn 2005 nr 10 (manglar)](2005.10.26,_Bergensliga_Autumn_2005_nr_10.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 10 |
-| [2005.10.19, Bergensliga
-Autumn 2005 nr 9](2005.10.19,_Bergensliga_Autumn_2005_nr_9.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 7 |
-| [2005.10.12, Bergensliga
-Autumn 2005 nr 8](2005.10.12,_Bergensliga_Autumn_2005_nr_8.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
-| [2005.10.05, Bergensliga
-Autumn 2005 nr 7](2005.10.05,_Bergensliga_Autumn_2005_nr_7.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 11 |
-| [2005.09.28, Bergensliga
-Autumn 2005 nr 6](2005.09.28,_Bergensliga_Autumn_2005_nr_6.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 12 |
-| [2005.09.21, Bergensliga
-Autumn 2005 nr 5](2005.09.21,_Bergensliga_Autumn_2005_nr_5.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 10 |
-| [2005.09.14, Bergensliga
-Autumn 2005 nr 4](2005.09.14,_Bergensliga_Autumn_2005_nr_4.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 15 |
-| [2005.09.07, Bergensliga
-Autumn 2005 nr 3](2005.09.07,_Bergensliga_Autumn_2005_nr_3.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 10 |
-| [2005.08.31, Bergensliga
-Autumn 2005 nr 2](2005.08.31,_Bergensliga_Autumn_2005_nr_2.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
-| [2005.08.24, Bergensliga
-Autumn 2005 nr 1](2005.08.24,_Bergensliga_Autumn_2005_nr_1.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 12 |
+**2005-2006**
 
-2005-2006
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2006.04.19, Bergensliga Spring 2006 nr 14](2006.04.19,_Bergensliga_Spring_2006_nr_14.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 6 |
+| [2006.04.05, Bergensliga Spring 2006 nr 13](2006.04.05,_Bergensliga_Spring_2006_nr_13.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 5 |
+| [2006.03.29, Bergensliga Spring 2006 nr 12 (manglar)](2006.03.29,_Bergensliga_Spring_2006_nr_12.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 9 |
+| [2006.03.22, Bergensliga Spring 2006 nr 11](2006.03.22,_Bergensliga_Spring_2006_nr_11.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 9 |
+| [2006.03.15, Bergensliga Spring 2006 nr 10](2006.03.15,_Bergensliga_Spring_2006_nr_10.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
+| [2006.03.08, Bergensliga Spring 2006 nr 9](2006.03.08,_Bergensliga_Spring_2006_nr_9.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 9 |
+| [2006.03.01, Bergensliga Spring 2006 nr 8 (manglar)](2006.03.01,_Bergensliga_Spring_2006_nr_8.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 7 |
+| [2006.02.22, Bergensliga Spring 2006 nr 7 (manglar)](2006.02.22,_Bergensliga_Spring_2006_nr_7.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 11 |
+| [2006.02.18, KM Bergen 2006](../KM Bergen/2006.02.18,_KM_Bergen_2006.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 14 |
+| [2006.02.15, Bergensliga Spring 2006 nr 6 (manglar)](2006.02.15,_Bergensliga_Spring_2006_nr_6.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 9 |
+| [2006.02.08, Bergensliga Spring 2006 nr 5](2006.02.08,_Bergensliga_Spring_2006_nr_5.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 11 |
+| [2006.02.01, Bergensliga Spring 2006 nr 4](2006.02.01,_Bergensliga_Spring_2006_nr_4.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
+| [2006.01.25, Bergensliga Spring 2006 nr 3](2006.01.25,_Bergensliga_Spring_2006_nr_3.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 11 |
+| [2006.01.18, Bergensliga Spring 2006 nr 2](2006.01.18,_Bergensliga_Spring_2006_nr_2.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 5 |
+| [2006.01.11, Bergensliga Spring 2006 nr 1](2006.01.11,_Bergensliga_Spring_2006_nr_1.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 4 |
+| [2005.12.14, Bergensliga Autumn 2005 nr 17](2005.12.14,_Bergensliga_Autumn_2005_nr_17.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 8 |
+| [2005.12.07, Bergensliga Autumn 2005 nr 16](2005.12.07,_Bergensliga_Autumn_2005_nr_16.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 9 |
+| [2005.11.30, Bergensliga Autumn 2005 nr 15](2005.11.30,_Bergensliga_Autumn_2005_nr_15.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 9 |
+| [2005.11.23, Bergensliga Autumn 2005 nr 14](2005.11.23,_Bergensliga_Autumn_2005_nr_14.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 13 |
+| [2005.11.16, Bergensliga Autumn 2005 nr 13](2005.11.16,_Bergensliga_Autumn_2005_nr_13.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 7 |
+| [2005.11.09, Bergensliga Autumn 2005 nr 12](2005.11.09,_Bergensliga_Autumn_2005_nr_12.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 8 |
+| [2005.11.02, Bergensliga Autumn 2005 nr 11](2005.11.02,_Bergensliga_Autumn_2005_nr_11.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 8 |
+| [2005.10.26, Bergensliga Autumn 2005 nr 10 (manglar)](2005.10.26,_Bergensliga_Autumn_2005_nr_10.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 10 |
+| [2005.10.19, Bergensliga Autumn 2005 nr 9](2005.10.19,_Bergensliga_Autumn_2005_nr_9.md) | [Jon Andreas Hestad](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220128) | 7 |
+| [2005.10.12, Bergensliga Autumn 2005 nr 8](2005.10.12,_Bergensliga_Autumn_2005_nr_8.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 9 |
+| [2005.10.05, Bergensliga Autumn 2005 nr 7](2005.10.05,_Bergensliga_Autumn_2005_nr_7.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 11 |
+| [2005.09.28, Bergensliga Autumn 2005 nr 6](2005.09.28,_Bergensliga_Autumn_2005_nr_6.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 12 |
+| [2005.09.21, Bergensliga Autumn 2005 nr 5](2005.09.21,_Bergensliga_Autumn_2005_nr_5.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 10 |
+| [2005.09.14, Bergensliga Autumn 2005 nr 4](2005.09.14,_Bergensliga_Autumn_2005_nr_4.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 15 |
+| [2005.09.07, Bergensliga Autumn 2005 nr 3](2005.09.07,_Bergensliga_Autumn_2005_nr_3.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 10 |
+| [2005.08.31, Bergensliga Autumn 2005 nr 2](2005.08.31,_Bergensliga_Autumn_2005_nr_2.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
+| [2005.08.24, Bergensliga Autumn 2005 nr 1](2005.08.24,_Bergensliga_Autumn_2005_nr_1.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 12 |
 
 ### 2004 - 2005
 
@@ -3294,80 +2777,45 @@ href="http://no.wikipedia.org/wiki/Oddbj%C3%B8rn_By">Oddbjørn By</a>] på
 spelforlenging i sjuande kamp.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2005.05.18,
-Bergensliga Spring 2005 nr 19](2005.05.18,_Bergensliga_Spring_2005_nr_19.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 10 |
-| [2005.05.11,
-Bergensliga Spring 2005 nr 18](2005.05.11,_Bergensliga_Spring_2005_nr_18.md) | [Ole Bore Jr.](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220056) | 13 |
-| [2005.05.04,
-Bergensliga Spring 2005 nr 17](2005.05.04,_Bergensliga_Spring_2005_nr_17.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 10 |
-| [2005.04.27,
-Bergensliga Spring 2005 nr 16](2005.04.27,_Bergensliga_Spring_2005_nr_16.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 13 |
-| [2005.04.20,
-Bergensliga Spring 2005 nr 15](2005.04.20,_Bergensliga_Spring_2005_nr_15.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 13 |
-| [2005.04.13,
-Bergensliga Spring 2005 nr 14](2005.04.13,_Bergensliga_Spring_2005_nr_14.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 16 |
-| [2005.04.06,
-Bergensliga Spring 2005 nr 13](2005.04.06,_Bergensliga_Spring_2005_nr_13.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 15 |
-| [2005.03.30,
-Bergensliga Spring 2005 nr 12](2005.03.30,_Bergensliga_Spring_2005_nr_12.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 11 |
-| [2005.03.17,
-Bergensliga Spring 2005 nr 11](2005.03.17,_Bergensliga_Spring_2005_nr_11.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 12 |
-| [2005.03.12, KM Bergen 2005](../KM Bergen/2005.03.12,_KM_Bergen_2005.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 19 |
-| [2005.03.09,
-Bergensliga Spring 2005 nr 10](2005.03.09,_Bergensliga_Spring_2005_nr_10.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 14 |
-| [2005.03.02, Bergensliga
-Spring 2005 nr 9](2005.03.02,_Bergensliga_Spring_2005_nr_9.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 14 |
-| [2005.02.23, Bergensliga
-Spring 2005 nr 8](2005.02.23,_Bergensliga_Spring_2005_nr_8.md) | [Oddbjorn By](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220065) | 9 |
-| [2005.02.16, Bergensliga
-Spring 2005 nr 7](2005.02.16,_Bergensliga_Spring_2005_nr_7.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 13 |
-| [2005.02.09, Bergensliga
-Spring 2005 nr 6](2005.02.09,_Bergensliga_Spring_2005_nr_6.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 11 |
-| [2005.02.03, Bergensliga
-Spring 2005 nr 5](2005.02.03,_Bergensliga_Spring_2005_nr_5.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 12 |
-| [2005.01.26, Bergensliga
-Spring 2005 nr 4](2005.01.26,_Bergensliga_Spring_2005_nr_4.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 15 |
-| [2005.01.19, Bergensliga
-Spring 2005 nr 3](2005.01.19,_Bergensliga_Spring_2005_nr_3.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 13 |
-| [2005.01.12, Bergensliga
-Spring 2005 nr 2](2005.01.12,_Bergensliga_Spring_2005_nr_2.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 11 |
-| [2005.01.05, Bergensliga
-Spring 2005 nr 1](2005.01.05,_Bergensliga_Spring_2005_nr_1.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 6 |
-| [2004.12.15,
-Bergensliga Autumn 2004 nr 15](2004.12.15,_Bergensliga_Autumn_2004_nr_15.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 8 |
-| [2004.12.08,
-Bergensliga Autumn 2004 nr 14](2004.12.08,_Bergensliga_Autumn_2004_nr_14.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 15 |
-| [2004.12.02,
-Bergensliga Autumn 2004 nr 13](2004.12.02,_Bergensliga_Autumn_2004_nr_13.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 14 |
-| [2004.11.24,
-Bergensliga Autumn 2004 nr 12](2004.11.24,_Bergensliga_Autumn_2004_nr_12.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 15 |
-| [2004.11.17,
-Bergensliga Autumn 2004 nr 11](2004.11.17,_Bergensliga_Autumn_2004_nr_11.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 12 |
-| [2004.11.10,
-Bergensliga Autumn 2004 nr 10](2004.11.10,_Bergensliga_Autumn_2004_nr_10.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 12 |
-| [2004.11.03, Bergensliga
-Autumn 2004 nr 9](2004.11.03,_Bergensliga_Autumn_2004_nr_9.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 5 |
-| [2004.10.27, Bergensliga
-Autumn 2004 nr 8](2004.10.27,_Bergensliga_Autumn_2004_nr_8.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 10 |
-| [2004.10.13, Bergensliga
-Autumn 2004 nr 7](2004.10.13,_Bergensliga_Autumn_2004_nr_7.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 6 |
-| [2004.10.06,
-Bergensliga Autumn 2004 nr 6 (ufullstendig)](2004.10.06,_Bergensliga_Autumn_2004_nr_6_(ufullstendig).md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 10 |
-| [2004.09.29, Bergensliga
-Autumn 2004 nr 5](2004.09.29,_Bergensliga_Autumn_2004_nr_5.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 10 |
-| [2004.09.22, Bergensliga
-Autumn 2004 nr 4](2004.09.22,_Bergensliga_Autumn_2004_nr_4.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
-| [2004.09.15, Bergensliga
-Autumn 2004 nr 3](2004.09.15,_Bergensliga_Autumn_2004_nr_3.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 8 |
-| [2004.09.08, Bergensliga
-Autumn 2004 nr 2](2004.09.08,_Bergensliga_Autumn_2004_nr_2.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 9 |
-| [2004.09.01,
-Bergensliga Autumn 2004 nr 1 (ufullstendig)](2004.09.01,_Bergensliga_Autumn_2004_nr_1_(ufullstendig).md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 7 |
+**2004-2005**
 
-2004-2005
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2005.05.18, Bergensliga Spring 2005 nr 19](2005.05.18,_Bergensliga_Spring_2005_nr_19.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 10 |
+| [2005.05.11, Bergensliga Spring 2005 nr 18](2005.05.11,_Bergensliga_Spring_2005_nr_18.md) | [Ole Bore Jr.](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220056) | 13 |
+| [2005.05.04, Bergensliga Spring 2005 nr 17](2005.05.04,_Bergensliga_Spring_2005_nr_17.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 10 |
+| [2005.04.27, Bergensliga Spring 2005 nr 16](2005.04.27,_Bergensliga_Spring_2005_nr_16.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 13 |
+| [2005.04.20, Bergensliga Spring 2005 nr 15](2005.04.20,_Bergensliga_Spring_2005_nr_15.md) | [Svein Olav Humberset](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220139) | 13 |
+| [2005.04.13, Bergensliga Spring 2005 nr 14](2005.04.13,_Bergensliga_Spring_2005_nr_14.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 16 |
+| [2005.04.06, Bergensliga Spring 2005 nr 13](2005.04.06,_Bergensliga_Spring_2005_nr_13.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 15 |
+| [2005.03.30, Bergensliga Spring 2005 nr 12](2005.03.30,_Bergensliga_Spring_2005_nr_12.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 11 |
+| [2005.03.17, Bergensliga Spring 2005 nr 11](2005.03.17,_Bergensliga_Spring_2005_nr_11.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 12 |
+| [2005.03.12, KM Bergen 2005](../KM Bergen/2005.03.12,_KM_Bergen_2005.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 19 |
+| [2005.03.09, Bergensliga Spring 2005 nr 10](2005.03.09,_Bergensliga_Spring_2005_nr_10.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 14 |
+| [2005.03.02, Bergensliga Spring 2005 nr 9](2005.03.02,_Bergensliga_Spring_2005_nr_9.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 14 |
+| [2005.02.23, Bergensliga Spring 2005 nr 8](2005.02.23,_Bergensliga_Spring_2005_nr_8.md) | [Oddbjorn By](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220065) | 9 |
+| [2005.02.16, Bergensliga Spring 2005 nr 7](2005.02.16,_Bergensliga_Spring_2005_nr_7.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 13 |
+| [2005.02.09, Bergensliga Spring 2005 nr 6](2005.02.09,_Bergensliga_Spring_2005_nr_6.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 11 |
+| [2005.02.03, Bergensliga Spring 2005 nr 5](2005.02.03,_Bergensliga_Spring_2005_nr_5.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 12 |
+| [2005.01.26, Bergensliga Spring 2005 nr 4](2005.01.26,_Bergensliga_Spring_2005_nr_4.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 15 |
+| [2005.01.19, Bergensliga Spring 2005 nr 3](2005.01.19,_Bergensliga_Spring_2005_nr_3.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 13 |
+| [2005.01.12, Bergensliga Spring 2005 nr 2](2005.01.12,_Bergensliga_Spring_2005_nr_2.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 11 |
+| [2005.01.05, Bergensliga Spring 2005 nr 1](2005.01.05,_Bergensliga_Spring_2005_nr_1.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 6 |
+| [2004.12.15, Bergensliga Autumn 2004 nr 15](2004.12.15,_Bergensliga_Autumn_2004_nr_15.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 8 |
+| [2004.12.08, Bergensliga Autumn 2004 nr 14](2004.12.08,_Bergensliga_Autumn_2004_nr_14.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 15 |
+| [2004.12.02, Bergensliga Autumn 2004 nr 13](2004.12.02,_Bergensliga_Autumn_2004_nr_13.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 14 |
+| [2004.11.24, Bergensliga Autumn 2004 nr 12](2004.11.24,_Bergensliga_Autumn_2004_nr_12.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 15 |
+| [2004.11.17, Bergensliga Autumn 2004 nr 11](2004.11.17,_Bergensliga_Autumn_2004_nr_11.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 12 |
+| [2004.11.10, Bergensliga Autumn 2004 nr 10](2004.11.10,_Bergensliga_Autumn_2004_nr_10.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 12 |
+| [2004.11.03, Bergensliga Autumn 2004 nr 9](2004.11.03,_Bergensliga_Autumn_2004_nr_9.md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 5 |
+| [2004.10.27, Bergensliga Autumn 2004 nr 8](2004.10.27,_Bergensliga_Autumn_2004_nr_8.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 10 |
+| [2004.10.13, Bergensliga Autumn 2004 nr 7](2004.10.13,_Bergensliga_Autumn_2004_nr_7.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 6 |
+| [2004.10.06, Bergensliga Autumn 2004 nr 6 (ufullstendig)](2004.10.06,_Bergensliga_Autumn_2004_nr_6_(ufullstendig).md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 10 |
+| [2004.09.29, Bergensliga Autumn 2004 nr 5](2004.09.29,_Bergensliga_Autumn_2004_nr_5.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 10 |
+| [2004.09.22, Bergensliga Autumn 2004 nr 4](2004.09.22,_Bergensliga_Autumn_2004_nr_4.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
+| [2004.09.15, Bergensliga Autumn 2004 nr 3](2004.09.15,_Bergensliga_Autumn_2004_nr_3.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 8 |
+| [2004.09.08, Bergensliga Autumn 2004 nr 2](2004.09.08,_Bergensliga_Autumn_2004_nr_2.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 9 |
+| [2004.09.01, Bergensliga Autumn 2004 nr 1 (ufullstendig)](2004.09.01,_Bergensliga_Autumn_2004_nr_1_(ufullstendig).md) | [Ewoud van Veen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=210001) | 7 |
 
 ### 2003 - 2004
 
@@ -3385,59 +2833,34 @@ medaljane, men nådde ikkje opp til verdas beste Nederlendar, Ewoud van
 Veen, som tok bronsen.</em></figcaption>
 </figure>
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2004.05.20,
-Bergensliga Spring 2004 nr 14](2004.05.20,_Bergensliga_Spring_2004_nr_14.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 9 |
-| [2004.05.12,
-Bergensliga Spring 2004 nr 13](2004.05.12,_Bergensliga_Spring_2004_nr_13.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 9 |
-| [2004.05.05,
-Bergensliga Spring 2004 nr 12](2004.05.05,_Bergensliga_Spring_2004_nr_12.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 4 |
-| 2004.04.28,
-Bergensliga Spring 2004 nr 11 (manglar) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 5 |
-| [2004.04.21,
-Bergensliga Spring 2004 nr 10](2004.04.21,_Bergensliga_Spring_2004_nr_10.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 7 |
-| [2004.04.14, Bergensliga
-Spring 2004 nr 9](2004.04.14,_Bergensliga_Spring_2004_nr_9.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 9 |
-| [2004.03.24, Bergensliga
-Spring 2004 nr 8](2004.03.24,_Bergensliga_Spring_2004_nr_8.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 10 |
-| [2004.03.17, Bergensliga
-Spring 2004 nr 7](2004.03.17,_Bergensliga_Spring_2004_nr_7.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 10 |
-| [2004.03.10, Bergensliga
-Spring 2004 nr 6](2004.03.10,_Bergensliga_Spring_2004_nr_6.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 9 |
-| [2004.02.25, Bergensliga
-Spring 2004 nr 5](2004.02.25,_Bergensliga_Spring_2004_nr_5.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 8 |
-| [2004.02.18, Bergensliga
-Spring 2004 nr 4](2004.02.18,_Bergensliga_Spring_2004_nr_4.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 4 |
-| [2004.02.11, Bergensliga
-Spring 2004 nr 3](2004.02.11,_Bergensliga_Spring_2004_nr_3.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 5 |
-| [2004.02.04, Bergensliga
-Spring 2004 nr 2](2004.02.04,_Bergensliga_Spring_2004_nr_2.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
-| [2004.01.28, Bergensliga
-Spring 2004 nr 1](2004.01.28,_Bergensliga_Spring_2004_nr_1.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 7 |
-| [2003.11.26,
-Bergensliga Autumn 2003 nr 10](2003.11.26,_Bergensliga_Autumn_2003_nr_10.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 7 |
-| 2003.11.19,
-Bergensliga Autumn 2003 nr 9 (manglar) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 3 |
-| 2003.11.12,
-Bergensliga Autumn 2003 nr 8 (manglar) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 4 |
-| [2003.10.23, Bergensliga
-Autumn 2003 nr 7](2003.10.23,_Bergensliga_Autumn_2003_nr_7.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 5 |
-| [2003.10.15, Bergensliga
-Autumn 2003 nr 6](2003.10.15,_Bergensliga_Autumn_2003_nr_6.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 9 |
-| [2003.10.08, Bergensliga
-Autumn 2003 nr 5](2003.10.08,_Bergensliga_Autumn_2003_nr_5.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 8 |
-| [2003.10.01, Bergensliga
-Autumn 2003 nr 4](2003.10.01,_Bergensliga_Autumn_2003_nr_4.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
-| [2003.09.24, Bergensliga
-Autumn 2003 nr 3](2003.09.24,_Bergensliga_Autumn_2003_nr_3.md) | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 6 |
-| [2003.09.17,
-Bergensliga Autumn 2003 nr 2 (ufullstendig)](2003.09.17,_Bergensliga_Autumn_2003_nr_2_(ufullstendig).md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 5 |
-| [2003.09.10, Bergensliga
-Autumn 2003 nr 1](2003.09.10,_Bergensliga_Autumn_2003_nr_1.md) | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 3 |
+**2003-2004**
 
-2003-2004
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2004.05.20, Bergensliga Spring 2004 nr 14](2004.05.20,_Bergensliga_Spring_2004_nr_14.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 9 |
+| [2004.05.12, Bergensliga Spring 2004 nr 13](2004.05.12,_Bergensliga_Spring_2004_nr_13.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 9 |
+| [2004.05.05, Bergensliga Spring 2004 nr 12](2004.05.05,_Bergensliga_Spring_2004_nr_12.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 4 |
+| 2004.04.28, Bergensliga Spring 2004 nr 11 (manglar) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 5 |
+| [2004.04.21, Bergensliga Spring 2004 nr 10](2004.04.21,_Bergensliga_Spring_2004_nr_10.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 7 |
+| [2004.04.14, Bergensliga Spring 2004 nr 9](2004.04.14,_Bergensliga_Spring_2004_nr_9.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 9 |
+| [2004.03.24, Bergensliga Spring 2004 nr 8](2004.03.24,_Bergensliga_Spring_2004_nr_8.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 10 |
+| [2004.03.17, Bergensliga Spring 2004 nr 7](2004.03.17,_Bergensliga_Spring_2004_nr_7.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 10 |
+| [2004.03.10, Bergensliga Spring 2004 nr 6](2004.03.10,_Bergensliga_Spring_2004_nr_6.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 9 |
+| [2004.02.25, Bergensliga Spring 2004 nr 5](2004.02.25,_Bergensliga_Spring_2004_nr_5.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 8 |
+| [2004.02.18, Bergensliga Spring 2004 nr 4](2004.02.18,_Bergensliga_Spring_2004_nr_4.md) | [Lars Eirik Aase](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220034) | 4 |
+| [2004.02.11, Bergensliga Spring 2004 nr 3](2004.02.11,_Bergensliga_Spring_2004_nr_3.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 5 |
+| [2004.02.04, Bergensliga Spring 2004 nr 2](2004.02.04,_Bergensliga_Spring_2004_nr_2.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
+| [2004.01.28, Bergensliga Spring 2004 nr 1](2004.01.28,_Bergensliga_Spring_2004_nr_1.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 7 |
+| [2003.11.26, Bergensliga Autumn 2003 nr 10](2003.11.26,_Bergensliga_Autumn_2003_nr_10.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 7 |
+| 2003.11.19, Bergensliga Autumn 2003 nr 9 (manglar) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 3 |
+| 2003.11.12, Bergensliga Autumn 2003 nr 8 (manglar) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 4 |
+| [2003.10.23, Bergensliga Autumn 2003 nr 7](2003.10.23,_Bergensliga_Autumn_2003_nr_7.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 5 |
+| [2003.10.15, Bergensliga Autumn 2003 nr 6](2003.10.15,_Bergensliga_Autumn_2003_nr_6.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 9 |
+| [2003.10.08, Bergensliga Autumn 2003 nr 5](2003.10.08,_Bergensliga_Autumn_2003_nr_5.md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 8 |
+| [2003.10.01, Bergensliga Autumn 2003 nr 4](2003.10.01,_Bergensliga_Autumn_2003_nr_4.md) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
+| [2003.09.24, Bergensliga Autumn 2003 nr 3](2003.09.24,_Bergensliga_Autumn_2003_nr_3.md) | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 6 |
+| [2003.09.17, Bergensliga Autumn 2003 nr 2 (ufullstendig)](2003.09.17,_Bergensliga_Autumn_2003_nr_2_(ufullstendig).md) | [Trond Selseng](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220243) | 5 |
+| [2003.09.10, Bergensliga Autumn 2003 nr 1](2003.09.10,_Bergensliga_Autumn_2003_nr_1.md) | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 3 |
 
 ### 2000
 
@@ -3462,13 +2885,11 @@ og bronsevinnar [Ewoud van
 Veen](http://stiga.trefik.cz/ithf/ranking/player.aspx?id=210001)
 bordhockeyspelarar på landslagsnivå.
 
-|  |  |  |
-|----|----|----|
-| Dato, Runde | Vinnar | Deltakarar |
-| [2000.03.18 Bergen
-Championships 2000 Students](../Bergen Championships/2000.03.18_Bergen_Championships_2000_Students.md) | [Martin Gilhuus](http://ithf.info/stiga/ithf/ranking/player.aspx?id=660043)\] | 55 |
+**2000**
 
-2000
+| Dato, Runde | Vinnar | Deltakarar |
+|----|----|----|
+| [2000.03.18 Bergen Championships 2000 Students](../Bergen Championships/2000.03.18_Bergen_Championships_2000_Students.md) | [Martin Gilhuus](http://ithf.info/stiga/ithf/ranking/player.aspx?id=660043)\] | 55 |
 
 ## Statistikk
 

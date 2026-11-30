@@ -2,9 +2,8 @@
 
 **Tabell Gruppespill**
 
-|     |                                         |     |     |     |     |     |     |     |     |
-|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                    | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Andreas Roren, Stigarevolusjonen        | 8   | 5   | 1   | 2   | 31  | 16  | 15  | 11  |
 | 2\. | Arne Johannes Holmin, Stigarevolusjonen | 8   | 4   | 3   | 1   | 27  | 22  | 5   | 11  |
 | 3\. | Svein Olav Humberset, Stigarevolusjonen | 8   | 3   | 2   | 3   | 14  | 13  | 1   | 8   |
@@ -55,9 +54,8 @@ Andreas Roren - Vidar Skaar 3-1
 
 **Tabell Gruppespill runde 1**
 
-|     |                                         |     |     |     |     |     |     |     |     |
-|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                    | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Svein Olav Humberset, Stigarevolusjonen | 4   | 2   | 1   | 1   | 10  | 5   | 5   | 5   |
 | 2\. | Andreas Roren, Stigarevolusjonen        | 4   | 2   | 1   | 1   | 13  | 9   | 4   | 5   |
 | 3\. | Vidar Skaar, BSI Bordhockey             | 4   | 2   | 0   | 2   | 14  | 13  | 1   | 4   |

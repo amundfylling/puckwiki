@@ -41,7 +41,7 @@ august/september.
     Even Martinussen har et bordhockeyhår man ikke finner maken til (se
     bildet lengst til høyre). I tillegg er han den spilleren i Norge som
     tar ut mest under kampene. Så mye at man de siste 20 sekundene
-    pleier å høre et gråtkvalt \<\<Æ klar itj mer! Æ klar itj mer!\>\>
+    pleier å høre et gråtkvalt «Æ klar itj mer! Æ klar itj mer!»
     (og når man har vinduet åpent på Utposten lurer forbipasserende fælt
     på hva som foregår...) Even en sterkt oppadgående spiller, som
     forøvrig har Ipswich som favorittlag i engelsk fotball.

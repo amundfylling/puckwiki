@@ -1,6 +1,7 @@
-|  |  |  |  |
-|----|----|----|----|
+**Sesong 2013-2014**
+
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2014-04-22 | Osloligaen 2013/14 #10 | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 5 |
 | 2014-03-12 | Osloligaen 2013/14 #9 | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 4 |
 | 2014-02-25 | Osloligaen 2013/14 #8 | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 4 |
@@ -12,11 +13,10 @@
 | 2013-10-01 | Osloligaen 2013/14 #2 | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 6 |
 | 2013-09-04 | Osloligaen 2013/14 #1 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 5 |
 
-Sesong 2013-2014
+**Sesong 2012-2013**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2013-05-21 | Osloligaen 2012/13 #16 | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 6 |
 | 2013-05-07 | Osloligaen 2012/13 #15 | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 4 |
 | 2013-04-02 | Osloligaen 2012/13 #14 | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 7 |
@@ -33,14 +33,12 @@ Sesong 2013-2014
 | 2012-09-18 | Osloligaen 2012/13 #3 | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 8 |
 | 2012-09-04 | Osloligaen 2012/13 #2 | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 5 |
 | 2012-08-21 | Osloligaen 2012/13 #1 | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 6 |
-| 2012-05-30 | KM Oslo 2012 (Osloligaen
-2011/12 #10) | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 7 |
+| 2012-05-30 | KM Oslo 2012 (Osloligaen 2011/12 #10) | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 7 |
 
-Sesong 2012-2013
+**Sesong 2011-2012**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2012-03-28 | Osloligaen 2011/12 #9 | [Pal Bakken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220047) | 5 |
 | 2012-03-06 | Osloligaen 2011/12 #8 | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 4 |
 | 2012-02-15 | Osloligaen 2011/12 #7 | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 7 |
@@ -51,11 +49,10 @@ Sesong 2012-2013
 | 2011-08-30 | Osloligaen 2011/12 #2 | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 5 |
 | 2011-08-23 | Osloligaen 2011/12 #1 | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 7 |
 
-Sesong 2011-2012
+**Sesong 2010-2011**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2011-03-09 | Osloligaen 2010/11 #17 | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 4 |
 | 2011-02-14 | Osloligaen 2010/11 #15 | [Pal Bakken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220047) | 5 |
 | 2011-01-19 | Osloligaen 2010/11 #13 | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 5 |
@@ -70,11 +67,10 @@ Sesong 2011-2012
 | 2010-08-31 | Osloligaen 2010/11 #2 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 8 |
 | 2010-08-24 | Osloligaen 2010/11 #1 | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 7 |
 
-Sesong 2010-2011
+**Sesong 2009-2010**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2010-03-22 | Osloligaen 2009/10 #15 | [Jarle Eide](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220077) | 6 |
 | 2010-03-02 | Osloligaen 2009/10 #14 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 7 |
 | 2010-01-19 | Osloligaen 2009/10 #11 | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 5 |
@@ -86,11 +82,10 @@ Sesong 2010-2011
 | 2009-09-07 | Osloligaen 2009/10 #2 | [Jarle Eide](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220077) | 6 |
 | 2009-08-31 | Osloligaen 2009/10 #1 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 5 |
 
-Sesong 2009-2010
+**Sesong 2008-2009**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2009-04-27 | Osloligaen 2008/09 #20 | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 5 |
 | 2009-04-20 | Osloligaen 2008/09 #19 | [Arne Mahatma Solberg](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220255) | 4 |
 | 2009-03-23 | Osloligaen 2008/09 #18 | [Daniel Remmem](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220213) | 6 |
@@ -112,11 +107,10 @@ Sesong 2009-2010
 | 2008-09-01 | Osloligaen 2008/09 #2 | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 3 |
 | 2008-08-25 | Osloligaen 2008/09 #1 | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 3 |
 
-Sesong 2008-2009
+**Sesong 2007-2008**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2008-05-05 | Osloligaen 2007/08 #27 | [Arne Mahatma Solberg](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220255) | 5 |
 | 2008-04-21 | Osloligaen 2007/08 #26 | [Arne Mahatma Solberg](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220255) | 11 |
 | 2008-04-14 | Osloligaen 2007/08 #25 | [Pal Bakken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220047) | 8 |
@@ -144,11 +138,10 @@ Sesong 2008-2009
 | 2007-08-27 | Osloligaen 2007/08 #2 | [Pal Bakken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220047) | 4 |
 | 2007-08-20 | Osloligaen 2007/08 #1 | [Pal Bakken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220047) | 6 |
 
-Sesong 2007-2008
+**Sesong 2006-2007**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2007-05-14 | Osloligaen 2006/07 #34 | [Trygve Lie](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220170) | 5 |
 | 2007-05-07 | Osloligaen 2006/07 #33 | [Pal Bakken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220047) | 4 |
 | 2007-04-23 | Osloligaen 2006/07 #32 | [Arne Mahatma Solberg](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220255) | 15 |
@@ -184,11 +177,10 @@ Sesong 2007-2008
 | 2006-08-28 | Osloligaen 2006/07 #2 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 5 |
 | 2006-08-22 | Osloligaen 2006/07 #1 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 11 |
 
-Sesong 2006-2007
+**Sesong 2005-2006**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2006-05-09 | Osloligaen 2005/06 #34 | [Pal Bakken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220047) | 5 |
 | 2006-05-02 | Osloligaen 2005/06 #33 | [Trygve Lie](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220170) | 5 |
 | 2006-04-25 | Osloligaen 2005/06 #32 | [Trygve Lie](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220170) | 4 |
@@ -223,11 +215,10 @@ Sesong 2006-2007
 | 2005-08-22 | Osloligaen 2005/06 #2 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 12 |
 | 2005-08-16 | Osloligaen 2005/06 #1 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 9 |
 
-Sesong 2005-2006
+**Sesong 2004-2005**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2005-05-01 | Osloligaen 2004/05 #32 | [Peder Mortvedt "The Rock"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220022) | 5 |
 | 2005-04-11 | Osloligaen 2004/05 #29 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 7 |
 | 2005-04-04 | Osloligaen 2004/05 #28 | [Pal Bakken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220047) | 6 |
@@ -261,11 +252,10 @@ Sesong 2005-2006
 | 2004-08-01 | Osloligaen 2004/05 #1 | [Geir Tonny Brovold](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220062) | 10 |
 | 2004-08-01 | Osloligaen 2004/05 #2 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 4 |
 
-Sesong 2004-2005
+**Sesong 2003-2004**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2004-05-01 | Osloligaen 2003/04 #16 | [Trygve Lie](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220170) | 5 |
 | 2004-03-01 | Osloligaen 2003/04 #14 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 8 |
 | 2004-03-01 | Osloligaen 2003/04 #15 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 10 |
@@ -284,11 +274,10 @@ Sesong 2004-2005
 | 2003-08-01 | Osloligaen 2003/04 #1 | [Oystein Nesse](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220187) | 7 |
 | 2003-05-01 | Osloligaen 2002/03 #16 | [Tore Lie](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220169) | 6 |
 
-Sesong 2003-2004
+**Sesong 2002-2003**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2003-04-01 | Osloligaen 2002/03 #15 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 9 |
 | 2003-03-01 | Osloligaen 2002/03 #13 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 10 |
 | 2003-03-01 | Osloligaen 2002/03 #14 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 10 |
@@ -305,11 +294,10 @@ Sesong 2003-2004
 | 2002-08-26 | Osloligaen 2002/03 #2 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 7 |
 | 2002-08-01 | Osloligaen 2002/03 #1 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 5 |
 
-Sesong 2002-2003
+**Sesong 2001-2002**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2002-05-06 | Osloligaen 2001/02 #12 | [Oyvind Hansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220114) | 11 |
 | 2002-04-24 | Osloligaen 2001/02 #16 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 14 |
 | 2002-04-17 | Osloligaen 2001/02 #15 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 10 |
@@ -326,11 +314,10 @@ Sesong 2002-2003
 | 2001-09-19 | Osloligaen 2001/02 #2 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 10 |
 | 2001-09-03 | Osloligaen 2001/02 #1 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 15 |
 
-Sesong 2001-2002
+**Sesong 2000-2001**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2001-03-19 | Osloligaen 2000/01 #16 | [Geir Tonny Brovold](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220062) | 4 |
 | 2001-03-15 | Osloligaen 2000/01 #15 | [Dag Roar Nilsen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220189) | 11 |
 | 2001-03-14 | Osloligaen 2000/01 #14 | [Geir Tonny Brovold](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220062) | 15 |
@@ -347,11 +334,10 @@ Sesong 2001-2002
 | 2000-09-25 | Osloligaen 2000/01 #2 | [Geir Tonny Brovold](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220062) | 8 |
 | 2000-09-18 | Osloligaen 2000/01 #1 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 10 |
 
-Sesong 2000-2001
+**Sesong 1999-2000**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2000-04-26 | Osloligaen Spring 2000 #9 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 4 |
 | 2000-04-12 | Osloligaen Spring 2000 #8 | [Ronny Engene](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220080) | 7 |
 | 2000-04-01 | Osloligaen Spring 2000 #7 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 8 |
@@ -364,14 +350,11 @@ Sesong 2000-2001
 | 1999-10-20 | Osloligaen 1999 #5 | [Roy Persen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220206) | 8 |
 | 1999-10-13 | Osloligaen 1999 #4 | [Tore Lie](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220169) | 7 |
 
-Sesong 1999-2000
+**Sesong 1998-1999**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 1999-03-03 | Osloligaen 1999 #3 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 7 |
 | 1999-02-03 | Osloligaen 1999 #1 | [Roy Persen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220206) | 11 |
 | 1998-12-02 | Osloligaen 1998 #2 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 11 |
 | 1998-10-07 | Osloligaen 1998 #1 | [Espen Selbak](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220239) | 15 |
-
-Sesong 1998-1999

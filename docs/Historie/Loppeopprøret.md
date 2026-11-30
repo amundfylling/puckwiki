@@ -1,7 +1,7 @@
 **Motstanden bare øker og øker:** (Innlegg i loppedebatten tidlig på
 2000-tallet)
 
-## Loppe-opprør på Jæren!'''
+## Loppe-opprør på Jæren!
 
 Bør loppa forbys?
 

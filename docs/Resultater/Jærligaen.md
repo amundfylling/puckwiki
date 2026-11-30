@@ -91,13 +91,13 @@ han la opp i april 2012.
 
 ￼
 
-|  |  |  |  |
-|----|----|----|----|
+**Sesong 2014-2015**
+
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2014-12-23 | Jarliga 2014/15 #19 | [Oystein Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=660637) | 5 |
 | 2014-12-09 | Jarliga 2014/15 #18 | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 4 |
-| 2014-12-02 | KM Jaren 2014 (Jarliga
-2014/15 #17) | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 4 |
+| 2014-12-02 | KM Jaren 2014 (Jarliga 2014/15 #17) | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 4 |
 | 2014-11-25 | Jarliga 2014/15 #16 | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 4 |
 | 2014-11-18 | Jarliga 2014/15 #15 | [Magnus Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=660648) | 3 |
 | 2014-11-11 | Jarliga 2014/15 #14 | [Magnus Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=660648) | 6 |
@@ -112,15 +112,13 @@ han la opp i april 2012.
 | 2014-09-09 | Jarliga 2014/15 #5 | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 6 |
 | 2014-09-02 | Jarliga 2014/15 #4 | [Magnus Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=660648) | 4 |
 | 2014-08-26 | Jarliga 2014/15 #3 | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 6 |
-| 2014-08-19 | Jaren Superpuck 2014
-(Jarliga 2014/15 #2) | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 8 |
+| 2014-08-19 | Jaren Superpuck 2014 (Jarliga 2014/15 #2) | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 8 |
 | 2014-08-12 | Jarliga 2014/15 #1 | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 4 |
 
-Sesong 2014-2015
+**Sesong 2013-2014**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2014-05-06 | Jarliga 2013/14 #27 | [Arne Hetlelid](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220131) | 4 |
 | 2014-04-29 | Jarliga 2013/14 #26 | [Stian Lode](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220172) | 5 |
 | 2014-04-22 | Jarliga 2013/14 #25 | [Stian Lode](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220172) | 6 |
@@ -139,8 +137,7 @@ Sesong 2014-2015
 | 2014-01-14 | Jarliga 2013/14 #12 | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 5 |
 | 2014-01-07 | Jarliga 2013/14 #11 | [Torbjorn Kverneland](http://ithf.info/stiga/ithf/ranking/player.aspx?id=657719) | 7 |
 | 2013-12-17 | Jarliga 2013/14 #10 | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 4 |
-| 2013-12-10 | KM Jaren 2013 (Jarliga
-2013/14 #9) | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 5 |
+| 2013-12-10 | KM Jaren 2013 (Jarliga 2013/14 #9) | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 5 |
 | 2013-11-26 | Jarliga 2013/14 #8 | [Stian Lode](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220172) | 5 |
 | 2013-11-12 | Jarliga 2013/14 #7 | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 8 |
 | 2013-10-29 | Jarliga 2013/14 #6 | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 6 |
@@ -150,11 +147,10 @@ Sesong 2014-2015
 | 2013-09-17 | Jarliga 2013/14 #2 | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 6 |
 | 2013-09-03 | Jarliga 2013/14 #1 | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
 
-Sesong 2013-2014
+**Sesong 2012-2013**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2013-04-30 | Jarliga 2012/13 #18 | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 6 |
 | 2013-04-16 | Jarliga 2012/13 #17 | [Jarle Eide](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220077) | 8 |
 | 2013-04-02 | Jarliga 2012/13 #16 | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 7 |
@@ -164,8 +160,7 @@ Sesong 2013-2014
 | 2013-02-05 | Jarliga 2012/13 #12 | [Stian Lode](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220172) | 10 |
 | 2013-01-22 | Jarliga 2012/13 #11 | [Stian Lode](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220172) | 5 |
 | 2013-01-15 | Jarliga 2012/13 #10 | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 8 |
-| 2012-12-11 | KM Jaren 2012 (Jarliga
-2012/13 #9) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
+| 2012-12-11 | KM Jaren 2012 (Jarliga 2012/13 #9) | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 5 |
 | 2012-12-04 | Jarliga 2012/13 #8 | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 4 |
 | 2012-11-13 | Jarliga 2012/13 #7 | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 6 |
 | 2012-10-30 | Jarliga 2012/13 #6 | [Stian Lode](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220172) | 5 |
@@ -175,11 +170,10 @@ Sesong 2013-2014
 | 2012-09-04 | Jarliga 2012/13 #2 | [Stian Lode](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220172) | 7 |
 | 2012-08-21 | Jarliga 2012/13 #1 | [Jarle Eide](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220077) | 8 |
 
-Sesong 2012-2013
+**Sesong 2011-2012**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2012-04-11 | Jarliga 2011/12 #15 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 9 |
 | 2012-03-20 | Jarliga 2011/12 #14 | [Ingebret Risa](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220216) | 8 |
 | 2012-03-06 | Jarliga 2011/12 #13 | [Jarle Eide](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220077) | 5 |
@@ -196,11 +190,10 @@ Sesong 2012-2013
 | 2011-09-13 | Jarliga 2011/12 #2 | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 3 |
 | 2011-08-30 | Jarliga 2011/12 #1 | [Bjorn Hagerup Roken](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220104) | 3 |
 
-Sesong 2011-2012
+**Sesong 2010-2011**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2011-05-31 | Jarliga 2010/11 #21 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 5 |
 | 2011-05-24 | Jarliga 2010/11 #20 | [Arne Hetlelid](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220131) | 11 |
 | 2011-05-10 | Jarliga 2010/11 #19 | [Ingebret Risa](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220216) | 8 |
@@ -209,8 +202,7 @@ Sesong 2011-2012
 | 2011-03-22 | Jarliga 2010/11 #16 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 7 |
 | 2011-03-08 | Jarliga 2010/11 #15 | [Frode Hagerup "The Body"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220019) | 6 |
 | 2011-03-01 | Jarliga 2010/11 #14 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 12 |
-| 2011-02-26 | KM Jaren 2011 (Jarliga
-2010/11 #13) | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 6 |
+| 2011-02-26 | KM Jaren 2011 (Jarliga 2010/11 #13) | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 6 |
 | 2011-02-15 | Jarliga 2010/11 #12 | [Ingebret Risa](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220216) | 11 |
 | 2011-02-01 | Jarliga 2010/11 #11 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 8 |
 | 2011-01-18 | Jarliga 2010/11 #10 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 12 |
@@ -224,11 +216,10 @@ Sesong 2011-2012
 | 2010-08-31 | Jarliga 2010/11 #2 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 8 |
 | 2010-08-17 | Jarliga 2010/11 #1 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 8 |
 
-Sesong 2010-2011
+**Sesong 2009-2010**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2010-05-18 | Jaren Superpuck 2010 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 7 |
 | 2010-05-04 | Jarliga 2009/10 #18 | [Hans-Oyvind Sagen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220229) | 4 |
 | 2010-04-20 | Jarliga 2009/10 #17 | [Hans-Oyvind Sagen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220229) | 3 |
@@ -249,11 +240,10 @@ Sesong 2010-2011
 | 2009-09-15 | Jarliga 2009/10 #2 | [Kjell Reidar Stokdal](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220264) | 11 |
 | 2009-09-01 | Jarliga 2009/10 #1 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 11 |
 
-Sesong 2009-2010
+**Sesong 2008-2009**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2009-05-05 | Jarliga 2008/09 #16 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 5 |
 | 2009-04-07 | Jarliga 2008/09 #15 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 11 |
 | 2009-03-24 | Jarliga 2008/09 #14 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 10 |
@@ -271,20 +261,18 @@ Sesong 2009-2010
 | 2008-09-16 | Jarliga 2008/09 #2 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 7 |
 | 2008-09-02 | Jarliga 2008/09 #1 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 6 |
 
-Sesong 2008-2009
+**Sesong 2007-2008**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2008-06-06 | Jarliga 2008 #2 | [Hans-Oyvind Sagen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220229) | 5 |
 | 2008-06-06 | Jarliga Summer 2008 | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 10 |
 | 2008-05-23 | Jarliga 2008 #1 | [Jarle Eide](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220077) | 5 |
 
-Sesong 2007-2008
+**Sesong 2005-2006**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2006-03-21 | Jarliga 2005/06 #14 | [Kjell Reidar Stokdal](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220264) | 11 |
 | 2006-03-07 | Jarliga 2005/06 #13 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 5 |
 | 2006-02-21 | Jarliga 2005/06 #12 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 5 |
@@ -300,11 +288,10 @@ Sesong 2007-2008
 | 2005-09-06 | Jarliga 2005/06 #2 | [Ingebret Risa](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220216) | 7 |
 | 2005-08-23 | Jarliga 2005/06 #1 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 6 |
 
-Sesong 2005-2006
+**Sesong 2004-2005**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2005-04-12 | Jarliga 2004/05 #16 | [Ingebret Risa](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220216) | 8 |
 | 2005-03-29 | Jarliga 2004/05 #15 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 5 |
 | 2005-03-15 | Jarliga 2004/05 #14 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 5 |
@@ -321,11 +308,10 @@ Sesong 2005-2006
 | 2004-09-01 | Jarliga 2004/05 #3 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 9 |
 | 2004-08-01 | Jarliga 2004/05 #1 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 11 |
 
-Sesong 2004-2005
+**Sesong 2003-2004**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2004-04-01 | Jarliga 2003/04 #11 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 10 |
 | 2004-01-01 | Jarliga 2003/04 #10 | [Hans-Oyvind Sagen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220229) | 9 |
 | 2003-12-01 | Jarliga 2003/04 #8 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 10 |
@@ -338,11 +324,10 @@ Sesong 2004-2005
 | 2003-09-01 | Jarliga 2003/04 #2 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 7 |
 | 2003-09-01 | Jarliga 2003/04 #3 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 6 |
 
-Sesong 2003-2004
+**Sesong 2002-2003**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2003-05-01 | Jarliga 2003 #10 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 8 |
 | 2003-05-01 | Jarliga 2003 #9 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 8 |
 | 2003-04-01 | Jarliga 2003 #7 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 6 |
@@ -354,20 +339,16 @@ Sesong 2003-2004
 | 2003-02-01 | Jarliga 2003 #3 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 10 |
 | 2003-01-01 | Jarliga 2003 #1 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 8 |
 
-Sesong 2002-2003
+**Sesong 2001-2002**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2002-05-02 | Jarliga Spring 2002 #9 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 4 |
 | 2002-04-18 | Jarliga Spring 2002 #8 | [Hans-Oyvind Sagen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220229) | 8 |
 | 2002-04-04 | Jarliga Spring 2002 #7 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 11 |
 | 2002-03-14 | Jarliga Spring 2002 #6 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 9 |
-| 2002-03-02 | KM Jaren 2002 (Jarliga
-Spring 2002 #5) | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 8 |
+| 2002-03-02 | KM Jaren 2002 (Jarliga Spring 2002 #5) | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 8 |
 | 2002-02-14 | Jarliga Spring 2002 #4 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 8 |
 | 2002-01-31 | Jarliga Spring 2002 #3 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 10 |
 | 2002-01-17 | Jarliga Spring 2002 #2 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 7 |
 | 2002-01-03 | Jarliga Spring 2002 #1 | [Frode Fanuel Horvath](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220003) | 9 |
-
-Sesong 2001-2002

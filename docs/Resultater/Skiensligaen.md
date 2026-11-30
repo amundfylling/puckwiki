@@ -1,6 +1,7 @@
-|  |  |  |  |
-|----|----|----|----|
+**Sesong 2008-2009**
+
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2009-04-23 | Skiensligaen 2008/09 #15 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 3 |
 | 2009-04-02 | Skiensligaen 2008/09 #14 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 3 |
 | 2009-03-24 | Skiensligaen 2008/09 #13 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 4 |
@@ -17,11 +18,10 @@
 | 2008-10-22 | Skiensligaen 2008/09 #2 | [Jorn Moldvar](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220182) | 5 |
 | 2008-09-25 | Skiensligaen 2008/09 #1 | [Christian Borchgrevink-Vigeland](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220055) | 4 |
 
-Sesong 2008-2009
+**Sesong 2007-2008**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2008-04-30 | Skiensligaen 2007/08 #32 | [Bard Narve Svendsen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220271) | 4 |
 | 2008-04-23 | Skiensligaen 2007/08 #31 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 4 |
 | 2008-04-16 | Skiensligaen 2007/08 #30 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 3 |
@@ -55,30 +55,27 @@ Sesong 2008-2009
 | 2007-09-05 | Skiensligaen 2007/08 #2 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 5 |
 | 2007-08-29 | Skiensligaen 2007/08 #1 | [Sven Jorgen Johansen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220150) | 6 |
 
-Sesong 2007-2008
+**Sesong 2006-2007**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2006-11-29 | Skiensligaen 2006/07 #2 | [Jorn Moldvar](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220182) | 10 |
 | 2006-10-25 | Skiensligaen 2006/07 #1 | [Geir Hjemas](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220370) | 8 |
 
-Sesong 2006-2007
+**Sesong 2005-2006**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2005-09-21 | Skiensligaen 2005/06 #4 | [Christian Borchgrevink-Vigeland](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220055) | 5 |
 | 2005-09-14 | Skiensligaen 2005/06 #3 | [Christian Borchgrevink-Vigeland](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220055) | 5 |
 | 2005-09-07 | Skiensligaen 2005/06 #2 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 4 |
 | 2005-08-31 | Skiensligaen 2005/06 #1 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 7 |
 | 2005-05-11 | KM Skien Powerpucks 2005 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 7 |
 
-Sesong 2005-2006
+**Sesong 2004-2005**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2005-04-20 | Skiensligaen 2004/05 #31 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 6 |
 | 2005-04-13 | Skiensligaen 2004/05 #30 | [Christian Borchgrevink-Vigeland](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220055) | 4 |
 | 2005-03-30 | Skiensligaen 2004/05 #29 | [Christian Borchgrevink-Vigeland](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220055) | 6 |
@@ -111,11 +108,10 @@ Sesong 2005-2006
 | 2004-09-08 | Skiensligaen 2004/05 #2 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 7 |
 | 2004-09-01 | Skiensligaen 2004/05 #1 | [Jorn Moldvar](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220182) | 10 |
 
-Sesong 2004-2005
+**Sesong 2003-2004**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2004-05-01 | KM Skien Powerpucks 2004 | [Christian Borchgrevink-Vigeland](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220055) | 9 |
 | 2004-04-01 | Skiensligaen 2003/04 #26 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 10 |
 | 2004-04-01 | Skiensligaen 2003/04 #27 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 6 |
@@ -144,11 +140,10 @@ Sesong 2004-2005
 | 2003-09-01 | Skiensligaen 2003/04 #5 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 9 |
 | 2003-08-01 | Skiensligaen 2003/04 #1 | [Christian Borchgrevink-Vigeland](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220055) | 5 |
 
-Sesong 2003-2004
+**Sesong 2002-2003**
 
-|  |  |  |  |
-|----|----|----|----|
 | Dato | Turnering | Vinnar | Deltakarar |
+|----|----|----|----|
 | 2003-04-01 | KM Skien Powerpucks 2003 | [Jorn Moldvar](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220182) | 8 |
 | 2003-04-01 | Skiensligaen 2002/03 #20 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 8 |
 | 2003-04-01 | Skiensligaen 2002/03 #22 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 7 |
@@ -170,5 +165,3 @@ Sesong 2003-2004
 | 2002-12-01 | Skiensligaen 2002/03 #5 | [Asbjorn Solvang](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220258) | 7 |
 | 2002-11-01 | Skiensligaen 2002/03 #1 | [Oystein Boen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220054) | 6 |
 | 2002-11-01 | Skiensligaen 2002/03 #2 | [Svein Inge Omholt](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220196) | 7 |
-
-Sesong 2002-2003

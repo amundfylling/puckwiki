@@ -155,12 +155,12 @@ droppen.
 5.7. Før er gyldig mål kan skåres må minst én av følgende inntreffe:
 
   
-\(a\) Pucken treffer vantet
+(a) Pucken treffer vantet
 
-\(b\) Pucken treffer en annen spillfigur enn angripende senter eller
+(b) Pucken treffer en annen spillfigur enn angripende senter eller
 forsvarende keeper minst 3 sekunder etter dropp.
 
-\(c\) Pucken spilles med vilje til senter. Dersom det er tvil om senter
+(c) Pucken spilles med vilje til senter. Dersom det er tvil om senter
 mottar pucken etter en villet pasning eller ved slump, kan den
 forsvarende spiller (eller tilstedeværende dommer) avgjøre om senter kan
 skåre gyldig mål. Dersom det blir avgjort at senteren ikke kan skåre
