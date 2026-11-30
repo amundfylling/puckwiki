@@ -15,7 +15,8 @@ nettopp Kung Fu Girls ekstra hardt til sitt bryst. Dette er legenden om
 Kung Fu Girls, fortalt av én som var der - og husker det meste. Sånn
 omtrentlig.
 
- Det hele begynte våren 1993.
+![](../images/Kfg_cov2.jpg)
+Det hele begynte våren 1993.
 Scenen er i all hovedsak Studentersamfundet i Trondhjem (heretter
 Samfundet), samt huset på andre siden av Elgeseter gate, Klostergata
 32A. På dette tidspunkt bodde Espen Selbæk, Reidar Sliper, Jon Anders

@@ -42,6 +42,7 @@ nasjon!\
 \
 \
 \
+![Ikke helt enkelt å håve inn fra dette premiebordet...](../../images/Sm96pre1.jpg)
 *Ikke helt enkelt å håve inn fra dette premiebordet...*
 
 Men fortvil ikke, det er også mange grunner til å være med for de som

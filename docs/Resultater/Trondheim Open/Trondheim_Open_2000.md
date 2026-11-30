@@ -219,6 +219,7 @@ begge sider av keeper, så vil de fleste få store problemer. Med tanke på
 hvor fersk Bjørge er i denne sammenhengen , så er det ingen tvil om at
 vi her har med et talent å gjøre.
 
+![Trondheim Open 2000, her fra B-mellomspillet](../../images/Trh00ml2.jpg)
 *Trondheim Open 2000, her fra B-mellomspillet*
 ![Flott innsats av sekreteriatet. Videokanon viste kontinuerlig oppdatert tabellstatus.](../../images/Trh00sek.jpg)
 *Flott innsats av sekreteriatet. Videokanon viste kontinuerlig oppdatert tabellstatus.*
@@ -237,7 +238,8 @@ i kampen, men det er for sent.
 ![Kvalifiseringsmatchen om siste plass i A-mellomspillet ble et internt klubboppgjør mellom Andreas Kristensen og Harald Brattbakk, begge Trondheim Bordhockeyklubb.](../../images/Trh00kva.jpg)
 *Kvalifiseringsmatchen om siste plass i A-mellomspillet ble et internt klubboppgjør mellom Andreas Kristensen og Harald Brattbakk, begge Trondheim Bordhockeyklubb.*
 
- *Andreas Kristensen trakk det lengste strået i kvalifiseringsmatchen til A.*
+![Andreas Kristensen trakk det lengste strået i kvalifiseringsmatchen til A.](../../images/Trh00akr.jpg)
+*Andreas Kristensen trakk det lengste strået i kvalifiseringsmatchen til A.*
 
 ## B-mellomspillet
 
