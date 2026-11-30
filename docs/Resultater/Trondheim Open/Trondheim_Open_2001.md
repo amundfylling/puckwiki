@@ -132,32 +132,34 @@ Hansen - Aasheim 4-1(5-4,3-4,3-2,5-0,4-2)
 
 ## Sluttstilling Trondheim Open 2000
 
-`1.  Øyvind Hansen          A2FPK`\
-`2.  Yngve Aasheim          Trondheim BHK`\
-`3.  Espen Selbæk           Trondheim BHK`\
-`4.  Jarle Eide             Noble Bygdemenn`\
-`5.  Tore Sørheim           A2FPK`\
-`6.  Per Erik Wilsbeck      Terra Spiff`\
-`7.  Pål Bakken             Trondheim BHK`\
-`8.  Trond Selseng          Trondheim BHK`\
-`9.  Andreas Kristensen     Trondheim BHK`\
-`10. Sigbjørn Strømsnes     Trondheim BHK`\
-`11. Daniel Remmem          Trondheim BHK`\
-`12. Espen Moe              Trondheim BHK`\
-`13. Øyvind Rønne           Trondheim BHK`\
-`14. Reidar Sliper          Trondheim BHK`\
-`15. Hans R Brattbakk       Trondheim BHK`\
-`16. Egil Berg              Risvollan BHK`\
-`17. Martin Hermansen       Fredrikstad Puckhoggers`\
-`18. Are Horn               Risvollan BHK`\
-`19. Geir Olsen             Risvollan BHK`\
-`20. Stian Furuhaug         Trondheim BHK`\
-`21. Bård Sundberg          Risvollan BHK`\
-`22. Hallvard Sægrov        Trondheim BHK`\
-`23. Stian Moursund         Spiss Express`\
-`24. Øystein Nesse          Trondheim BHK`\
-`25. Arne Solberg           A2FPK`\
-`26. Asle Skardal`\
-`27. Børre Bækken           Vestpoint Vampire BHK`\
-`28. Peder Mørtvedt         Vestpoint Vampire BHK`\
-`29. A Oftedal`
+```text
+1.  Øyvind Hansen          A2FPK
+2.  Yngve Aasheim          Trondheim BHK
+3.  Espen Selbæk           Trondheim BHK
+4.  Jarle Eide             Noble Bygdemenn
+5.  Tore Sørheim           A2FPK
+6.  Per Erik Wilsbeck      Terra Spiff
+7.  Pål Bakken             Trondheim BHK
+8.  Trond Selseng          Trondheim BHK
+9.  Andreas Kristensen     Trondheim BHK
+10. Sigbjørn Strømsnes     Trondheim BHK
+11. Daniel Remmem          Trondheim BHK
+12. Espen Moe              Trondheim BHK
+13. Øyvind Rønne           Trondheim BHK
+14. Reidar Sliper          Trondheim BHK
+15. Hans R Brattbakk       Trondheim BHK
+16. Egil Berg              Risvollan BHK
+17. Martin Hermansen       Fredrikstad Puckhoggers
+18. Are Horn               Risvollan BHK
+19. Geir Olsen             Risvollan BHK
+20. Stian Furuhaug         Trondheim BHK
+21. Bård Sundberg          Risvollan BHK
+22. Hallvard Sægrov        Trondheim BHK
+23. Stian Moursund         Spiss Express
+24. Øystein Nesse          Trondheim BHK
+25. Arne Solberg           A2FPK
+26. Asle Skardal
+27. Børre Bækken           Vestpoint Vampire BHK
+28. Peder Mørtvedt         Vestpoint Vampire BHK
+29. A Oftedal
+```

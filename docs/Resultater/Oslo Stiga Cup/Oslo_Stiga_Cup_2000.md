@@ -118,25 +118,27 @@ Hansen -Julusmoen 1-4(3-5,3-4,5-6,4-1,1-5)
 
 ## Sluttstilling Stiga Cup 2000
 
-`1. Terje Julusmoen     JBHL`\
-`2. Øyvind Hansen       A2fPK`\
-`3. Tore Lie            St.Hanshaugen Blues`\
-`4. Tore Sørheim            A2fPK`\
-`5. Geir Tonny Brovold      A2fPK`\
-`6. Ulf Grefsgaard      St.Hanshaugen Blues`\
-`7. Anders Enger            OBHK`\
-`8. Roy Persen          St.Hanshaugen Blues`\
-`9. Marius Smaaberg     St.Hanshaugen Blues`\
-`10. Ronny Engene       Terra Spiff`\
-`11. Geir Mykle         LBHT`\
-`12. Jim Nordli         A2fPK`\
-`13. Reidar Sliper      TBHK`\
-`14. Jan Arild Pettersen        TøBHK`\
-`15. Dag Roar Nilsen        Terra Spiff`\
-`16. Kenneth Hansen     TøBHK`\
-`17. Håkon Mauland      A2fPK`\
-`18. Glenn Hansen       TøBHK`\
-`19. Henning Pettersen      `\
-`20. Erlend Årlandsmyr  `\
-`21. Tore Mauland       A2fPK`\
-`22. Gjermund Mauland       A2fPK`
+```text
+1. Terje Julusmoen     JBHL
+2. Øyvind Hansen       A2fPK
+3. Tore Lie            St.Hanshaugen Blues
+4. Tore Sørheim            A2fPK
+5. Geir Tonny Brovold      A2fPK
+6. Ulf Grefsgaard      St.Hanshaugen Blues
+7. Anders Enger            OBHK
+8. Roy Persen          St.Hanshaugen Blues
+9. Marius Smaaberg     St.Hanshaugen Blues
+10. Ronny Engene       Terra Spiff
+11. Geir Mykle         LBHT
+12. Jim Nordli         A2fPK
+13. Reidar Sliper      TBHK
+14. Jan Arild Pettersen        TøBHK
+15. Dag Roar Nilsen        Terra Spiff
+16. Kenneth Hansen     TøBHK
+17. Håkon Mauland      A2fPK
+18. Glenn Hansen       TøBHK
+19. Henning Pettersen      
+20. Erlend Årlandsmyr  
+21. Tore Mauland       A2fPK
+22. Gjermund Mauland       A2fPK
+```

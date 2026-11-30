@@ -126,31 +126,33 @@ Frode Horvath - Øyvind Hansen 3-4 (4-1,4-5,4-3,6-1,2-4,3-7,2-3)
 
 ## Sluttstilling Jæren Open 2001
 
-`Plassering, Navn         Klubb       Rankingpoeng`\
-`1   Øyvind Hansen        A2fPK       60p`\
-`2   Frode Horvath        JBHL        55p`\
-`3   Tor Morten Salte     JBHL        50p`\
-`4   Thomas Bjørge        TBHK        45p`\
-`5   Hans-Øyvind Sagen    Shuffle Utd 40p`\
-`6   Trond Selseng        TBHK        38p`\
-`7   Frode Hagerup        JBHL        36p`\
-`8   Espen Sagen          JBHL        34p`\
-`9   Øyvind Rønne         TBHK        30p`\
-`10  Jim Nordli           A2fPK       29p`\
-`11  Erik Hagerup         JBHL        28p`\
-`12  Jone Andreassen      JBHL        27p`\
-`13  Øystein Nesse        TBHK        26p`\
-`14  A. Mahatma Solberg   A2fPK       25p`\
-`15  Bjørn Hagerup        JBHL        24p`\
-`16  Kjetil Sagen         Shuffle Utd 23p`\
-`17  Roger Eggen          Shuffle Utd 20p`\
-`18  John K. Fjermestad   Blackliners 19p`\
-`19  Bjørge Undheim       JBHL        18p`\
-`20  Svein Hestvaag       Blackliners 17p`\
-`21  Steven Goldfine      Blackliners 16p`\
-`22  Øystein T. Nesse     Shuffle Utd 15p`\
-`23  Thomas Sekse         Shuffle Utd 14p`\
-`24  Kenneth Bakken       JBHL        13p`\
-`25  Don Fidel            H.L.A       12p`\
-`26  Anders Ottesen       Shuffle Utd 11p`\
-`27  Yessir Hockeyvara    H.L.A       10p`
+```text
+Plassering, Navn         Klubb       Rankingpoeng
+1   Øyvind Hansen        A2fPK       60p
+2   Frode Horvath        JBHL        55p
+3   Tor Morten Salte     JBHL        50p
+4   Thomas Bjørge        TBHK        45p
+5   Hans-Øyvind Sagen    Shuffle Utd 40p
+6   Trond Selseng        TBHK        38p
+7   Frode Hagerup        JBHL        36p
+8   Espen Sagen          JBHL        34p
+9   Øyvind Rønne         TBHK        30p
+10  Jim Nordli           A2fPK       29p
+11  Erik Hagerup         JBHL        28p
+12  Jone Andreassen      JBHL        27p
+13  Øystein Nesse        TBHK        26p
+14  A. Mahatma Solberg   A2fPK       25p
+15  Bjørn Hagerup        JBHL        24p
+16  Kjetil Sagen         Shuffle Utd 23p
+17  Roger Eggen          Shuffle Utd 20p
+18  John K. Fjermestad   Blackliners 19p
+19  Bjørge Undheim       JBHL        18p
+20  Svein Hestvaag       Blackliners 17p
+21  Steven Goldfine      Blackliners 16p
+22  Øystein T. Nesse     Shuffle Utd 15p
+23  Thomas Sekse         Shuffle Utd 14p
+24  Kenneth Bakken       JBHL        13p
+25  Don Fidel            H.L.A       12p
+26  Anders Ottesen       Shuffle Utd 11p
+27  Yessir Hockeyvara    H.L.A       10p
+```

@@ -214,51 +214,53 @@ E Selbæk - Ø Hansen 4-1(4-3,3-1,2-1,0-5,4-0)
 
 ## Sluttstilling Nidorospokalen 2001
 
-`1 E Selbæk     TBHK            80`\
-`2 Ø Hansen     A2fPK           70`\
-`3 F Hórváth        JBHL            65`\
-`4 T Lie        St.Hanshaugen Blues 60`\
-`5 T Sørheim        A2fPK           55`\
-`6 P Bakken     TBHK            52`\
-`7 J Eide       KvBHK           49`\
-`8 Y Aasheim        TBHK            46`\
-`9 G T Brovold      A2fPK           44`\
-`10 T Julusmoen     JBHL            43`\
-`11 T M Salte       JBHL            42`\
-`12 U T Grefsgård   St. Hanshaugen Blues    41`\
-`13 A Kristensen        TBHK            40`\
-`14 J Nordli        A2fPK           39`\
-`15 T Selseng       TBHK            38`\
-`16 T Bjørge        TBHK            37`\
-`17 F Hagerup       JBHL            34`\
-`18 T E Maurseth        JBHL            33`\
-`19 B Salte     JBHL            32`\
-`20 G Gudmestad     JBHL            31`\
-`21 E Hagerup       JBHL            30`\
-`22 B Undheim       JBHL            29`\
-`23 H Ø Sagen       Shuffle United      28`\
-`24 Ø Rønne     TBHK            27`\
-`25 H Pettersen     TøBHK           26`\
-`26 G Hansen        TøBHK           25`\
-`27 T Caspersen     Blackliners     24`\
-`28 E Sagen     Shuffle United      23`\
-`29 O Idland        JBHL            22`\
-`30 K Hansen        TøBHK           21`\
-`31 B Hagerup       JBHL            20`\
-`32 K Sagen     Shuffle United      19`\
-`33 R Eggen     Shuffle United      18`\
-`34 S Goldfine      Blackliners     17`\
-`35 S F Hestvaag        Blackliners     16`\
-`36 H Sægrov        TBHK            15`\
-`37 C Brekken       JBHL            14`\
-`38 K Bakken        JBHL            13`\
-`39 J Aardal        JBHL            12`\
-`40 A Mathisen      TøBHK           11`\
-`41 Ø Åmli      TøBHK           10`\
-`42 Ø T Nesse       Shuffle United      9`\
-`43 S Larsen        TøBHK           8`\
-`44 T Sekse     Shuffle United      7`\
-`45 G Maurland      A2fPK           6`\
-`46 A Ottesen       Shuffle United      5`\
-`47 O Hustoft       JBHL            4`\
-`48 O A Oddane      JBHL            3`
+```text
+1 E Selbæk     TBHK            80
+2 Ø Hansen     A2fPK           70
+3 F Hórváth        JBHL            65
+4 T Lie        St.Hanshaugen Blues 60
+5 T Sørheim        A2fPK           55
+6 P Bakken     TBHK            52
+7 J Eide       KvBHK           49
+8 Y Aasheim        TBHK            46
+9 G T Brovold      A2fPK           44
+10 T Julusmoen     JBHL            43
+11 T M Salte       JBHL            42
+12 U T Grefsgård   St. Hanshaugen Blues    41
+13 A Kristensen        TBHK            40
+14 J Nordli        A2fPK           39
+15 T Selseng       TBHK            38
+16 T Bjørge        TBHK            37
+17 F Hagerup       JBHL            34
+18 T E Maurseth        JBHL            33
+19 B Salte     JBHL            32
+20 G Gudmestad     JBHL            31
+21 E Hagerup       JBHL            30
+22 B Undheim       JBHL            29
+23 H Ø Sagen       Shuffle United      28
+24 Ø Rønne     TBHK            27
+25 H Pettersen     TøBHK           26
+26 G Hansen        TøBHK           25
+27 T Caspersen     Blackliners     24
+28 E Sagen     Shuffle United      23
+29 O Idland        JBHL            22
+30 K Hansen        TøBHK           21
+31 B Hagerup       JBHL            20
+32 K Sagen     Shuffle United      19
+33 R Eggen     Shuffle United      18
+34 S Goldfine      Blackliners     17
+35 S F Hestvaag        Blackliners     16
+36 H Sægrov        TBHK            15
+37 C Brekken       JBHL            14
+38 K Bakken        JBHL            13
+39 J Aardal        JBHL            12
+40 A Mathisen      TøBHK           11
+41 Ø Åmli      TøBHK           10
+42 Ø T Nesse       Shuffle United      9
+43 S Larsen        TøBHK           8
+44 T Sekse     Shuffle United      7
+45 G Maurland      A2fPK           6
+46 A Ottesen       Shuffle United      5
+47 O Hustoft       JBHL            4
+48 O A Oddane      JBHL            3
+```

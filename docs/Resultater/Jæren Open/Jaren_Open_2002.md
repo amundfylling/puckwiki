@@ -135,34 +135,36 @@ Selbæk - Lie 4-3 (1-4,1-4,7-1,6-1,5-2,1-4,4-1)
 
 ## Sluttstilling Jæren Open 2002
 
-`                                                 Ligapoeng   Rankingpoeng`\
-`1.  Espen Selbæk               Trondheim BHK         60           60`\
-`2.  Tore Lie                   Sankthanshaugen Blues 55           55`\
-`3.  Tore Sørheim               A2FPK                 50           50`\
-`4.  Frode Horvath              Jæren BHL             45           45`\
-`5.  Øyvind Hansen              A2FPK                 40           40`\
-`6.  Daniel Remmem              Trondheim BHK         38           38`\
-`7.  Øyvind Rønne               Trondheim BHK         36           36`\
-`8.  Hans Øyvind Sagen          Shuffle United        34           34`\
-`9.  Dag Roar Nilsen            Terra Spiff           30           30`\
-`10. Arne Mahatma Solberg       A2FPK                 29           29`\
-`11. Trond Selseng              Trondheim BHK         28           28`\
-`12. Trygve Lie                 Pravda BHK            27           27`\
-`13. Jim Nordli                 A2FPK                 26           26`\
-`14. Carl F Hersoug             Trondheim BHK         25           25`\
-`15. Jone Andreassen            Jæren BHL             24           24`\
-`16. Bjørn Hagerup              Jæren BHL             23           23`\
-`17. Frode Hagerup              Jæren BHL             20           20`\
-`18. Thomas Bjørge              Trondheim BHK         19           19`\
-`19. Vidar Hauan                Risvollan BHK         18           18`\
-`20. Roger Eggen                Shuffle United        17           17`\
-`21. Kjetil Sagen               Shuffle Wednesday     16           16`\
-`22. Jacob Aardal               Jæren BHL             15           15`\
-`23. Svein F Hestvaag           Blackliners           14           14`\
-`24. Kenneth Bakken             Jæren BHL             13           13`\
-`25. Morten Hana                Blackliners           12           12`\
-`26. Thomas Sekse               Shuffle United        11           11`\
-`27. Øystein T Nesse            Shuffle United        10           10`\
-`28. Tim Tigges                 German Gorillaz        9            9`\
-`29. Anders Øen                 Shuffle United         8            8`\
-`30. Frode Sleveland            Jæren BHL              7            7`
+```text
+                                                 Ligapoeng   Rankingpoeng
+1.  Espen Selbæk               Trondheim BHK         60           60
+2.  Tore Lie                   Sankthanshaugen Blues 55           55
+3.  Tore Sørheim               A2FPK                 50           50
+4.  Frode Horvath              Jæren BHL             45           45
+5.  Øyvind Hansen              A2FPK                 40           40
+6.  Daniel Remmem              Trondheim BHK         38           38
+7.  Øyvind Rønne               Trondheim BHK         36           36
+8.  Hans Øyvind Sagen          Shuffle United        34           34
+9.  Dag Roar Nilsen            Terra Spiff           30           30
+10. Arne Mahatma Solberg       A2FPK                 29           29
+11. Trond Selseng              Trondheim BHK         28           28
+12. Trygve Lie                 Pravda BHK            27           27
+13. Jim Nordli                 A2FPK                 26           26
+14. Carl F Hersoug             Trondheim BHK         25           25
+15. Jone Andreassen            Jæren BHL             24           24
+16. Bjørn Hagerup              Jæren BHL             23           23
+17. Frode Hagerup              Jæren BHL             20           20
+18. Thomas Bjørge              Trondheim BHK         19           19
+19. Vidar Hauan                Risvollan BHK         18           18
+20. Roger Eggen                Shuffle United        17           17
+21. Kjetil Sagen               Shuffle Wednesday     16           16
+22. Jacob Aardal               Jæren BHL             15           15
+23. Svein F Hestvaag           Blackliners           14           14
+24. Kenneth Bakken             Jæren BHL             13           13
+25. Morten Hana                Blackliners           12           12
+26. Thomas Sekse               Shuffle United        11           11
+27. Øystein T Nesse            Shuffle United        10           10
+28. Tim Tigges                 German Gorillaz        9            9
+29. Anders Øen                 Shuffle United         8            8
+30. Frode Sleveland            Jæren BHL              7            7
+```

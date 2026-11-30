@@ -140,37 +140,39 @@ Lie - Hansen 2-4 (3-6, 2-1, 0-5, 2-4, 3-0, 3-7)
 
 ## Sluttstilling A2FPK Cup 2002
 
-`Plassering, Navn              Klubb               Ligapoeng    Rankingpoeng`\
-`1.  Øyvind Hansen             A2FPK                   60            60`\
-`2.  Tore Lie                  Sankthanshaugen Blues   55            55`\
-`3.  Espen Selbæk              Trondheim BHK           50            50`\
-`4.  Daniel Remmem             Trondheim BHK           45            45`\
-`5.  Henrik Brodin             TK Tigers(S)            40            --`\
-`6.  Dag Roar Nilsen           Terra Spiff             38            40`\
-`7.  Geir Tonny Brovold        A2FPK                   36            38`\
-`8.  Pål Bakken                Trondheim BHK           34            36`\
-`9.  Egil Berg                 Risvollan BHK           30            34`\
-`10. Martin Brodin             TK Tigers (S)           29            --`\
-`11. Yngve Aasheim             Trondheim BHK           28            30`\
-`12. Are Horn                  Risvollan BHK           27            29`\
-`13. Trygve Lie                Pravda BHK              26            28`\
-`14. Terje Julusmoen           LLL3                    25            27`\
-`15. John Wreland              Blue Bullets (S)        24            --`\
-`16. Marius Smaaberg           Sankthanshaugen Blues   23            26`\
-`17. Carl F Hersoug            Trondheim BHK           20            25`\
-`18. Martin Hermansen          Fredrikstad PuckHoggers 19            24`\
-`19. Roy Persen                Sankthanshaugen Blues   18            23`\
-`20. Øystein Nesse             Trondheim BHK           17            20`\
-`21. Simen Johansen            Manglerud Star          16            19`\
-`22. Ronny Engene              Terra Spiff             15            18`\
-`23. Jørn Moldvær              Tønsberg BHK            14            17`\
-`24. Jørn Skjeveland           Fredrikstad PuckHoggers 13            16`\
-`25. Arne Mahatma Solberg      A2FPK                   12            15`\
-`26. Trond Selseng             Trondheim BHK           11            14`\
-`27. Martin Aasbrenn           Fredrikstad PuckHoggers 10            13`\
-`28. Ulf Grefsgaard            Sankthanshaugen Blues    9            12`\
-`29. Magnus Boivie             Blue Bullets (S)         8            --`\
-`30. Jim Nordli                A2FPK                    7            11`\
-`31. Morten Johannessen        Fredrikstad PuckHoggers  6            10`\
-`32. Roger Bashir              Tønsberg BHK             5             9`\
-`33. Øystein Omli              Tønsberg BHK             4             8`
+```text
+Plassering, Navn              Klubb               Ligapoeng    Rankingpoeng
+1.  Øyvind Hansen             A2FPK                   60            60
+2.  Tore Lie                  Sankthanshaugen Blues   55            55
+3.  Espen Selbæk              Trondheim BHK           50            50
+4.  Daniel Remmem             Trondheim BHK           45            45
+5.  Henrik Brodin             TK Tigers(S)            40            --
+6.  Dag Roar Nilsen           Terra Spiff             38            40
+7.  Geir Tonny Brovold        A2FPK                   36            38
+8.  Pål Bakken                Trondheim BHK           34            36
+9.  Egil Berg                 Risvollan BHK           30            34
+10. Martin Brodin             TK Tigers (S)           29            --
+11. Yngve Aasheim             Trondheim BHK           28            30
+12. Are Horn                  Risvollan BHK           27            29
+13. Trygve Lie                Pravda BHK              26            28
+14. Terje Julusmoen           LLL3                    25            27
+15. John Wreland              Blue Bullets (S)        24            --
+16. Marius Smaaberg           Sankthanshaugen Blues   23            26
+17. Carl F Hersoug            Trondheim BHK           20            25
+18. Martin Hermansen          Fredrikstad PuckHoggers 19            24
+19. Roy Persen                Sankthanshaugen Blues   18            23
+20. Øystein Nesse             Trondheim BHK           17            20
+21. Simen Johansen            Manglerud Star          16            19
+22. Ronny Engene              Terra Spiff             15            18
+23. Jørn Moldvær              Tønsberg BHK            14            17
+24. Jørn Skjeveland           Fredrikstad PuckHoggers 13            16
+25. Arne Mahatma Solberg      A2FPK                   12            15
+26. Trond Selseng             Trondheim BHK           11            14
+27. Martin Aasbrenn           Fredrikstad PuckHoggers 10            13
+28. Ulf Grefsgaard            Sankthanshaugen Blues    9            12
+29. Magnus Boivie             Blue Bullets (S)         8            --
+30. Jim Nordli                A2FPK                    7            11
+31. Morten Johannessen        Fredrikstad PuckHoggers  6            10
+32. Roger Bashir              Tønsberg BHK             5             9
+33. Øystein Omli              Tønsberg BHK             4             8
+```

@@ -158,35 +158,37 @@ E Selbæk - Ø Hansen 4-1 (1-5, 2-0, 5-0, 3-2, 5-1)
 
 ## Sluttstilling Sandnes Open 2002
 
-`1  Espen Selbæk, Trondheim BHK       60p`\
-`2  Øyvind Hansen, A2FPK              55p`\
-`3  Terje Julusmoen, LLL2             50p`\
-`4  Are Horn, Risvollan BHK           45p`\
-`5  Dag Roar Nilsen, Terra Spiff      40p`\
-`6  Egil Berg, Risvollan BHK          38p`\
-`7  Martin Hermansen, Fredrikstad PH  36p`\
-`8  Marius Smaaberg, Sth Blues        34p`\
-`9  Jørn Skjeveland, Fredrikstad PH   30p`\
-`10 Pål Bakken, Trondheim BHK         29p`\
-`11 Tore Sørheim, A2FPK               28p`\
-`12 Trond Ludviksen, Fredrikstad PH   27p`\
-`13 Jon Arild Pettersen, Tønsberg BHK 26p`\
-`14 Dag M Nielsen, Fredrikstad PH     25p`\
-`15 Kenneth Hansen, Tønsberg BHK      24p`\
-`16 Jim Nordli, A2FPK                 23p`\
-`17 Jørn Moldvær, Tønsberg BHK        20p`\
-`18 Morten Johannessen,Fredrikstad PH 19p`\
-`19 Øystein Nesse, Trondheim BHK      18p`\
-`20 Glenn Hansen, Tønsberg BHK        17p`\
-`21 Tore Mauland, Aschehoug BHK       16p`\
-`22 Henning Risvold, Tønsberg BHK     15p`\
-`23 Simen Johansen, Manglerud Star    14p`\
-`24 Jan Vidar Jacobsen,Fredrikstad PH 13p`\
-`25 Martin Aasbrenn, Fredrikstad PH   12p`\
-`26 Roger Bashir, Tønsberg BHK        11p`\
-`27 Geir Arne Brenna, Tønsberg BHK    10p`\
-`28 Harald Riisnæs,                    9p`\
-`29 Lennart Novsjø, Tønsberg BHK       8p`\
-`30 Vidar Hauan, Risvollan BHK         7p`\
-`31 Sigmund Larsen, Tønsberg BHK       6p`\
-`32 Øystein Omli, Tønsberg BHK         5p`
+```text
+1  Espen Selbæk, Trondheim BHK       60p
+2  Øyvind Hansen, A2FPK              55p
+3  Terje Julusmoen, LLL2             50p
+4  Are Horn, Risvollan BHK           45p
+5  Dag Roar Nilsen, Terra Spiff      40p
+6  Egil Berg, Risvollan BHK          38p
+7  Martin Hermansen, Fredrikstad PH  36p
+8  Marius Smaaberg, Sth Blues        34p
+9  Jørn Skjeveland, Fredrikstad PH   30p
+10 Pål Bakken, Trondheim BHK         29p
+11 Tore Sørheim, A2FPK               28p
+12 Trond Ludviksen, Fredrikstad PH   27p
+13 Jon Arild Pettersen, Tønsberg BHK 26p
+14 Dag M Nielsen, Fredrikstad PH     25p
+15 Kenneth Hansen, Tønsberg BHK      24p
+16 Jim Nordli, A2FPK                 23p
+17 Jørn Moldvær, Tønsberg BHK        20p
+18 Morten Johannessen,Fredrikstad PH 19p
+19 Øystein Nesse, Trondheim BHK      18p
+20 Glenn Hansen, Tønsberg BHK        17p
+21 Tore Mauland, Aschehoug BHK       16p
+22 Henning Risvold, Tønsberg BHK     15p
+23 Simen Johansen, Manglerud Star    14p
+24 Jan Vidar Jacobsen,Fredrikstad PH 13p
+25 Martin Aasbrenn, Fredrikstad PH   12p
+26 Roger Bashir, Tønsberg BHK        11p
+27 Geir Arne Brenna, Tønsberg BHK    10p
+28 Harald Riisnæs,                    9p
+29 Lennart Novsjø, Tønsberg BHK       8p
+30 Vidar Hauan, Risvollan BHK         7p
+31 Sigmund Larsen, Tønsberg BHK       6p
+32 Øystein Omli, Tønsberg BHK         5p
+```

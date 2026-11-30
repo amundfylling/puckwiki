@@ -140,35 +140,37 @@ Selbæk - Hansen 4-2 (4-2,4-3,2-3,4-3,2-3s,3-2s)
 
 ## Sluttstilling Sandnes Open 2003
 
-`                                                 Ligapoeng   Rankingpoeng`\
-`1.  Espen Selbæk               Trondheim BHK         60           60`\
-`2.  Øyvind Hansen              A2FPK                 55           55`\
-`3.  Tore Lie                   Sankthanshaugen Blues 50           50`\
-`4.  Frode Horvath              Kvernaland BHK        45           45`\
-`5.  Jarle Eide                 Kvernaland BHK        40           40`\
-`6.  Geir Tonny Brovold         A2FPK                 38           38`\
-`7.  Daniel Remmem              Trondheim BHK         36           36`\
-`8.  Yngve Aasheim              Trondheim BHK         34           34`\
-`9.  Trygve Lie                 Pravda BHK            30           30`\
-`10. Dag Roar Nilsen            Terra Spiff           29           29`\
-`11. Arne Mahatma Solberg       A2FPK                 28           28`\
-`12. Trond Selseng              Trondheim BHK         27           27`\
-`13. Hans-Øyvind Sagen          Shuffle United        26           26`\
-`14. Jim Nordli                 A2FPK                 25           25`\
-`15. Øyvind Rønne               Trondheim BHK         24           24`\
-`16. Pål Bakken                 Trondheim BHK         23           23`\
-`17. Øystein Nesse              Trondheim BHK         20           20`\
-`18. Carl Fredrik Hersoug       Trondheim BHK         19           19`\
-`19. Frode Hagerup              Jæren BHL             18           18`\
-`20. Roger Eggen                Shuffle United        17           17`\
-`21. Arve Oftedal               Kvernaland BHK        16           16`\
-`22. Espen Sagen                Shuffle United        15           15`\
-`23. Kjetil Sagen               Shuffle United        14           14`\
-`24. Svein F Hestvaag           Blackliners           13           13`\
-`25. Bjørge Undheim             Jæren BHL             12           12`\
-`26. Morten Hana                Blackliners           11           11`\
-`27. Øystein T. Nesse           Shuffle United        10           10`\
-`28. Tim Tigges                 Blackliners            9            9`\
-`29. Henriette Hestvaag                                8            8`\
-`30. Anders Ottesen             Shuffle United         7            7`\
-`31. Trine Tønnesen                                    6            6`
+```text
+                                                 Ligapoeng   Rankingpoeng
+1.  Espen Selbæk               Trondheim BHK         60           60
+2.  Øyvind Hansen              A2FPK                 55           55
+3.  Tore Lie                   Sankthanshaugen Blues 50           50
+4.  Frode Horvath              Kvernaland BHK        45           45
+5.  Jarle Eide                 Kvernaland BHK        40           40
+6.  Geir Tonny Brovold         A2FPK                 38           38
+7.  Daniel Remmem              Trondheim BHK         36           36
+8.  Yngve Aasheim              Trondheim BHK         34           34
+9.  Trygve Lie                 Pravda BHK            30           30
+10. Dag Roar Nilsen            Terra Spiff           29           29
+11. Arne Mahatma Solberg       A2FPK                 28           28
+12. Trond Selseng              Trondheim BHK         27           27
+13. Hans-Øyvind Sagen          Shuffle United        26           26
+14. Jim Nordli                 A2FPK                 25           25
+15. Øyvind Rønne               Trondheim BHK         24           24
+16. Pål Bakken                 Trondheim BHK         23           23
+17. Øystein Nesse              Trondheim BHK         20           20
+18. Carl Fredrik Hersoug       Trondheim BHK         19           19
+19. Frode Hagerup              Jæren BHL             18           18
+20. Roger Eggen                Shuffle United        17           17
+21. Arve Oftedal               Kvernaland BHK        16           16
+22. Espen Sagen                Shuffle United        15           15
+23. Kjetil Sagen               Shuffle United        14           14
+24. Svein F Hestvaag           Blackliners           13           13
+25. Bjørge Undheim             Jæren BHL             12           12
+26. Morten Hana                Blackliners           11           11
+27. Øystein T. Nesse           Shuffle United        10           10
+28. Tim Tigges                 Blackliners            9            9
+29. Henriette Hestvaag                                8            8
+30. Anders Ottesen             Shuffle United         7            7
+31. Trine Tønnesen                                    6            6
+```

@@ -215,55 +215,57 @@ Hansen - Lie 2-4 (1-4,5-4,2-4,3-6,4-2,2-7)
 
 ## Sluttstilling Individuelt NM 2002
 
-`1  Tore Lie           Sth Blues       70p`\
-`2  Øyvind Hansen      A2FPK           60p`\
-`3  Geir T Brovold     A2FPK           55p`\
-`4  Espen Selbæk       Trondheim BHK   50p`\
-`5  Tore Sørheim       A2FPK           45p`\
-`6  Terje Julusmoen    LLL2            42p`\
-`7  Yngve Aasheim      Trondheim BHK   39p`\
-`8  Dag Roar Nilsen    Terra Spiff     36p`\
-`9  Per E Wilsbeck     Terra Spiff     34p`\
-`10 Jarle Eide         K50             33p`\
-`11 Pål Bakken         Trondheim BHK   32p`\
-`12 Are Horn           Risvollan BHK   31p`\
-`13 Egil Berg          Risvollan BHK   30p`\
-`14 Marius Smaaberg    Sth Blues       29p`\
-`15 Øyvind Rønne       Trondheim BHK   28p`\
-`16 Hans Ø Sagen       Shuffle United  27p`\
-`17 Thomas Bjørge      Trondheim BHK   24p`\
-`18 Roy Persen         Sth Blues       23p`\
-`19 Jim Nordli         A2FPK           22p`\
-`20 Andreas Kristensen Trondheim BHK   21p`\
-`21 Kjetil Sagen       Shuffle United  20p`\
-`22 Arne M Solberg     A2fPK           19p`\
-`23 Daniel Remmem      Trondheim BHK   18p`\
-`24 Carl F Hersoug     Trondheim BHK   17p`\
-`25 Trond Selseng      Trondheim BHK   16p`\
-`26 Reidar Sliper      Trondheim BHK   15p`\
-`27 Trygve Lie         Pravda BHK      14p`\
-`28 Øystein Nesse      Trondheim BHK   13p`\
-`29 Martin Aasbrenn    Fredrikstad PH  12p`\
-`30 Ole Hjørungnes     Trondheim BHK   11p`\
-`31 Roger Bashir       Tønsberg BHK    10p`\
-`32 Hallvard Sægrov    Trondheim BHK    9p`\
-`33 Peder Mørtvedt     Westpoint Vamp   8p`\
-`34 Vidar Hauan        Risvollan BHK    7p`\
-`35 Børre Bækken       Westpoint Vamp   6p`\
-`36 Bård Sundberg      Risvollan BHK    5p`\
-`37 Stian R Moursund   Spiss Express    4p`\
-`38 Svein Hestvaag     Blackliners      3p`\
-`39 Ken R Andersen     CGE&Y            2p`\
-`40 Geir Olsen         Risvollan BHK    1p`\
-`41 Fredrik Andersen   Haugsbygd BHK    0p`\
-`42 Ole A Hustoft      Risvollan BHK    0p`\
-`43 Henrik Aamodt      Haugsbygd BHK    0p`\
-`44 Arve Oftedal       K50              0p`\
-`45 Jørgen Teslo       Haugsbygd BHK    0p`\
-`46 Rune Ydstie        Risvollan BHK    0p`\
-`47 Sigbjørn Strømsnes Trondheim BHK    0p`\
-`48 Stian Furuhaug     Risvollan BHK    0p`\
-`49 Anders Flatås      CGE&Y            0p`\
-`50 Tom Kjeldsberg     Risvollan BHK    0p`\
-`51 Olav Haugan        Westpoint Vamp.  0p`\
-`52 Ådne S Trodahl     K50              0p`
+```text
+1  Tore Lie           Sth Blues       70p
+2  Øyvind Hansen      A2FPK           60p
+3  Geir T Brovold     A2FPK           55p
+4  Espen Selbæk       Trondheim BHK   50p
+5  Tore Sørheim       A2FPK           45p
+6  Terje Julusmoen    LLL2            42p
+7  Yngve Aasheim      Trondheim BHK   39p
+8  Dag Roar Nilsen    Terra Spiff     36p
+9  Per E Wilsbeck     Terra Spiff     34p
+10 Jarle Eide         K50             33p
+11 Pål Bakken         Trondheim BHK   32p
+12 Are Horn           Risvollan BHK   31p
+13 Egil Berg          Risvollan BHK   30p
+14 Marius Smaaberg    Sth Blues       29p
+15 Øyvind Rønne       Trondheim BHK   28p
+16 Hans Ø Sagen       Shuffle United  27p
+17 Thomas Bjørge      Trondheim BHK   24p
+18 Roy Persen         Sth Blues       23p
+19 Jim Nordli         A2FPK           22p
+20 Andreas Kristensen Trondheim BHK   21p
+21 Kjetil Sagen       Shuffle United  20p
+22 Arne M Solberg     A2fPK           19p
+23 Daniel Remmem      Trondheim BHK   18p
+24 Carl F Hersoug     Trondheim BHK   17p
+25 Trond Selseng      Trondheim BHK   16p
+26 Reidar Sliper      Trondheim BHK   15p
+27 Trygve Lie         Pravda BHK      14p
+28 Øystein Nesse      Trondheim BHK   13p
+29 Martin Aasbrenn    Fredrikstad PH  12p
+30 Ole Hjørungnes     Trondheim BHK   11p
+31 Roger Bashir       Tønsberg BHK    10p
+32 Hallvard Sægrov    Trondheim BHK    9p
+33 Peder Mørtvedt     Westpoint Vamp   8p
+34 Vidar Hauan        Risvollan BHK    7p
+35 Børre Bækken       Westpoint Vamp   6p
+36 Bård Sundberg      Risvollan BHK    5p
+37 Stian R Moursund   Spiss Express    4p
+38 Svein Hestvaag     Blackliners      3p
+39 Ken R Andersen     CGE&Y            2p
+40 Geir Olsen         Risvollan BHK    1p
+41 Fredrik Andersen   Haugsbygd BHK    0p
+42 Ole A Hustoft      Risvollan BHK    0p
+43 Henrik Aamodt      Haugsbygd BHK    0p
+44 Arve Oftedal       K50              0p
+45 Jørgen Teslo       Haugsbygd BHK    0p
+46 Rune Ydstie        Risvollan BHK    0p
+47 Sigbjørn Strømsnes Trondheim BHK    0p
+48 Stian Furuhaug     Risvollan BHK    0p
+49 Anders Flatås      CGE&Y            0p
+50 Tom Kjeldsberg     Risvollan BHK    0p
+51 Olav Haugan        Westpoint Vamp.  0p
+52 Ådne S Trodahl     K50              0p
+```

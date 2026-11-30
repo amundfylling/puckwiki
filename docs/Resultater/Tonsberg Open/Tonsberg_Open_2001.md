@@ -125,26 +125,28 @@ P Bakken - T Sørheim 0-4 (5-7,4-5,3-4sd,2-5)
 
 ## Sluttstilling Tønsberg Open 2001
 
-`1. Øyvind Hansen       60p`\
-`2. Geir T Brovold      55p`\
-`3. Tore Sørheim        50p`\
-`4. Pål Bakken          45p`\
-`5. Marius Smaaberg     40p`\
-`6. Morten Johannessen  38p`\
-`7. Jon Arild Pettersen 36p`\
-`8. Ulf Grefsgaard      34p`\
-`9. Martin Hermansen    30p`\
-`10. Dag Roar Nilsen    29p`\
-`11. Roy Persen         28p`\
-`12. Jim Nordli         27p`\
-`13. Bård Bakken        26p`\
-`14. Kenneth Hansen     25p`\
-`15. Øystein Omli       24p`\
-`16. Herman Lerfald     23p`\
-`17. Jørn Moldvær       20p`\
-`18. Henning Pettersen  19p`\
-`19. Asbjørn Fossli     18p`\
-`20. Knut Arne Norstad  17p`\
-`21. Geir Arne Brenna   16p`\
-`22. Roger Bashir       15p`\
-`23. Thomas Lunder      14p`
+```text
+1. Øyvind Hansen       60p
+2. Geir T Brovold      55p
+3. Tore Sørheim        50p
+4. Pål Bakken          45p
+5. Marius Smaaberg     40p
+6. Morten Johannessen  38p
+7. Jon Arild Pettersen 36p
+8. Ulf Grefsgaard      34p
+9. Martin Hermansen    30p
+10. Dag Roar Nilsen    29p
+11. Roy Persen         28p
+12. Jim Nordli         27p
+13. Bård Bakken        26p
+14. Kenneth Hansen     25p
+15. Øystein Omli       24p
+16. Herman Lerfald     23p
+17. Jørn Moldvær       20p
+18. Henning Pettersen  19p
+19. Asbjørn Fossli     18p
+20. Knut Arne Norstad  17p
+21. Geir Arne Brenna   16p
+22. Roger Bashir       15p
+23. Thomas Lunder      14p
+```

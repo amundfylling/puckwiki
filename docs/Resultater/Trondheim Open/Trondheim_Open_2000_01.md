@@ -136,34 +136,36 @@ Julusmoen - Lie 0-4(1-2,1-3,3-5,0-2)
 
 ## Sluttstilling Trondheim Open 2000
 
-`1.  Tore Lie           Sankthanshaugen Blues`\
-`2.  Terje Julusmoen        Jæren BHL`\
-`3.  Espen Selbæk       Trondheim BHK`\
-`4.  Marius Smaaberg        Sankthanshaugen Blues`\
-`5.  Per Erik Wilsbeck      Terra Spiff`\
-`6.  Yngve Aasheim      Trondheim BHK`\
-`7.  Tore Sørheim       A2FPK`\
-`8.  Geir Tonny Brovold     A2FPK`\
-`9.  Pål Bakken         Trondheim BHK`\
-`10. Øyvind Hansen      A2FPK`\
-`11. Jim Nordli         A2FPK`\
-`12. Trond Selseng      Trondheim BHK`\
-`13. Andreas Kristensen     Trondheim BHK`\
-`14. Reidar Sliper      Trondheim BHK`\
-`15. Stig Ulvær         Trondheim BHK`\
-`16. Thomas Bjørge      Trondheim BHK`\
-`17. Lars Nordmark      Trondheim BHK`\
-`18. Fredrik Jonsson        Megler Smekk`\
-`19. Øyvind Rønne       Trondheim BHK`\
-`20. Anders Christensen     Klubbløs`\
-`21. Arve Beckstrøm     Concrea`\
-`22. Robert Høstland        Klubbløs`\
-`23. Hans Rickard Brattbakk Trondheim BHK`\
-`24. Jon Kristian Kristensen    Trondheim BHK`\
-`25. Stian Moursund     Spiss Express`\
-`26. Jens Sørum         Spiss Express`\
-`27. Hallvard Sægrov        Trondheim BHK`\
-`28. Asle Skardal       Klubbløs`\
-`29. Stefan Pettersen       Atlet-klubben 1945`\
-`30. Håkon Mosseby      Spiss Express`\
-`31. Mats Nordmark      Trondheim BHK`
+```text
+1.  Tore Lie           Sankthanshaugen Blues
+2.  Terje Julusmoen        Jæren BHL
+3.  Espen Selbæk       Trondheim BHK
+4.  Marius Smaaberg        Sankthanshaugen Blues
+5.  Per Erik Wilsbeck      Terra Spiff
+6.  Yngve Aasheim      Trondheim BHK
+7.  Tore Sørheim       A2FPK
+8.  Geir Tonny Brovold     A2FPK
+9.  Pål Bakken         Trondheim BHK
+10. Øyvind Hansen      A2FPK
+11. Jim Nordli         A2FPK
+12. Trond Selseng      Trondheim BHK
+13. Andreas Kristensen     Trondheim BHK
+14. Reidar Sliper      Trondheim BHK
+15. Stig Ulvær         Trondheim BHK
+16. Thomas Bjørge      Trondheim BHK
+17. Lars Nordmark      Trondheim BHK
+18. Fredrik Jonsson        Megler Smekk
+19. Øyvind Rønne       Trondheim BHK
+20. Anders Christensen     Klubbløs
+21. Arve Beckstrøm     Concrea
+22. Robert Høstland        Klubbløs
+23. Hans Rickard Brattbakk Trondheim BHK
+24. Jon Kristian Kristensen    Trondheim BHK
+25. Stian Moursund     Spiss Express
+26. Jens Sørum         Spiss Express
+27. Hallvard Sægrov        Trondheim BHK
+28. Asle Skardal       Klubbløs
+29. Stefan Pettersen       Atlet-klubben 1945
+30. Håkon Mosseby      Spiss Express
+31. Mats Nordmark      Trondheim BHK
+```

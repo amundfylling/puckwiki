@@ -170,43 +170,45 @@ Stig Ihle - Rensmoen 4-2
 
 ## Sluttstilling
 
-`nr navn    klubb`\
-`1. Stig Ihle   Lorenskog BHK`\
-`2. Tommy Rensmoen  Lorenskog BHK`\
-`3. Rudi Johannessen    BHK Rookie`\
-`4. Geir Myklebust  Kvernaland BHK`\
-`5. Tore Lie    Kristianiabohemene`\
-`6. Thomas Joyce    Lorenskog BHK`\
-`7. Jon Karlsen Tonsberg BHK`\
-`8. Rune Odegard    BHK Rookie`\
-`9. Jorn Skjeveland BHK Rookie`\
-`10.    O. Amundsen Finstad`\
-`11.    Geir Ove Ovesen Lorenskog BHK`\
-`12.    Anders Enger    Kusletta BHK`\
-`13.    Tord Nagel  Finstad`\
-`14.    Oyvind Andresen Finstad`\
-`15.    Terje Julusmoen Kristianiabohemene`\
-`16.    Jon Erik Anti   Fagernes`\
-`17.    Oyvind Schiott  Smestad`\
-`18.    Preben Berg Kusletta BHK`\
-`19.    Jarle Ihle  Lorenskog BHK`\
-`20.    Pal Gustavsen   Kontakinte`\
-`21.    Kjell Oskar Hansen  Trondheim BHK`\
-`22.    Geir Naro   Kontakinte`\
-`23.    Tommy Berge -`\
-`24.    Herman Lerfald  Fredrikstad PH`\
-`25.    Trygve Lie  Kristianiabohemene`\
-`26.    Stein Skymoen   Kusletta BHK`\
-`27.    Thomas Herberg  Kusletta BHK`\
-`28.    Trond Ludvigsen Fredrikstad PH`\
-`29.    Asbjorn Solvang Skien Powerpucks`\
-`30.    Anders Pettersen    Finstad`\
-`31.    Frode Bakken    Finstad`\
-`32.    K. Olaussen -`\
-`33.    Thomas Ovesen   Lorenskog BHK`\
-`34.    Cato Rusthaug   Kontakinte`\
-`35.    Christer Ekholt -`\
-`36.    Morten Gjestad  Finstad`\
-`37.    Magnus Joyce    Lorenskog BHK`\
-`38.    Halvorsen   -`\
-`39.    S. Henriksen    Kontakinte`
+```text
+nr navn    klubb
+1. Stig Ihle   Lorenskog BHK
+2. Tommy Rensmoen  Lorenskog BHK
+3. Rudi Johannessen    BHK Rookie
+4. Geir Myklebust  Kvernaland BHK
+5. Tore Lie    Kristianiabohemene
+6. Thomas Joyce    Lorenskog BHK
+7. Jon Karlsen Tonsberg BHK
+8. Rune Odegard    BHK Rookie
+9. Jorn Skjeveland BHK Rookie
+10.    O. Amundsen Finstad
+11.    Geir Ove Ovesen Lorenskog BHK
+12.    Anders Enger    Kusletta BHK
+13.    Tord Nagel  Finstad
+14.    Oyvind Andresen Finstad
+15.    Terje Julusmoen Kristianiabohemene
+16.    Jon Erik Anti   Fagernes
+17.    Oyvind Schiott  Smestad
+18.    Preben Berg Kusletta BHK
+19.    Jarle Ihle  Lorenskog BHK
+20.    Pal Gustavsen   Kontakinte
+21.    Kjell Oskar Hansen  Trondheim BHK
+22.    Geir Naro   Kontakinte
+23.    Tommy Berge -
+24.    Herman Lerfald  Fredrikstad PH
+25.    Trygve Lie  Kristianiabohemene
+26.    Stein Skymoen   Kusletta BHK
+27.    Thomas Herberg  Kusletta BHK
+28.    Trond Ludvigsen Fredrikstad PH
+29.    Asbjorn Solvang Skien Powerpucks
+30.    Anders Pettersen    Finstad
+31.    Frode Bakken    Finstad
+32.    K. Olaussen -
+33.    Thomas Ovesen   Lorenskog BHK
+34.    Cato Rusthaug   Kontakinte
+35.    Christer Ekholt -
+36.    Morten Gjestad  Finstad
+37.    Magnus Joyce    Lorenskog BHK
+38.    Halvorsen   -
+39.    S. Henriksen    Kontakinte
+```

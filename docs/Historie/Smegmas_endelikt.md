@@ -51,16 +51,8 @@ tillegg til gjengivelse av en avisartikkel fra arrangementet!
 Reportasjen stod på trykk i Trondheimsavisa (11/11-1990). Bildene er -
 med ett unntak - aldri tidligere publisert. Tekst: Per Kristian
 Bjørkeng. Bilder: Ned Alley (lagbilde), Anette Lindi (hus i Klostergata)
-og Espen Selbæk (resten). Her er artikkelen:\
-\
-\
-\
-\
-\
-\
-\
-\
-\
+og Espen Selbæk (resten). Her er artikkelen:
+
 **Gullik skadet i bordhockey**
 
 Det er fredag kveld. Hjemmelaget TIK møter Sovjets første-femmer i
@@ -97,12 +89,8 @@ turneringen. Hoveddommerene starter oppgjøret med en perfekt dropp.
 Nervøsiteten setter spor i begge lag fra første stund. Førstefemmeren
 til TIK føler seg frem. Plutselig blir Rune Gulliksen brutalt smelt opp
 i vantet bak mål, og dommeren må stoppe tida for behandling av en sår
-overføring.\
-\
-\
-\
-\
-\
+overføring.
+
 **- Prikkedøden** ![Det var her det hele startet, i 2. etasje i Klostergata 32, Trondheim. Et viktig sted når den trønderske bordhockeykrønike en gang skal skrives. Bildet er tatt i 1995 (eller noe sånt), etter kollektivet flyttet ut, før huset ble totalrenovert.](../images/Klosterg.jpg)
 *Det var her det hele startet, i 2. etasje i Klostergata 32, Trondheim. Et viktig sted når den trønderske bordhockeykrønike en gang skal skrives. Bildet er tatt i 1995 (eller noe sånt), etter kollektivet flyttet ut, før huset ble totalrenovert.*
 

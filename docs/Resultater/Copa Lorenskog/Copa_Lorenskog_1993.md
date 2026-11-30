@@ -77,25 +77,27 @@ Karlsen - Rensmoen 4-2
 
 ## Sluttstilling
 
-`nr navn        klubb          `\
-`1  Jon Karlsen Kontakinte     `\
-`2  Rensmoen    LBHT           `\
-`3  Myklebust   LBHT           `\
-`4  Tore Lie    LBHT           `\
-`5  T.Joyce     LBHT           `\
-`6  G.O.Ovesen  LBHT           `\
-`7  T.Ludvigsen Rookie         `\
-`8  A.C.Enger   Fagernes       `\
-`9  D.M.Nielsen Rookie         `\
-`10 K.O.Hansen  Trondheim BHK   `\
-`11 R. Johanessen   Rookie`\
-`12 Anti        Fagernes`\
-`13 Nagel       Finstad`\
-`14 J.V.Jacobsen    Rookie`\
-`15 Ø.Andresen  Finstad`\
-`16 Amundsen    Finstad`\
-`17 Trygve Lie  LBHT`\
-`18 M.Joyce     LBHT`\
-`19 Pettersen   Finstad`\
-`20 Gjestad     Finstad`\
-`21 Nordby          Vallerud`
+```text
+nr navn        klubb          
+1  Jon Karlsen Kontakinte     
+2  Rensmoen    LBHT           
+3  Myklebust   LBHT           
+4  Tore Lie    LBHT           
+5  T.Joyce     LBHT           
+6  G.O.Ovesen  LBHT           
+7  T.Ludvigsen Rookie         
+8  A.C.Enger   Fagernes       
+9  D.M.Nielsen Rookie         
+10 K.O.Hansen  Trondheim BHK   
+11 R. Johanessen   Rookie
+12 Anti        Fagernes
+13 Nagel       Finstad
+14 J.V.Jacobsen    Rookie
+15 Ø.Andresen  Finstad
+16 Amundsen    Finstad
+17 Trygve Lie  LBHT
+18 M.Joyce     LBHT
+19 Pettersen   Finstad
+20 Gjestad     Finstad
+21 Nordby          Vallerud
+```
