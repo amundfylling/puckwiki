@@ -1,7 +1,7 @@
 ### Oslo Open 2004 03.12.2004
 
 <figure>
-<img src="2004_oo-big.jpg" title="2004_oo-big.jpg" />
+<img src="../../images/2004_oo-big.jpg" title="2004_oo-big.jpg" />
 <figcaption>2004_oo-big.jpg</figcaption>
 </figure>
 

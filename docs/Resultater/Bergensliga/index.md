@@ -1784,7 +1784,7 @@ Stjerne (\*) indikerar heilsesongar, ei stjerne per pallplassering.
 ### Deltakarutvikling
 
 <figure>
-<img src="Bergensligaen_Deltakarar.png"
+<img src="../../images/Bergensligaen_Deltakarar.png"
 title="&#39;&#39;Deltakarutvikling i Bergensligaen samanlikna med verdas største liga, Nevskaya Hockey League i St. Petersburg (oppdatert 2016-04-12).&quot;"
 width="1200" />
 <figcaption>Deltakarutvikling i Bergensligaen samanlikna med verdas
@@ -1871,7 +1871,7 @@ resultatside.
 ### 2018 - 2019
 
 <figure>
-<img src="BL20190630_cropped.png"
+<img src="../../images/BL20190630_cropped.png"
 title="Bergensligaen 2018-19. Heilsesongen gjer comeback saman med Bergensligabanketten"
 width="1200" />
 <figcaption><em>Bergensligaen 2018-19. Heilsesongen gjer comeback saman
@@ -1879,7 +1879,7 @@ med Bergensligabanketten</em></figcaption>
 </figure>
 
 <figure>
-<img src="BL20190630Hjemas_cropped.png"
+<img src="../../images/BL20190630Hjemas_cropped.png"
 title="Bergensligaen anti-Hjemåstabell 2018-19." width="1200" />
 <figcaption><em>Bergensligaen anti-Hjemåstabell
 2018-19.</em></figcaption>
@@ -1902,7 +1902,7 @@ title="Bergensligaen anti-Hjemåstabell 2018-19." width="1200" />
 ### 2017 - 2018
 
 <figure>
-<img src="BL20180630_cropped.png"
+<img src="../../images/BL20180630_cropped.png"
 title="Bergensligaen 2017-18. Heilsesongen gjer comeback saman med Bergensligabanketten"
 width="1200" />
 <figcaption><em>Bergensligaen 2017-18. Heilsesongen gjer comeback saman
@@ -1910,7 +1910,7 @@ med Bergensligabanketten</em></figcaption>
 </figure>
 
 <figure>
-<img src="BL20180630Hjemas_cropped.png"
+<img src="../../images/BL20180630Hjemas_cropped.png"
 title="Bergensligaen anti-Hjemåstabell 2017-18." width="1200" />
 <figcaption><em>Bergensligaen anti-Hjemåstabell
 2017-18.</em></figcaption>
@@ -1962,13 +1962,13 @@ title="Bergensligaen anti-Hjemåstabell 2017-18." width="1200" />
 ### 2016 - 2017
 
 <figure>
-<img src="BL201706_cropped.png" title="Bergensligaen vår 2017. Onsdag!"
+<img src="../../images/BL201706_cropped.png" title="Bergensligaen vår 2017. Onsdag!"
 width="1200" />
 <figcaption><em>Bergensligaen vår 2017. Onsdag!</em></figcaption>
 </figure>
 
 <figure>
-<img src="BL201706Hjemas_cropped.png"
+<img src="../../images/BL201706Hjemas_cropped.png"
 title="Bergensligaen anti-Hjemåstabell vår 2017." width="1200" />
 <figcaption><em>Bergensligaen anti-Hjemåstabell vår
 2017.</em></figcaption>
@@ -2001,14 +2001,14 @@ title="Bergensligaen anti-Hjemåstabell vår 2017." width="1200" />
 | [2017.01.11, Bergensliga Spring 2017 nr 1](2017.01.11,_Bergensliga_Spring_2017_nr_1.md) | [Vegard Klippen](http://ithf.info/stiga/ithf/ranking/player.aspx?id=659341) | 12 |
 
 <figure>
-<img src="BL201612_cropped.png"
+<img src="../../images/BL201612_cropped.png"
 title="Bergensligaen haust 2016. Klippe klippe" width="1200" />
 <figcaption><em>Bergensligaen haust 2016. Klippe
 klippe</em></figcaption>
 </figure>
 
 <figure>
-<img src="BL201612Hjemas_cropped.png"
+<img src="../../images/BL201612Hjemas_cropped.png"
 title="Bergensligaen anti-Hjemåstabell haust 2016. Serbisk-nederlandsk invasjon"
 width="1200" />
 <figcaption><em>Bergensligaen anti-Hjemåstabell haust 2016.
@@ -2041,7 +2041,7 @@ Serbisk-nederlandsk invasjon</em></figcaption>
 ### 2015 - 2016
 
 <figure>
-<img src="BL201606_cropped.png" title="Bergensligaen vår 2016. Tjossa!"
+<img src="../../images/BL201606_cropped.png" title="Bergensligaen vår 2016. Tjossa!"
 width="1200" />
 <figcaption><em>Bergensligaen vår 2016. Tjossa!</em></figcaption>
 </figure>
@@ -2074,7 +2074,7 @@ width="1200" />
 | [2016.01.06, Bergensliga Spring 2016 nr 1](2016.01.06,_Bergensliga_Spring_2016_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 8 |
 
 <figure>
-<img src="BL201512_cropped.png"
+<img src="../../images/BL201512_cropped.png"
 title="Bergensligaen haust 2015. The return of the jedi (Tvedtet)"
 width="1200" />
 <figcaption><em>Bergensligaen haust 2015. The return of the jedi
@@ -2107,7 +2107,7 @@ width="1200" />
 ### 2014 - 2015
 
 <figure>
-<img src="BL201506_cropped.png"
+<img src="../../images/BL201506_cropped.png"
 title="&#39;&#39;Bergensligaen vår 2015. &quot;Back in the game&quot;&quot;"
 width="1200" />
 <figcaption>Bergensligaen vår 2015. "Back in the game"</figcaption>
@@ -2141,7 +2141,7 @@ width="1200" />
 | [2015.01.08, Bergensliga Spring 2015 nr 1](2015.01.08,_Bergensliga_Spring_2015_nr_1.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 8 |
 
 <figure>
-<img src="BL201412_cropped.png"
+<img src="../../images/BL201412_cropped.png"
 title="&#39;&#39;Bergensligaen haust 2014. For fyrste gong sidan våren 2010 vart Holmin vippa ned frå topp-to, då ein hardtsatsande Eidsnes med ei sers god periode i oktober (3 fyrste-, 1 andre- og 1 tredjeplass) kapra sylvet og var nær å ta att den enorme forspranget Lønne skaffa seg etter 12(!)&quot;"
 width="1200" />
 <figcaption>Bergensligaen haust 2014. For fyrste gong sidan våren 2010
@@ -2178,7 +2178,7 @@ sylvet og var nær å ta att den enorme forspranget Lønne skaffa seg etter
 ### 2013 - 2014
 
 <figure>
-<img src="BL201406_cropped.png" title="Bergensligaen vår 2014"
+<img src="../../images/BL201406_cropped.png" title="Bergensligaen vår 2014"
 width="1200" />
 <figcaption><em>Bergensligaen vår 2014</em></figcaption>
 </figure>
@@ -2212,7 +2212,7 @@ width="1200" />
 | [2014.01.09, Bergensliga Spring 2014 nr 1](2014.01.09,_Bergensliga_Spring_2014_nr_1.md) | [Trond Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220094) | 12 |
 
 <figure>
-<img src="BL201312_cropped.png" title="Bergensligaen haust 2013"
+<img src="../../images/BL201312_cropped.png" title="Bergensligaen haust 2013"
 width="1200" />
 <figcaption><em>Bergensligaen haust 2013</em></figcaption>
 </figure>
@@ -2244,7 +2244,7 @@ width="1200" />
 ### 2012 - 2013
 
 <figure>
-<img src="BL201306_cropped.png" title="Bergensligaen vår 2013"
+<img src="../../images/BL201306_cropped.png" title="Bergensligaen vår 2013"
 width="1200" />
 <figcaption><em>Bergensligaen vår 2013</em></figcaption>
 </figure>
@@ -2277,7 +2277,7 @@ width="1200" />
 | [2013.01.10, Bergensliga Spring 2013 nr 1](2013.01.10,_Bergensliga_Spring_2013_nr_1.md) | [Anne Grethe Gangsoy](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220636) | 12 |
 
 <figure>
-<img src="BL201212_cropped.png" title="Bergensligaen haust 2012"
+<img src="../../images/BL201212_cropped.png" title="Bergensligaen haust 2012"
 width="1200" />
 <figcaption><em>Bergensligaen haust 2012</em></figcaption>
 </figure>
@@ -2309,7 +2309,7 @@ width="1200" />
 ### 2011 - 2012
 
 <figure>
-<img src="BL201206_cropped.png" title="Bergensligaen vår 2012"
+<img src="../../images/BL201206_cropped.png" title="Bergensligaen vår 2012"
 width="1200" />
 <figcaption><em>Bergensligaen vår 2012</em></figcaption>
 </figure>
@@ -2343,7 +2343,7 @@ width="1200" />
 | [2012.01.05, Bergensliga Spring 2012 nr 1](2012.01.05,_Bergensliga_Spring_2012_nr_1.md) | [Espen Eidsnes](http://ithf.info/stiga/ithf/ranking/player.aspx?id=656831) | 6 |
 
 <figure>
-<img src="BL201112_cropped.png" title="Bergensligaen vår 2011"
+<img src="../../images/BL201112_cropped.png" title="Bergensligaen vår 2011"
 width="1200" />
 <figcaption><em>Bergensligaen vår 2011</em></figcaption>
 </figure>
@@ -2376,7 +2376,7 @@ width="1200" />
 ### 2010 - 2011
 
 <figure>
-<img src="BL201106_cropped.png"
+<img src="../../images/BL201106_cropped.png"
 title="Bergensligaen vår 2011: Denne våren dukka det opp fire ljos i tunellen, som alle skapte optimisme for ein levande Bergensliga òg i framtida:"
 width="1200" />
 <figcaption><em>Bergensligaen vår 2011: Denne våren dukka det opp fire
@@ -2414,7 +2414,7 @@ ljos i tunellen, som alle skapte optimisme for ein levande Bergensliga
 | [2011.01.11, Bergensliga Spring 2011 nr 1](2011.01.11,_Bergensliga_Spring_2011_nr_1.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 5 |
 
 <figure>
-<img src="BL201012_cropped.png"
+<img src="../../images/BL201012_cropped.png"
 title="Bergensligaen haust 2010: Det som avgjorde haustsesongen 2010 var ikkje teknikk, tempo eller presisjon. Det var oppmøte, eller rettare sagt mangel på oppmøte, frå Røren, og frå alle andre, som gjorde at det berre vart gjennomført 14 ligarunder, der Røren deltok på alt frå og med september, men likevel vart ståande med berre 12 oppmøte mot Holmin sine 14. Holmin braut med dette sigersrekkja til Røren, og starta si eiga sigersrekkje som skulle visa seg å verta endå lengre. Trond Ove Gangsøy tok bronsen framføre den litt for sjeldant frammøtne Røken. Det nest mest positive denne hausten var då heile 6 mann møtte i runde 5. Det mest positive var at sjettemann denne runda var Vegard Flatøy."
 width="1200" />
 <figcaption><em>Bergensligaen haust 2010: Det som avgjorde haustsesongen
@@ -2452,7 +2452,7 @@ Flatøy.</em></figcaption>
 ### 2009 - 2010
 
 <figure>
-<img src="BL201006_cropped.png"
+<img src="../../images/BL201006_cropped.png"
 title="Bergensligaen vår 2010: Med Holmin vekkreist heile vårsesongen 2010 sokk deltakartalet til kring 4. Røren vann i suveren stil sin femte halvsesong på rad, med Trond Ove Gangsøy på ein nesten like suveren sylvplass, og den tilbakevendte legenda Røken som bronsevinnar framføre Anne Grethe Gangsøy. Grunna den ekstremt labre bordhockeyinteressa vart det berre gjennomført 8 ligarunder denne våren, der den eine av desse var den gjenoppstarta Studentmeisterskapen."
 width="1200" />
 <figcaption><em>Bergensligaen vår 2010: Med Holmin vekkreist heile
@@ -2478,7 +2478,7 @@ der den eine av desse var den gjenoppstarta <a href="../Bergen Championships/201
 | [2010.01.19, Bergensliga Spring 2010 nr 1](2010.01.19,_Bergensliga_Spring_2010_nr_1.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
 
 <figure>
-<img src="BL200912_cropped.png"
+<img src="../../images/BL200912_cropped.png"
 title="Bergensligaen haust 2009: Røren var denne hausten total overlegen, og hamna utanfor finalen berre ein einaste gong (runde 6), der den gamle legenda Hestad deltok på og vann sin siste liga til no i karrieren (sedd vekk frå 10 års-jubileet hausten 2013). Holmin sikra sylvet i god tid før serieavslutting, sjølv om bronsevinnar Trond Ove Gangsøy vann dei to siste rundene."
 width="1200" />
 <figcaption><em>Bergensligaen haust 2009: Røren var denne hausten total
@@ -2513,7 +2513,7 @@ Gangsøy vann dei to siste rundene.</em></figcaption>
 ### 2008 - 2009
 
 <figure>
-<img src="BL200906_cropped.png"
+<img src="../../images/BL200906_cropped.png"
 title="Bergensligaen vår 2009: Fråfallet i Bergensligaen heldt fram våren 2009, og med berre 5 deltakarar i gjennomsnitt var det stor sjanse for medalje for dei som møtte janmleg. Røren vann sin tridje halvsesong på rad, medan Trond Ove Gangsøy sikra seg sylvet framføre Holmin, etter ei sterk avslutting på sesongen. Denne våren var Jeremy Winford Koop II sin sterkaste sesong, med 9. plass."
 width="1200" />
 <figcaption><em>Bergensligaen vår 2009: Fråfallet i Bergensligaen heldt
@@ -2547,7 +2547,7 @@ Winford Koop II sin sterkaste sesong, med 9. plass.</em></figcaption>
 | [2009.01.14, Bergensliga Spring 2009 nr 1](2009.01.14,_Bergensliga_Spring_2009_nr_1.md) | [Andreas Roren](http://ithf.info/stiga/ithf/ranking/player.aspx?id=650862) | 3 |
 
 <figure>
-<img src="BL200812_cropped.png"
+<img src="../../images/BL200812_cropped.png"
 title="Bergensligaen haust 2008: Med stigande nivå vart det svikt i rekrutteringa til Bergensligaen, og berre om lag 7 deltakarar møtte opp i gjennomsnitt per runde hausten 2008. Sigerspallen var identisk med halvsesongen før: Røren, Østrem, Holmin. Desse tre var òg dei einaste som hadde eit tosifra tal teljande oppmøte."
 width="1200" />
 <figcaption><em>Bergensligaen haust 2008: Med stigande nivå vart det
@@ -2580,7 +2580,7 @@ oppmøte.</em></figcaption>
 ### 2007 - 2008
 
 <figure>
-<img src="BL200806_cropped.png"
+<img src="../../images/BL200806_cropped.png"
 title="Bergensligaen vår 2008: Og det tok ikkje lang tid før Røren var einar i Bergensligaen. Rett nok fekk han god hjelp i at Østrem miste dei seks siste rundene under lækjarpraksis i Stavanger, men Røren utnytta dette til fulle med siger i fem av desse rundene. Holmin vann bronsen framføre Gangsøy."
 width="1200" />
 <figcaption><em>Bergensligaen vår 2008: Og det tok ikkje lang tid før
@@ -2617,7 +2617,7 @@ bronsen framføre Gangsøy.</em></figcaption>
 | [2008.01.09, Bergensliga Spring 2008 nr 1](2008.01.09,_Bergensliga_Spring_2008_nr_1.md) | [Stian Ostrem "Power Gym"](http://ithf.info/stiga/ithf/ranking/player.aspx?id=220017) | 6 |
 
 <figure>
-<img src="BL200712_cropped.png"
+<img src="../../images/BL200712_cropped.png"
 title="Bergensligaen haust 2007: Frå hausten 2007 vart det kåra vinnarar i halvsesongar i staden for heilsesongar. Med siger i fem runder han deltok i på rad, vart Østrem klår vinnar av Haustmeisterskapen 2007, med sunnmøringen Arne Johannes Holmin på sylvplass. Trond Ove Gangsøy tok sin andre bronse, med knapp margin mot spelaren som kanskje har hatt den raskast stigande prestasjonskurva i Bergensligaen nokon gong, mannen som starta bordhockeykarriera under NM i Bergen 24. mars 2007, Andreas &quot;Ljunet&quot; Røren."
 width="1200" />
 <figcaption><em>Bergensligaen haust 2007: Frå hausten 2007 vart det kåra
@@ -2656,7 +2656,7 @@ i Bergen 24. mars 2007, Andreas "Ljunet" Røren.</em></figcaption>
 ### 2006 - 2007
 
 <figure>
-<img src="BL20070630_cropped.png"
+<img src="../../images/BL20070630_cropped.png"
 title="Bergensligaen 2006-2007: Då Bergensligaen for siste gong gjekk over ein heil sesong vart det ny siger til Humberset, denne gongen med drammensaren Stian Høie Østrem på sylvplass. Østrem er den til no einaste spelaren forstra opp i Bergensligaen som har vunne den opne individuelle klassa i NM (2012 i Sandnes). Bronsen gjekk til Jon Andreas Hestad, som gjorde ein framifrå vårsesong med ni topp-2-plasseringar."
 width="1200" />
 <figcaption><em>Bergensligaen 2006-2007: Då Bergensligaen for siste gong
@@ -2712,7 +2712,7 @@ topp-2-plasseringar.</em></figcaption>
 ### 2005 - 2006
 
 <figure>
-<img src="BL20060630_cropped.png"
+<img src="../../images/BL20060630_cropped.png"
 title="Bergensligaen 2005-2006: Med stadig høgre nivå på dei ferske spelarane i Bergensligaen, vart det ein splitter ny sigerspall i sesongen 2005-2006, med stjerneskotet Svein Olav Humberset som klår vinnar. Lars Eirik Aase frå den tidlegare klubben Sunnfjord SIMOMFO tok sylv, med Trond Ove Gangsøy på bronseplass fattige 12 poeng over namnebror og regjerande Bergensligameister Selseng."
 width="1200" />
 <figcaption><em>Bergensligaen 2005-2006: Med stadig høgre nivå på dei
@@ -2763,7 +2763,7 @@ namnebror og regjerande Bergensligameister Selseng.</em></figcaption>
 ### 2004 - 2005
 
 <figure>
-<img src="BL20050630_cropped.png"
+<img src="../../images/BL20050630_cropped.png"
 title="Bergensligaen 2004-2005: Igjen var det trioen av etablerte spelarar som steig opp på pallen i Bergensligaen, denne gongen med Selseng på topp. Krinsmeisterskapen vart for fyrste gong arrangert denne sesongen 2005.02.12, KM Bergen 2005, med heile 60 poeng til vinnaren (mot 30 i ordinære runder). I realiteten var det her Bergensligaen 2004-2005 vart avgjort, då Røken overraskande var slått ut i kvartfinalen mot forfattaren Oddbjørn By] på spelforlenging i sjuande kamp."
 width="1200" />
 <figcaption><em>Bergensligaen 2004-2005: Igjen var det trioen av
@@ -2820,7 +2820,7 @@ spelforlenging i sjuande kamp.</em></figcaption>
 ### 2003 - 2004
 
 <figure>
-<img src="BL20040630_cropped.png"
+<img src="../../images/BL20040630_cropped.png"
 title="Bergensligaen 2003-2004: Bjørn Hagerup Røken vann den fyrste Bergensligameisterskapen, mellom anna etter ei samanhengande sigersrekkje på fem runder frå februar til april 2004. Den andre av dei to legendene og grunnleggjarane av Bergensligaen, Trond Selseng, sette inn ein sterk sluttspurt med fire sigrar på rad, men var likevel sjanselaus på gullet. Lars Eirik Aase melde seg på i kampen om medaljane, men nådde ikkje opp til verdas beste Nederlendar, Ewoud van Veen, som tok bronsen."
 width="1200" />
 <figcaption><em>Bergensligaen 2003-2004: Bjørn Hagerup Røken vann den
