@@ -2,9 +2,8 @@
 
 **Tabell Gruppespill**
 
-|     |                                         |     |     |     |     |     |     |     |     |
-|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                    | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Svein Olav Humberset, Stigarevolusjonen | 14  | 11  | 1   | 2   | 43  | 26  | 17  | 23  |
 | 2\. | Andreas Roren, Stigarevolusjonen        | 14  | 11  | 0   | 3   | 66  | 34  | 32  | 22  |
 | 3\. | Arne Johannes Holmin, Stigarevolusjonen | 14  | 9   | 1   | 4   | 47  | 35  | 12  | 19  |
@@ -130,9 +129,8 @@ Andreas Roren - Anne Grethe Gangsoy 3-1
 
 **Tabell Gruppespill runde 1**
 
-|     |                                         |     |     |     |     |     |     |     |     |
-|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                    | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Svein Olav Humberset, Stigarevolusjonen | 7   | 6   | 1   | 0   | 23  | 11  | 12  | 13  |
 | 2\. | Arne Johannes Holmin, Stigarevolusjonen | 7   | 5   | 0   | 2   | 23  | 17  | 6   | 10  |
 | 3\. | Andreas Roren, Stigarevolusjonen        | 7   | 5   | 0   | 2   | 24  | 21  | 3   | 10  |
@@ -260,9 +258,8 @@ Andreas Roren - Anne Grethe Gangsoy 10-1
 
 **Tabell Kamp om 5. plass**
 
-|     |                                     |     |     |     |     |     |     |     |     |
-|-----|-------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Anne Grethe Gangsoy, BSI Bordhockey | 3   | 3   | 0   | 0   | 15  | 8   | 7   | 6   |
 | 2\. | Hans Chrisian Lonne, Judasgeitene   | 3   | 1   | 1   | 1   | 10  | 11  | -1  | 3   |
 | 3\. | Ewoud van Veen, Bizarro             | 3   | 1   | 0   | 2   | 8   | 10  | -2  | 2   |

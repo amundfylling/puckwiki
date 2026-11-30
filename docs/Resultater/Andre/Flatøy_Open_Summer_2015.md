@@ -1,8 +1,7 @@
 ## Tabell Gruppespill 1
 
-|  |  |  |  |  |  |  |  |  |  |
-|----|----|----|----|----|----|----|----|----|----|
 | Pl | Navn | K | S | U | T | MS | MI | +/- | P |
+|----|----|----|----|----|----|----|----|----|----|
 | 1\. | Espen Eidsnes, Minde Muthapuckers | 10 | 9 | 0 | 1 | 44 | 9 | 35 | 18 |
 | 2\. | Arne Johannes Holmin, Stigarevolusjonen | 10 | 8 | 1 | 1 | 33 | 18 | 15 | 17 |
 | 3\. | Ewoud van Veen, Bizarro | 10 | 8 | 0 | 2 | 48 | 11 | 37 | 16 |

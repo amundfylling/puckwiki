@@ -6,9 +6,8 @@ Stiga Cup 1997
 
 ## Innledende gruppespill
 
-|     |                 |     |
-|-----|-----------------|-----|
 | Pl  | Navn            | P   |
+|-----|-----------------|-----|
 | 1   | Tore Lie        | 32  |
 | 2   | Jacob Lindahl   | 32  |
 | 3   | Espen Selbæk    | 24  |
@@ -30,9 +29,8 @@ Stiga Cup 1997
 
 ## A-Mellomspill
 
-|     |            |     |
-|-----|------------|-----|
 | Pl  | Navn       | P   |
+|-----|------------|-----|
 | 1   | Lie        | 16  |
 | 2   | Lindahl    | 15  |
 | 3   | Selbæk     | 13  |
@@ -46,9 +44,8 @@ Stiga Cup 1997
 
 ## B-Mellomspill
 
-|     |          |     |
-|-----|----------|-----|
 | Pl  | Navn     | P   |
+|-----|----------|-----|
 | 1   | O-J      | 10  |
 | 2   | Brovold  | 10  |
 | 3   | Bakken   | 10  |

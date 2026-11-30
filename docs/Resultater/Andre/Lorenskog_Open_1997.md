@@ -6,9 +6,8 @@ Lørenskog Open 97/98
 
 ## Gruppespill
 
-|      |                 |     |
-|------|-----------------|-----|
 | Pl   | Navn            | P   |
+|------|-----------------|-----|
 | 1\.  | Tore Lie        | 41  |
 | 2\.  | Terje Julusmoen | 39  |
 | 3\.  | Espen Selbæk    | 35  |

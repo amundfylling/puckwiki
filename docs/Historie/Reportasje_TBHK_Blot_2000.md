@@ -122,8 +122,8 @@ offisiell. Det var usedvanlig lite krangling og slåssing denne gangen,
 men det retter seg kanskje til neste år? De av oss som forventet en ny
 legendarisk semifinaletvist mellom Nils Ørnsjø og Pål Bakken ble ganske
 så skuffet når Nils dessverre måtte melde pass på grunn av sykdom. Etter
-turneringa kom karsken på bordet, og den fantastiske \<\<History of
-Match of the Day\>\> (BBC), en 4,5 timers lang fotballvideo, ble sett av
+turneringa kom karsken på bordet, og den fantastiske «History of
+Match of the Day» (BBC), en 4,5 timers lang fotballvideo, ble sett av
 en bergtatt forsamling. Trenger en si mer enn Peter Knowles, Wolves-
 Jehovas Vitner(?) Jo, forresten kan en si at nevnte Knowles i 1967
 spilte mot Coventry, som hadde senere RBK-trener George Curtis på laget!

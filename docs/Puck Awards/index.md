@@ -53,9 +53,10 @@ gjestebok i sesongen 2006/2007, dvs fra 1. august 2006 til 1. august
 Under NM 2014 (Puck Awards 2014) og NM 2008 (Puck Awards 2007) år ble
 det også blitt kåret årets lag.
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+**Vinnere av Puck Awards**
+
 | **År** | **Sportspucken** | **Åpen puck** | **Løsnespucken** | **Klubbpucken** | **Hjemåspucken** | **Bankettpucken** | **Hederspucken** | **FoU-pucken** | **Logopucken** | **Sjokkpucken** | **Internasjonal puck** | **Kjærlighets-pucken** | **Gla'nerd-pucken** | **Gjestebok-pucken** |
+|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 2018 | Magnus Klippen | Bjørn Schandy | Daniel Nygård |  | Vegard Klippet | Morten Aarflot og Kjetil Sagen |  |  |  |  |  |  |  |  |
 | 2017 | Magnus Klippen | Øysten Klippen | Sander Berntsen/Bjørn Austerå | Brent Plast BHK | Espen Eidsnes | Jørn Moldvær |  |  |  |  |  |  |  |  |
 | 2016 | Yngve Aasheim | Norway Open og Andreas Fjermestad | Jac Malvin Salvesen | Jæren Bordhockey | Øyvind Hansen | Brekken, Moe, Remmem, Aasheim, Hansen og Hetlelid |  |  |  |  |  |  |  |  |
@@ -74,8 +75,6 @@ det også blitt kåret årets lag.
 | 2002 | Gullaget, nordisk | Svein Hestvaag |  |  |  |  | Reidar Sliper | Roger Bashir, Brustadbua |  |  |  |  |  |  |
 | 2001 | Øyvind Hansen | Forbunds-kapteinene |  |  |  |  | Espen Selbæk |  |  |  |  |  |  |  |
 | 2000 | Tore Lie | Kenneth Hansen |  |  |  |  | Svein Hestvaag |  |  |  |  |  |  |  |
-
-Vinnere av Puck Awards
 
 - Espen Eidsnes og Bergensligaen fikk like mange stemmer, og da vinneren
   ble forsøkt kåret ved å flippe pucken, landet den på høykant. Delt
@@ -2502,7 +2501,7 @@ a\) **Doktor Nilsen: 11. august 2006**
 Skal man vurdere ut fra spillestilen hører folket i NBA på følgende
 musikk:
 
-Pål Bakken:''' Jokke: Skranglete, rocka og usminket. Bra, direkte og
+**Pål Bakken:** Jokke: Skranglete, rocka og usminket. Bra, direkte og
 ærlige tekster.
 
 **Jim:** Abba – Vakker og polert overflate.

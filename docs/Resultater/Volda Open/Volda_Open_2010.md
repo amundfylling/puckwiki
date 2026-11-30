@@ -2,9 +2,8 @@
 
 **Tabell Gruppespill**
 
-|     |                                         |     |     |     |     |     |     |     |     |
-|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                    | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Andreas Roren, Stigarevolusjonen        | 16  | 8   | 4   | 4   | 49  | 30  | 19  | 20  |
 | 2\. | Svein Olav Humberset, Stigarevolusjonen | 16  | 8   | 4   | 4   | 33  | 28  | 5   | 20  |
 | 3\. | Arne Johannes Holmin, Stigarevolusjonen | 16  | 7   | 4   | 5   | 39  | 40  | -1  | 18  |
@@ -55,9 +54,8 @@ Arne Johannes Holmin - Andreas Roren 1-4
 
 **Tabell Gruppespill runde 1**
 
-|     |                                         |     |     |     |     |     |     |     |     |
-|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                    | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Svein Olav Humberset, Stigarevolusjonen | 4   | 3   | 0   | 1   | 7   | 3   | 4   | 6   |
 | 2\. | Trond Gangsoy, BSI Bordhockey           | 4   | 2   | 1   | 1   | 13  | 12  | 1   | 5   |
 | 3\. | Andreas Roren, Stigarevolusjonen        | 4   | 1   | 1   | 2   | 9   | 9   | 0   | 3   |
@@ -108,16 +106,15 @@ Arne Johannes Holmin - Andreas Roren 3-3
 
 **Tabell Gruppespill runde 2**
 
-|      |                                         |     |     |     |     |     |     |     |     |
-|------|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl   | Navn                                    | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|------|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\.  | Svein Olav Humberset, Stigarevolusjonen | 8   | 6   | 1   | 1   | 18  | 11  | 7   | 13  |
 | 2\.  | Andreas Roren, Stigarevolusjonen        | 8   | 3   | 2   | 3   | 24  | 18  | 6   | 8   |
 | 3\.  | Arne Johannes Holmin, Stigarevolusjonen | 8   | 2   | 4   | 2   | 18  | 21  | -3  | 8   |
 | 4\.  | Trond Gangsoy, BSI Bordhockey           | 8   | 2   | 2   | 4   | 19  | 25  | -6  | 6   |
 | 5\.  | Ewoud van Veen, Bizarro                 | 8   | 1   | 3   | 4   | 18  | 22  | -4  | 5   |
 |      |                                         |     |     |     |     |     |     |     |     |
-| '''R | esultater Gruppespill runde 3'''        |     |     |     |     |     |     |     |     |
+| **Resultater Gruppespill runde 3** |  |     |     |     |     |     |     |     |     |
 
 Trond Gangsoy - Svein Olav Humberset 0-2
 
@@ -161,16 +158,15 @@ Arne Johannes Holmin - Andreas Roren 2-1
 
 **Tabell Gruppespill runde 3**
 
-|      |                                         |     |     |     |     |     |     |     |     |
-|------|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl   | Navn                                    | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|------|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\.  | Svein Olav Humberset, Stigarevolusjonen | 12  | 8   | 2   | 2   | 27  | 18  | 9   | 18  |
 | 2\.  | Arne Johannes Holmin, Stigarevolusjonen | 12  | 5   | 4   | 3   | 28  | 26  | 2   | 14  |
 | 3\.  | Andreas Roren, Stigarevolusjonen        | 12  | 5   | 3   | 4   | 35  | 26  | 9   | 13  |
 | 4\.  | Trond Gangsoy, BSI Bordhockey           | 12  | 4   | 2   | 6   | 27  | 32  | -5  | 10  |
 | 5\.  | Ewoud van Veen, Bizarro                 | 12  | 1   | 3   | 8   | 23  | 38  | -15 | 5   |
 |      |                                         |     |     |     |     |     |     |     |     |
-| '''R | esultater Gruppespill runde 4'''        |     |     |     |     |     |     |     |     |
+| **Resultater Gruppespill runde 4** |  |     |     |     |     |     |     |     |     |
 
 Trond Gangsoy - Svein Olav Humberset 2-2
 

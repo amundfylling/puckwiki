@@ -2,9 +2,8 @@
 
 **Tabell Gruppespill**
 
-|     |                                         |     |     |     |     |     |     |     |     |
-|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                    | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Arne Johannes Holmin, Stigarevolusjonen | 14  | 9   | 1   | 4   | 50  | 32  | 18  | 19  |
 | 2\. | Vidar Skaar, BSI Bordhockey             | 14  | 9   | 1   | 4   | 37  | 32  | 5   | 19  |
 | 3\. | Andreas Roren, Stigarevolusjonen        | 14  | 8   | 1   | 5   | 48  | 40  | 8   | 17  |
@@ -130,9 +129,8 @@ Hans Chrisian Lonne - Svein Olav Humberset 1-2
 
 **Tabell Gruppespill runde 1**
 
-|     |                                         |     |     |     |     |     |     |     |     |
-|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Pl  | Navn                                    | K   | S   | U   | T   | MS  | MI  | +/- | P   |
+|-----|-----------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|
 | 1\. | Arne Johannes Holmin, Stigarevolusjonen | 7   | 6   | 0   | 1   | 27  | 12  | 15  | 12  |
 | 2\. | Hans Chrisian Lonne, Judasgeitene       | 7   | 4   | 0   | 3   | 20  | 16  | 4   | 8   |
 | 3\. | Andreas Roren, Stigarevolusjonen        | 7   | 4   | 0   | 3   | 21  | 19  | 2   | 8   |

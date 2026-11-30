@@ -143,7 +143,7 @@ virkelig håper vil gjøre et seriøst comback.
 **15. Bakken.**
 
 Pål er en underlig skrue. Ikke bare som person, men også med tanke på
-BH. Var lenge en \<\<nesten\>\> spiller, og er uten tvil den som oftest
+BH. Var lenge en «nesten» spiller, og er uten tvil den som oftest
 nesten kom i A, nesten kom i kvart osv. Er nå blant de enormt mange som
 kjemper om de siste plassene inn i kvartfinaler.
 
@@ -170,7 +170,7 @@ her han må ligge. Tross svakt spill i TO. Men siden jeg for egen del
 ikke har lagt for stor vekt på det, så kan jeg vel ikke gjøre det med
 Are heller. Det ville være feil å legge Are i nivå 6. I så fall måtte
 det bli alene, med nivå 6 flyttet ned til nivå 7. Men selv om jeg tror
-Horn må trene for å legge seg i \<\<kvart-nivå\>\>, så har han meget
+Horn må trene for å legge seg i «kvart-nivå», så har han meget
 store kvaliteter. Fremover er han meget presis på sin høyreside.
 Kvalitetene ligger der...
 
