@@ -7,3 +7,4 @@ På denne sida finner du norsk bordhockeys arkiv og leksikon. "Puckwikien" vert 
 * [Turneringsguide](Turneringsguide)
 * [Lover og regler](Lover og regler)
 * [Puck Awards](Puck Awards)
+* [Gjestebok](Gjestebok)
