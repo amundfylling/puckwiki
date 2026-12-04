@@ -14,12 +14,12 @@ høy kapasitet.
 
 **Her er resultatene etter de første 1000 metrene:**
 
-1\. Selbæk 44-23 7 0 3 14\
-2. Sliper 24-17 6 1 3 13\
-3. Frøslie 27-28 5 0 5 10\
-4. Ørnsjø 25-36 4 1 5 9\
-5. Bakken 31-35 4 1 5 9\
-6. Drøpping 20-37 2 1 7 5\
+1\. Selbæk 44-23 7 0 3 14<br>
+2. Sliper 24-17 6 1 3 13<br>
+3. Frøslie 27-28 5 0 5 10<br>
+4. Ørnsjø 25-36 4 1 5 9<br>
+5. Bakken 31-35 4 1 5 9<br>
+6. Drøpping 20-37 2 1 7 5<br>
 Ørnsjø ble dømt foran Pål Best på målfoto.
 
 Vinnerodds: 1,43 Tvillingodds: 13,27 Trippelodds: 58,24
@@ -36,7 +36,7 @@ igjen feltet.
 
 **Derby-kvalifiseringen, kvartfinaler:**
 
-Ørnsjø - **Pål Best** 2-4, 3-2, 0-1\
+Ørnsjø - **Pål Best** 2-4, 3-2, 0-1<br>
 **Frøslie Blesen** - Drøppert 2-3, 6-2, 3-2 (sd)
 
 Pål Best viste at han ikke trenger lang resitusjonstid etter skade.
@@ -48,7 +48,7 @@ selv om det ikke holdt helt mot den rutinerte vallaken fra Bjerke.
 
 **Semifinaler:**
 
-**Espen Ekegård** - Pål Best 6-0, 1-2, 4-1\
+**Espen Ekegård** - Pål Best 6-0, 1-2, 4-1<br>
 Sliper - **Frøslie Blesen** 3-5, 3-2 (sd), 1-5
 
 Mye bra stamtavler i semifinalene. Espen Ekegård viste solid form, og

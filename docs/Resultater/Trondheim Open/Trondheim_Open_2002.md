@@ -191,43 +191,45 @@ Selbæk - Aasheim 4-0 (3-0,6-5,6-3,7-2)
 
 ## Sluttstilling Trondheim Open 2000
 
-`                                                 Ligapoeng   Rankingpoeng`\
-`1.  Espen Selbæk               Trondheim BHK         60           60`\
-`2.  Yngve Aasheim              Trondheim BHK         55           55`\
-`3.  Egil Berg                  Risvollan BHK         50           50`\
-`4.  Per Erik Wilsbeck          Terra Spiff           45           45`\
-`5.  Jim Nordli                 A2FPK                 40           40`\
-`6.  Tore Sørheim               A2FPK                 38           38`\
-`7.  Øyvind Hansen              A2FPK                 36           36`\
-`8.  Geir Tonny Brovold         A2FPK                 34           34`\
-`9.  Arne Mahatma Solberg       A2FPK                 30           30`\
-`10. Øyvind Rønne               Trondheim BHK         29           29`\
-`11. Are Horn                   Risvollan BHK         28           28`\
-`12. Daniel Remmem              Trondheim BHK         27           27`\
-`13. Trond Selseng              Trondheim BHK         26           26`\
-`14. Simen Mørstad Johansen     Huldrabu Nøkkers         25           25`\
-`15. Vidar Hauan                Risvollan BHK         24           24`\
-`16. Espen Moe                  Trondheim BHK         23           23`\
-`17. Carl Fredrik Hersoug       Trondheim BHK         20           20`\
-`18. Hans Øyvind Sagen          Shuffle United        19           19`\
-`19. Hans Richard Brattbakk     Trondheim BHK         18           18`\
-`20. Peter Eriksson             Östersund (S)         17             `\
-`21. Jonas Eidenby              Östersund (S)         16             `\
-`22. Stian Furuhaug             Risvollan BHK         15           17`\
-`23. Patrik Modén               Östersund (S)         14             `\
-`24. Hallvard Sægrov            Trondheim BHK         13           16`\
-`25. Fredrik Andersen           Haugsbygd BHK         12           15`\
-`26. Reidar Sliper              Trondheim BHK         11           14`\
-`27. Stian Rene Moursund        Spiss Express         10           13`\
-`28. Stig Ulvær                 Trondheim BHK          9           12`\
-`29. Knut Yngve Heian           Trondheim              8           11`\
-`30. Børre Bækken (Fat Joe)     Westpoint Vampires     7           10`\
-`31. K Forberg (Crazy Kakk)     Westpoint Vampires     6            9`\
-`32. Peder Mørtvedt (The Rock)  Westpoint Vampires     5            8`\
-`33. Henrik Aamodt              Haugsbygd BHK          4            7`\
-`34. Ken Robert Andersen        SlowMo Kingz           3            6`\
-`35. Henric O (Henke L)         Westpoint Vampires     2            5`\
-`36. Thomas Veeda Johansen      Westlife BoyZ          1            4`\
-`37. Jørgen Teslo               Haugsbygd BHK                       3`\
-`38. Håvard Dahl                Westlife BoyZ                       2`\
-`39. Olav Haugan (The Kidd)     Westpoint Vampires                  1`
+```text
+                                                 Ligapoeng   Rankingpoeng
+1.  Espen Selbæk               Trondheim BHK         60           60
+2.  Yngve Aasheim              Trondheim BHK         55           55
+3.  Egil Berg                  Risvollan BHK         50           50
+4.  Per Erik Wilsbeck          Terra Spiff           45           45
+5.  Jim Nordli                 A2FPK                 40           40
+6.  Tore Sørheim               A2FPK                 38           38
+7.  Øyvind Hansen              A2FPK                 36           36
+8.  Geir Tonny Brovold         A2FPK                 34           34
+9.  Arne Mahatma Solberg       A2FPK                 30           30
+10. Øyvind Rønne               Trondheim BHK         29           29
+11. Are Horn                   Risvollan BHK         28           28
+12. Daniel Remmem              Trondheim BHK         27           27
+13. Trond Selseng              Trondheim BHK         26           26
+14. Simen Mørstad Johansen     Huldrabu Nøkkers         25           25
+15. Vidar Hauan                Risvollan BHK         24           24
+16. Espen Moe                  Trondheim BHK         23           23
+17. Carl Fredrik Hersoug       Trondheim BHK         20           20
+18. Hans Øyvind Sagen          Shuffle United        19           19
+19. Hans Richard Brattbakk     Trondheim BHK         18           18
+20. Peter Eriksson             Östersund (S)         17             
+21. Jonas Eidenby              Östersund (S)         16             
+22. Stian Furuhaug             Risvollan BHK         15           17
+23. Patrik Modén               Östersund (S)         14             
+24. Hallvard Sægrov            Trondheim BHK         13           16
+25. Fredrik Andersen           Haugsbygd BHK         12           15
+26. Reidar Sliper              Trondheim BHK         11           14
+27. Stian Rene Moursund        Spiss Express         10           13
+28. Stig Ulvær                 Trondheim BHK          9           12
+29. Knut Yngve Heian           Trondheim              8           11
+30. Børre Bækken (Fat Joe)     Westpoint Vampires     7           10
+31. K Forberg (Crazy Kakk)     Westpoint Vampires     6            9
+32. Peder Mørtvedt (The Rock)  Westpoint Vampires     5            8
+33. Henrik Aamodt              Haugsbygd BHK          4            7
+34. Ken Robert Andersen        SlowMo Kingz           3            6
+35. Henric O (Henke L)         Westpoint Vampires     2            5
+36. Thomas Veeda Johansen      Westlife BoyZ          1            4
+37. Jørgen Teslo               Haugsbygd BHK                       3
+38. Håvard Dahl                Westlife BoyZ                       2
+39. Olav Haugan (The Kidd)     Westpoint Vampires                  1
+```

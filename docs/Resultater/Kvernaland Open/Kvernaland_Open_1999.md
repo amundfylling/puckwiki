@@ -127,30 +127,32 @@ Mykle-Julusmoen 4-3(5-4,4-2,4-5\*,4-3,4-5\*,4-5\*,2-1)
 
 ## Sluttstilling Kvernaland Open 1999
 
-`1. Geir Mykle      LBHT`\
-`2. Terje Julusmoen TBHK`\
-`3. Tor Morten Salte    JBHL`\
-`4. Thomas Joyce        LBHT`\
-`5. Espen Selbæk        TBHK`\
-`6. Frode Horvath   JBHL`\
-`7. Ulf Grefsgård   OBHK`\
-`8. G-T Brovold     A2fPK`\
-`9. Jarle Eide      KvBHK`\
-`10. Tor Egil Maurseth  JBHL`\
-`11. Bjørge Undheim JBHL`\
-`12. Erik Hagerup   KvBHK`\
-`13. Gustav Gudmestad   JBHL`\
-`14. Otto Hustoft   JBHL`\
-`15. Bjørn Hagerup  KvBHK`\
-`16. Ådne Eikeland  JBHL`\
-`17. Frode Hagerup  KvBHK`\
-`18. John K. Fjermestad JBHL`\
-`19. Svein Hestvaag JBHL`\
-`20. Jakob Aardal   KvBHK`\
-`21. Espen Sagen        AD.HOC`\
-`22. Steinar Vatne  JBHL`\
-`23. Hans Øyvind Sagen  AD.HOC`\
-`24. Håvard Sagen   AD.HOC`\
-`25. Bjørnar Gundersen  KvBHK`\
-`26. Kristian Mikalsen  KvBHK`\
-`27. Kjetil Sagen   AD.HOC`
+```text
+1. Geir Mykle      LBHT
+2. Terje Julusmoen TBHK
+3. Tor Morten Salte    JBHL
+4. Thomas Joyce        LBHT
+5. Espen Selbæk        TBHK
+6. Frode Horvath   JBHL
+7. Ulf Grefsgård   OBHK
+8. G-T Brovold     A2fPK
+9. Jarle Eide      KvBHK
+10. Tor Egil Maurseth  JBHL
+11. Bjørge Undheim JBHL
+12. Erik Hagerup   KvBHK
+13. Gustav Gudmestad   JBHL
+14. Otto Hustoft   JBHL
+15. Bjørn Hagerup  KvBHK
+16. Ådne Eikeland  JBHL
+17. Frode Hagerup  KvBHK
+18. John K. Fjermestad JBHL
+19. Svein Hestvaag JBHL
+20. Jakob Aardal   KvBHK
+21. Espen Sagen        AD.HOC
+22. Steinar Vatne  JBHL
+23. Hans Øyvind Sagen  AD.HOC
+24. Håvard Sagen   AD.HOC
+25. Bjørnar Gundersen  KvBHK
+26. Kristian Mikalsen  KvBHK
+27. Kjetil Sagen   AD.HOC
+```

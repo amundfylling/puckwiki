@@ -218,51 +218,53 @@ Lie-Rensmoen 4-3 ( 3-6,3-4,5-1,4-2,3-5,6-0,4-3)
 
 ## Sluttstilling Oslo Open 2001
 
-`Plassering, Navn              Klubb               Ligapoeng    Rankingpoeng`\
-`1.  Tore Lie                  St.haugen Blues         60            60`\
-`2.  Tommy Rensmoen            Lørenskog BHT           55            55`\
-`3.  Terje Julusmoen           Terra Spiff             50            50`\
-`4.  Geir T Brovold            A2FPK                   45            45`\
-`5.  Espen Selbæk              Trondheim BHK           40            40`\
-`6.  Øyvind Hansen             A2FPK                   38            38`\
-`7.  Tore Sørheim              A2FPK                   36            36`\
-`8.  Geir Myklebust            Lørenskog BHT           34            34`\
-`9.  Per Erik Wilsbeck         Terra Spiff             30            30`\
-`10. Daniel Remmem             Trondheim BHK           29            29`\
-`11. Yngve Aasheim             Trondheim BHK           28            28`\
-`12. Marius Smaaberg           St.haugen Blues         27            27`\
-`13. Roy Persen                St.haugen Blues         26            26`\
-`14. Martin Hermansen          Fredrikstad PH          25            25`\
-`15. Martin Claesson           Blue Bullets (S)        24            --`\
-`16. Dag Roar Nilsen           Terra Spiff             23            24`\
-`17. Trond Selseng             Trondheim BHK           20            23`\
-`18. Trond Ludviksen           BHK Rookie              19            20`\
-`19. Øyvind Rønne              Trondheim BHK           18            19`\
-`20. Jon Arild Pettersen       Tønsberg BHK            17            18`\
-`21. Magnus Boivie             Blue Bullets (S)        16            --`\
-`22. Kenneth Hansen            Tønsberg BHK            15            17`\
-`23. Arne Mahatma Solberg      A2FPK                   14            16`\
-`24. Jim Nordli                A2FPK                   13            15`\
-`25. Morten Johannessen        Fredrikstad PH          12            14`\
-`26. Jørn Moldvær              Tønsberg BHK            11            13`\
-`27. Henning Risvold           Tønsberg BHK            10            12`\
-`28. Hallvard Sægrov           Trondheim BHK            9            11`\
-`29. Are Horn                  Trondheim BHK            8            10`\
-`30. Tore Mauland              Aschehoug BHK            7             9`\
-`31. John Wreland              Blue Bullets (S)         6            --`\
-`32. Lars Erik Klausen         Fredrikstad PH           5             8`\
-`33. Øystein Nesse             Trondheim BHK            4             7`\
-`34. Roger Bashir              Tønsberg BHK             3             6`\
-`35. Martin Aasbrenn           Fredrikstad PH           2             5`\
-`36. Simen Mørstad Johansen    BHK Simen                1             4`\
-`37. Charlie Winger            Romsås BHK               0             3`\
-`38. Carl F. Hersoug           Trondheim BHK            0             2`\
-`39. Kåre M. Leth              Romsås BHK               0             1`\
-`40. Øystein Omli              Tønsberg BHK             0             0`\
-`41. Lasse Pettersen           Tønsberg BHK             0             0`\
-`42. Robert Høstland           Trondheim BHK            0             0`\
-`43. Michael Selley            Aschehoug BHK            0             0`\
-`44. Nikolai Smith             A2FPK                    0             0`\
-`45. Anders Hermstad           Norstrand BHK            0             0`\
-`46. Trond Kaspersen           Romsås BHK               0             0`\
-`47. Ulf T Grefsgaard          St.haugen Blues          0             0`
+```text
+Plassering, Navn              Klubb               Ligapoeng    Rankingpoeng
+1.  Tore Lie                  St.haugen Blues         60            60
+2.  Tommy Rensmoen            Lørenskog BHT           55            55
+3.  Terje Julusmoen           Terra Spiff             50            50
+4.  Geir T Brovold            A2FPK                   45            45
+5.  Espen Selbæk              Trondheim BHK           40            40
+6.  Øyvind Hansen             A2FPK                   38            38
+7.  Tore Sørheim              A2FPK                   36            36
+8.  Geir Myklebust            Lørenskog BHT           34            34
+9.  Per Erik Wilsbeck         Terra Spiff             30            30
+10. Daniel Remmem             Trondheim BHK           29            29
+11. Yngve Aasheim             Trondheim BHK           28            28
+12. Marius Smaaberg           St.haugen Blues         27            27
+13. Roy Persen                St.haugen Blues         26            26
+14. Martin Hermansen          Fredrikstad PH          25            25
+15. Martin Claesson           Blue Bullets (S)        24            --
+16. Dag Roar Nilsen           Terra Spiff             23            24
+17. Trond Selseng             Trondheim BHK           20            23
+18. Trond Ludviksen           BHK Rookie              19            20
+19. Øyvind Rønne              Trondheim BHK           18            19
+20. Jon Arild Pettersen       Tønsberg BHK            17            18
+21. Magnus Boivie             Blue Bullets (S)        16            --
+22. Kenneth Hansen            Tønsberg BHK            15            17
+23. Arne Mahatma Solberg      A2FPK                   14            16
+24. Jim Nordli                A2FPK                   13            15
+25. Morten Johannessen        Fredrikstad PH          12            14
+26. Jørn Moldvær              Tønsberg BHK            11            13
+27. Henning Risvold           Tønsberg BHK            10            12
+28. Hallvard Sægrov           Trondheim BHK            9            11
+29. Are Horn                  Trondheim BHK            8            10
+30. Tore Mauland              Aschehoug BHK            7             9
+31. John Wreland              Blue Bullets (S)         6            --
+32. Lars Erik Klausen         Fredrikstad PH           5             8
+33. Øystein Nesse             Trondheim BHK            4             7
+34. Roger Bashir              Tønsberg BHK             3             6
+35. Martin Aasbrenn           Fredrikstad PH           2             5
+36. Simen Mørstad Johansen    BHK Simen                1             4
+37. Charlie Winger            Romsås BHK               0             3
+38. Carl F. Hersoug           Trondheim BHK            0             2
+39. Kåre M. Leth              Romsås BHK               0             1
+40. Øystein Omli              Tønsberg BHK             0             0
+41. Lasse Pettersen           Tønsberg BHK             0             0
+42. Robert Høstland           Trondheim BHK            0             0
+43. Michael Selley            Aschehoug BHK            0             0
+44. Nikolai Smith             A2FPK                    0             0
+45. Anders Hermstad           Norstrand BHK            0             0
+46. Trond Kaspersen           Romsås BHK               0             0
+47. Ulf T Grefsgaard          St.haugen Blues          0             0
+```

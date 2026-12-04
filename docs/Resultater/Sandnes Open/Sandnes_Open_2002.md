@@ -124,33 +124,35 @@ E Selbæk - Ø Hansen 0-4 (2-4, 1-2, 3-4, 2-5)
 
 Sluttstilling Sandnes Open 2002
 
-`1 Ø Hansen, A2fPK                60p`\
-`2 E Selbæk, TBHK                 55p`\
-`3 F Hórváth, JBHL                50p`\
-`4 GT Brovold,  A2fPK             45p`\
-`5 D Remmem, TBHK                 40p`\
-`6 J Eide, K50                    38p`\
-`7 JN Nordli, A2fPK               36p`\
-`8 TM Salte, JBHL                 34p`\
-`9 HØ Sagen, Shuffle United       30p`\
-`10 T Sørheim, A2fPK              29p`\
-`11 Ø Nesse, TBHK                 28p`\
-`12 A Solberg, A2fPK              27p`\
-`13 A Kristensen, TBHK            26p`\
-`14 E Sagen, Shuffle United       25p`\
-`15 E Hagerup, JBHL               24p`\
-`16 F Hagerup, JBHL               23p`\
-`17 S Goldfine, Blackliners       20p`\
-`18 K Sagen, Shuffle United       19p`\
-`19 SF Hestvaag, Blackliners      18p`\
-`20 R Eggen, Shuffle United       17p`\
-`21 JK Fjermestad, Blackliners    16p`\
-`22 B Hagerup, JBHL               15p`\
-`23 S Kristoffersen, Blackliners  14p`\
-`24 T Sekse, Shuffle United       13p`\
-`25 A Oftedal, K50                12p`\
-`26 ØT Nesse, Shuffle United      11p`\
-`27 A Ottesen, Shuffle United     10p`\
+```text
+1 Ø Hansen, A2fPK                60p
+2 E Selbæk, TBHK                 55p
+3 F Hórváth, JBHL                50p
+4 GT Brovold,  A2fPK             45p
+5 D Remmem, TBHK                 40p
+6 J Eide, K50                    38p
+7 JN Nordli, A2fPK               36p
+8 TM Salte, JBHL                 34p
+9 HØ Sagen, Shuffle United       30p
+10 T Sørheim, A2fPK              29p
+11 Ø Nesse, TBHK                 28p
+12 A Solberg, A2fPK              27p
+13 A Kristensen, TBHK            26p
+14 E Sagen, Shuffle United       25p
+15 E Hagerup, JBHL               24p
+16 F Hagerup, JBHL               23p
+17 S Goldfine, Blackliners       20p
+18 K Sagen, Shuffle United       19p
+19 SF Hestvaag, Blackliners      18p
+20 R Eggen, Shuffle United       17p
+21 JK Fjermestad, Blackliners    16p
+22 B Hagerup, JBHL               15p
+23 S Kristoffersen, Blackliners  14p
+24 T Sekse, Shuffle United       13p
+25 A Oftedal, K50                12p
+26 ØT Nesse, Shuffle United      11p
+27 A Ottesen, Shuffle United     10p
+```
 
 Cupvinner
 

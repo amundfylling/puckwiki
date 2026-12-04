@@ -126,29 +126,31 @@ Selbæk-Julusmoen 2-4(0-4,6-5\*,1-3,3-2\*,3-4,2-3\*)
 
 ## Sluttstilling A2fPK Cup 2001
 
-`1 Terje Julusmoen  Jæren BHL       60p`\
-`2 Espen Selbæk     Trondheim BHK       55p`\
-`3 Pål Bakken       Trondheim BHK       50p`\
-`4 Dag R Nilsen     Terra Spiff     45p`\
-`5 Anders Enger     Oslo BHK        40p`\
-`6 Tore Sørheim     A2FPK           38p`\
-`7 Jarle Eide       Kvernaland BHK      36p`\
-`8 Martin Hermansen Fredrikstad PH      34p`\
-`9 Roy Persen       Sankthanshaugen Blues   30p`\
-`10 Bjørn E Wenneberg   A2FPK           29p`\
-`11 Gunnar Fossli   Svarstad Ghosts     28p`\
-`12 Hans Øyvind Sagen   Shuffle United      27p`\
-`13 Aksel Jøssund   Posten          26p`\
-`14 Jim Nordli      A2FPK           25p`\
-`15 Stig Troset     Oslo BHK        24p`\
-`16 Jon Arild Pettersen Tønsberg BHK        23p`\
-`17 Kenneth Hansen  Tønsberg BHK        20p`\
-`18 Morten Johannesen   Fredrikstad PH      19p`\
-`19 Asbjørn Fossli  Svarstad Ghosts     18p`\
-`20 Kåre Martin Leth    Viken           17p`\
-`21 Robert Høstland Trondheim BHK       16p`\
-`22 Knut Norstad        Fredrikstad PH      15p`\
-`23 Øystein Ødegaard    Oneback Eagels      14p`\
-`24 Charlie Winger  Viken           13p`\
-`25 Andreas Barbøl  Oneback Eagels      12p`\
-`26 Hans K Barbøl   Oneback Eagels      11p`
+```text
+1 Terje Julusmoen  Jæren BHL       60p
+2 Espen Selbæk     Trondheim BHK       55p
+3 Pål Bakken       Trondheim BHK       50p
+4 Dag R Nilsen     Terra Spiff     45p
+5 Anders Enger     Oslo BHK        40p
+6 Tore Sørheim     A2FPK           38p
+7 Jarle Eide       Kvernaland BHK      36p
+8 Martin Hermansen Fredrikstad PH      34p
+9 Roy Persen       Sankthanshaugen Blues   30p
+10 Bjørn E Wenneberg   A2FPK           29p
+11 Gunnar Fossli   Svarstad Ghosts     28p
+12 Hans Øyvind Sagen   Shuffle United      27p
+13 Aksel Jøssund   Posten          26p
+14 Jim Nordli      A2FPK           25p
+15 Stig Troset     Oslo BHK        24p
+16 Jon Arild Pettersen Tønsberg BHK        23p
+17 Kenneth Hansen  Tønsberg BHK        20p
+18 Morten Johannesen   Fredrikstad PH      19p
+19 Asbjørn Fossli  Svarstad Ghosts     18p
+20 Kåre Martin Leth    Viken           17p
+21 Robert Høstland Trondheim BHK       16p
+22 Knut Norstad        Fredrikstad PH      15p
+23 Øystein Ødegaard    Oneback Eagels      14p
+24 Charlie Winger  Viken           13p
+25 Andreas Barbøl  Oneback Eagels      12p
+26 Hans K Barbøl   Oneback Eagels      11p
+```

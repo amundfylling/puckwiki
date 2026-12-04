@@ -2914,8 +2914,6 @@ brødrene kunne lett blitt tiltalt for massemord da alle som var vitne
 til utdelingen holdt på å le seg i hjel. I stede kan vi trygt si at
 brødrene forlenget livet til en lykkelig gjeng bordhockeyspillere.
 
-
-
 Frode og Bjørn skulle dele ut årets sjokkpuck og hva er da mer naturlig
 enn å sjokkere. En hysterisk morsom prisutdeling, som ville satt kaffen
 i halsen til enhver sivilisert TV titter, nådde klimaks da broren til
@@ -3676,7 +3674,7 @@ Jarle ble NMs store spiller. Han vant gull både individuelt og i lag og
 kom til finalen i cupen. Med sitt kontante og hurtige spill, og med
 verdens beste rokader tok Jarle seg til finalen, der slo han knock out
 på klubbkamerat Frode Horvath. I turneringa etter NM vant han også,
-etter å ha feid selsamme mann av banen i finalen.\
+etter å ha feid selsamme mann av banen i finalen.<br>
 Jarles inntreden på det ypperste nivå var så overveldende at flere så
 for seg en ny æra i norsk bordhockey. Men den gang ei, siden har nemlig
 ingen sett han!

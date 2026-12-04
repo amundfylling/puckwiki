@@ -140,39 +140,41 @@ Selbæk-Horvath 1-4(2-3,2-3,0-2,6-3,1-5)
 
 ## Sluttstilling Trondheim Open 2000
 
-`1. Frode Horvath       JBHL`\
-`2. Espen Selbæk            A2fPK`\
-`3. Per Erik Wilsbeck       Terra Spiff`\
-`4. Geir Mykle          LBHT`\
-`5. Yngve Aasheim       TBHK`\
-`6. Tore Sørheim            A2fPK`\
-`7. Lars Erik Waagaard      Terra Spiff`\
-`8. Pål Bakken          TBHK`\
-`9. Andreas Kristensen      TBHK`\
-`10. Reidar Sliper      TBHK`\
-`11. Ståle Husby            KoBHK`\
-`12. Erik Måøy          KoBHK`\
-`13. Stig Troset            OBHK`\
-`14. Hans Rikard Brattbakk  TBHK`\
-`15. Dag Sandnesaunet       KoBHK`\
-`16. Lars Nordmark      TBHK`\
-`17. Øyvind Rønne       TBHK`\
-`18. Fredrik Jonsson        Jønssonligaen/TBHK`\
-`19. Kai Nilsen         KoBHK`\
-`20. T. Bjørge`\
-`21. S. Sevatdal`\
-`22. Erik Harstad`\
-`23. Geir Valøen`\
-`24. Stian Moursund     Spiss Ekspress`\
-`25. Trond Selseng`\
-`26. Finn Eivind Slundgård  STV`\
-`27. Jens Sørum         Spiss Ekspress`\
-`28. Lars Sandnesaunet      KoBHK`\
-`29. Kjell Bertelsen`\
-`30. Jon Kristian Kristensen`\
-`31. Even Martinussen       TBHK`\
-`32. Hallvard Sægrov`\
-`33. Thomas Ovesen`\
+```text
+1. Frode Horvath       JBHL
+2. Espen Selbæk            A2fPK
+3. Per Erik Wilsbeck       Terra Spiff
+4. Geir Mykle          LBHT
+5. Yngve Aasheim       TBHK
+6. Tore Sørheim            A2fPK
+7. Lars Erik Waagaard      Terra Spiff
+8. Pål Bakken          TBHK
+9. Andreas Kristensen      TBHK
+10. Reidar Sliper      TBHK
+11. Ståle Husby            KoBHK
+12. Erik Måøy          KoBHK
+13. Stig Troset            OBHK
+14. Hans Rikard Brattbakk  TBHK
+15. Dag Sandnesaunet       KoBHK
+16. Lars Nordmark      TBHK
+17. Øyvind Rønne       TBHK
+18. Fredrik Jonsson        Jønssonligaen/TBHK
+19. Kai Nilsen         KoBHK
+20. T. Bjørge
+21. S. Sevatdal
+22. Erik Harstad
+23. Geir Valøen
+24. Stian Moursund     Spiss Ekspress
+25. Trond Selseng
+26. Finn Eivind Slundgård  STV
+27. Jens Sørum         Spiss Ekspress
+28. Lars Sandnesaunet      KoBHK
+29. Kjell Bertelsen
+30. Jon Kristian Kristensen
+31. Even Martinussen       TBHK
+32. Hallvard Sægrov
+33. Thomas Ovesen
+```
 
 ## Turneringsrapport
 
@@ -223,8 +225,6 @@ vi her har med et talent å gjøre.
 *Trondheim Open 2000, her fra B-mellomspillet*
 ![Flott innsats av sekreteriatet. Videokanon viste kontinuerlig oppdatert tabellstatus.](../../images/Trh00sek.jpg)
 *Flott innsats av sekreteriatet. Videokanon viste kontinuerlig oppdatert tabellstatus.*
-
-
 
 ## Kvalik-matchen
 
@@ -289,8 +289,6 @@ Brett nr 2: Brovold, A2FPK vs Ulvær, Trondheim BHK<br />
 Brett nr 3: Lie, Sankthanshaugen Blues vs. Sliper, Trondheim BHK</a>
 ![Er stortalentet Trond Selseng fra Trondheim BHK like ved sitt store gjennombrudd? Til A-mellomspill, tok der skalper som Tore Lie, men mangel på rutine ga tilslutt 12-plass. Læringskurven er eksponentiell. Sammen med Trond Bjørge, Trondheim BHK er han for tiden Norges desidert mest spennende talent. En klar kandidat til årets NBA rookie-tittel.](../../images/Trh00tse.jpg)
 *Er stortalentet Trond Selseng fra Trondheim BHK like ved sitt store gjennombrudd? Til A-mellomspill, tok der skalper som Tore Lie, men mangel på rutine ga tilslutt 12-plass. Læringskurven er eksponentiell. Sammen med Trond Bjørge, Trondheim BHK er han for tiden Norges desidert mest spennende talent. En klar kandidat til årets NBA rookie-tittel.*
-
-
 
 ## Kvartfinaler
 
@@ -373,7 +371,7 @@ til Trondheim BHK i B-sluttspillet.<br />
 Fra venstre:<br />
 Lars Nordmark, Trondheim BHK (sølv)<br />
 Thomas Bjørge, Trondheim BHK (gull)<br />
-Øyvind Rønne, Trondheim BHK (bronse)</a>\
+Øyvind Rønne, Trondheim BHK (bronse)</a><br>
 Trondheim viste seg fra en god side denne novemberdagen; sol og mildt
 vær. Men det fikk svært få av bordhockeyfolket med seg. Vi satt nemlig
 inne og spilte helt til sola gikk ned. Etter å ha kåret medaljevinnere,

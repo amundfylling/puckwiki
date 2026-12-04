@@ -40,7 +40,6 @@ dikt av Daniel Wallén.
 *Mye digg å velge i på matbordet denne gangen... her begynte det å bli utplukket.* ![Kveldens konfransier Pål Bakken (IL Sverre), her avbildet med Sigar og Pokal.](../images/Bl00pal1.jpg)
 *Kveldens konfransier Pål Bakken (IL Sverre), her avbildet med Sigar og Pokal.*
 
-
 Etter alt fjaset (dvs andre aktiviteter enn bh), ble brettene rigget opp
 og trekkepokalen tatt i bruk. Høyt rankede (NBA) Reidar var kveldens
 store skuffelse; med delt sisteplass med bordhockeylegende Øyvind Eggen.
@@ -65,54 +64,45 @@ midtbane, svaret det ble diskusjoner om var centre-half). Uenigheten
 gikk på om centre-half er ensbetydende med midtbane eller midtforsvar.
 Etter å ha ringt diverse fotballfolk og prøvd å få tak i Jan selv, skar
 dommer gjennom; centre-half ble underkjent. Til orientering: Jan
-Christiansen lever i dag i beste velgående i Enebakk!\
+Christiansen lever i dag i beste velgående i Enebakk!<br>
 ![Som vanlig når TBHKs storheter møtes: stor spilleglede!](../images/Bl00akti.jpg)
 *Som vanlig når TBHKs storheter møtes: stor spilleglede!*
 
-
 ![Som vanlig når TBHKs storheter møtes: generell fyllerør!](../images/Bl00ror1.jpg)
-*Som vanlig når TBHKs storheter møtes: generell fyllerør!*\
-\
-\
-\
-\
-\
-\
-\
-\
-\
-**Grunnspill**\
-**Pulje Henriksen**\
-01. Yngve Aasheim 4 - 1 - 0 20 - 9 9\
-02. Pål Bakken 4 - 0 - 1 9 - 5 8\
-03. Jon Anders Drøpping 2 - 0 - 3 9 - 10 4\
-04. Bertil Rognes 2 - 0 - 3 7 - 13 4\
-05. Terje Lynnebakken 1 - 1 - 3 8 - 11 3\
-06. Reidar Sliper 0 - 2 - 3 6 - 11 2\
+*Som vanlig når TBHKs storheter møtes: generell fyllerør!*
+
+**Grunnspill**<br>
+**Pulje Henriksen**<br>
+01. Yngve Aasheim 4 - 1 - 0 20 - 9 9<br>
+02. Pål Bakken 4 - 0 - 1 9 - 5 8<br>
+03. Jon Anders Drøpping 2 - 0 - 3 9 - 10 4<br>
+04. Bertil Rognes 2 - 0 - 3 7 - 13 4<br>
+05. Terje Lynnebakken 1 - 1 - 3 8 - 11 3<br>
+06. Reidar Sliper 0 - 2 - 3 6 - 11 2<br>
 ![Vinnerlaget avbildet i fylkeskommunal gledesrus med kveldens premie: Bache Gabrielsen XO (fv. Øyvind Eggen, Jon Anders Drøpping, Bertil Rognes og Ole Frøslie).](../images/Bl00vinn.jpg)
 *Vinnerlaget avbildet i fylkeskommunal gledesrus med kveldens premie: Bache Gabrielsen XO (fv. Øyvind Eggen, Jon Anders Drøpping, Bertil Rognes og Ole Frøslie).*
 
 ![Mye legendari samlet på ett bord: fv. Arne Moe, Terje Lynnebakken, Yngve Aasheim, Reidar Sliper, samt tomålsscorer Øyvind Eggen (ett denne gang, ett fra før!)](../images/Bl00bord.jpg)
 *Mye legendari samlet på ett bord: fv. Arne Moe, Terje Lynnebakken, Yngve Aasheim, Reidar Sliper, samt tomålsscorer Øyvind Eggen (ett denne gang, ett fra før!)*
 
-**Pulje Bragstad**\
-01. Espen Selbæk 5 - 0 - 0 29 - 3 10\
-02. Ole Frøslie 3 - 1 - 1 28 - 10 7\
-03. Sturla Enge Hovdal 3 - 1 - 1 15 - 13 7\
-04. Svein Kaptein 2 - 0 - 3 10 - 17 4\
-05. Arne Moe 1 - 0 - 4 8 - 23 2\
-06. Øyvind Eggen 0 - 0 - 5 1 - 25 0\
-**Kvartfinaler:**\
-Espen Selbæk - Bertil Rognes: 7-2, 14-0\
-Ole Frøslie - Jon Anders Drøpping: 6-2, 1-4, 4-3\
-Sturla Enge Hovdal - Pål Bakken: 2-4, 3-4\
-Svein Kaptein - Yngve Aasheim: 0-6, 0-7\
-**Semifinaler:**\
-Espen Selbæk- Pål Bakken: 3-0, 5-0\
-Ole Frøslie - Yngve Aasheim: 3-5, 3-4\
-**Bronsefinale:**\
-Pål Bakken- Ole Frøslie: 2-0, 2-7, 1-2\
-**Finale:** Espen Selbæk - Yngve Aasheim: 9-1, 4-1\
+**Pulje Bragstad**<br>
+01. Espen Selbæk 5 - 0 - 0 29 - 3 10<br>
+02. Ole Frøslie 3 - 1 - 1 28 - 10 7<br>
+03. Sturla Enge Hovdal 3 - 1 - 1 15 - 13 7<br>
+04. Svein Kaptein 2 - 0 - 3 10 - 17 4<br>
+05. Arne Moe 1 - 0 - 4 8 - 23 2<br>
+06. Øyvind Eggen 0 - 0 - 5 1 - 25 0<br>
+**Kvartfinaler:**<br>
+Espen Selbæk - Bertil Rognes: 7-2, 14-0<br>
+Ole Frøslie - Jon Anders Drøpping: 6-2, 1-4, 4-3<br>
+Sturla Enge Hovdal - Pål Bakken: 2-4, 3-4<br>
+Svein Kaptein - Yngve Aasheim: 0-6, 0-7<br>
+**Semifinaler:**<br>
+Espen Selbæk- Pål Bakken: 3-0, 5-0<br>
+Ole Frøslie - Yngve Aasheim: 3-5, 3-4<br>
+**Bronsefinale:**<br>
+Pål Bakken- Ole Frøslie: 2-0, 2-7, 1-2<br>
+**Finale:** Espen Selbæk - Yngve Aasheim: 9-1, 4-1<br>
 Kvart- og semifinalene fikk forutsigbare resultater. Imidlertid gjorde
 Jon Anders det svært slitsomt for Ole å vinne. Svein bet også
 overraskende godt fra seg mot Yngve. Ole bekreftet sin styrke i
@@ -134,16 +124,16 @@ en bergtatt forsamling. Trenger en si mer enn Peter Knowles, Wolves-
 Jehovas Vitner(?) Jo, forresten kan en si at nevnte Knowles i 1967
 spilte mot Coventry, som hadde senere RBK-trener George Curtis på laget!
 
-**Endelig rekkefølge:**\
-1. Espen Selbæk\
-2. Yngve Aasheim\
-3. Ole Frøslie\
-4. Pål Bakken\
-5. Sturla Enge Hovdal\
-5. Jon Anders Drøpping\
-7. Bertil Rognes\
-7. Svein Kaptein\
-9. Terje Lynnebakken\
-9. Arne Moe\
-11. Reidar Sliper\
-11. Øyvind Eggen\
+**Endelig rekkefølge:**<br>
+1. Espen Selbæk<br>
+2. Yngve Aasheim<br>
+3. Ole Frøslie<br>
+4. Pål Bakken<br>
+5. Sturla Enge Hovdal<br>
+5. Jon Anders Drøpping<br>
+7. Bertil Rognes<br>
+7. Svein Kaptein<br>
+9. Terje Lynnebakken<br>
+9. Arne Moe<br>
+11. Reidar Sliper<br>
+11. Øyvind Eggen

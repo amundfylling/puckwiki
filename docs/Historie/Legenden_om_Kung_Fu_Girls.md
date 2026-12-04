@@ -126,7 +126,7 @@ bandet".
 Nyutgivelse: 10/8-04: I forbindelse med nyutgivelse av "This is the Kung
 Fu Beat" ble denne historien omtalt i oslopuls.no.
 
-**Diskografi, Kung Fu Girls**\
-5liten.gif (1071 bytes) Maria is Beautiful, Singel 1993\
-6liten.gif (1072 bytes) This is the Kung Fu Beat, 1993\
+**Diskografi, Kung Fu Girls**<br>
+5liten.gif (1071 bytes) Maria is Beautiful, Singel 1993<br>
+6liten.gif (1072 bytes) This is the Kung Fu Beat, 1993<br>
 4liten.gif (1071 bytes) Puzzle, 1995

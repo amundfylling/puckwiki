@@ -167,41 +167,43 @@ Horvath-Lie 2-4(0-4,5-1,2-1,1-3,2-3\*,4-5)
 
 ## Sluttstilling NM 2000
 
-`1. Tore Lie            StHB`\
-`2. Frode Horvath       JBHL`\
-`3. Espen Selbæk            A2fPK`\
-`4. Geir Tonny Brovold      A2fPK`\
-`5. Øyvind Hansen       A2fPK`\
-`6. Tommy Rensmoen      LBHT`\
-`7. Terje Julusmoen     JBHL`\
-`8. Geir Myklebust      LBHT`\
-`9. Tore Sørheim            A2fPK`\
-`10. Anders Enger       OBHK`\
-`11. Dag Roar Nilsen        Terra Spiff`\
-`12. Lars Erik Waagaard     Terra Spiff`\
-`13. Tor Morten Salte       JBHL`\
-`14. Roy Persen         StHB`\
-`15. Marius Smaaberg        StHB`\
-`16. Per Eirk Wilsbeck      Terra Spiff`\
-`17. Pål Bakken         TBHK`\
-`18. Trygve Lie         LBHT`\
-`19. Bjørn Erik Wenneberg   A2fPK`\
-`20. Stig Troset            OBHK`\
-`21. Ådne Eikeland      JBHL`\
-`22. Ronny Engene       Terra Spiff`\
-`23. Ulf Grefsgård      StHB`\
-`24. Andreas Kristensen     TBHK`\
-`25. Tor Egil Maurseth      JBHL`\
-`26. Jim Nordli         A2fPK`\
-`27. Reidar Sliper      TBHK`\
-`28. Markus Brendmoe        OBHK`\
-`29. Ove Idland         JBHL`\
-`30. Kenneth Hansen     TøBHK`\
-`31. Bjørge Undheim     JBHL`\
-`32. Asbjørn Fossli     Ghosts`\
-`33. Glenn Hansen       TøBHK`\
-`34. Otto Hustoft       JBHL`\
-`35. Cato Brekken`\
-`36. Raymond Jenssen        FDBHK`\
-`37. Petter Andersen`\
-`38. Kåre Wold`
+```text
+1. Tore Lie            StHB
+2. Frode Horvath       JBHL
+3. Espen Selbæk            A2fPK
+4. Geir Tonny Brovold      A2fPK
+5. Øyvind Hansen       A2fPK
+6. Tommy Rensmoen      LBHT
+7. Terje Julusmoen     JBHL
+8. Geir Myklebust      LBHT
+9. Tore Sørheim            A2fPK
+10. Anders Enger       OBHK
+11. Dag Roar Nilsen        Terra Spiff
+12. Lars Erik Waagaard     Terra Spiff
+13. Tor Morten Salte       JBHL
+14. Roy Persen         StHB
+15. Marius Smaaberg        StHB
+16. Per Eirk Wilsbeck      Terra Spiff
+17. Pål Bakken         TBHK
+18. Trygve Lie         LBHT
+19. Bjørn Erik Wenneberg   A2fPK
+20. Stig Troset            OBHK
+21. Ådne Eikeland      JBHL
+22. Ronny Engene       Terra Spiff
+23. Ulf Grefsgård      StHB
+24. Andreas Kristensen     TBHK
+25. Tor Egil Maurseth      JBHL
+26. Jim Nordli         A2fPK
+27. Reidar Sliper      TBHK
+28. Markus Brendmoe        OBHK
+29. Ove Idland         JBHL
+30. Kenneth Hansen     TøBHK
+31. Bjørge Undheim     JBHL
+32. Asbjørn Fossli     Ghosts
+33. Glenn Hansen       TøBHK
+34. Otto Hustoft       JBHL
+35. Cato Brekken
+36. Raymond Jenssen        FDBHK
+37. Petter Andersen
+38. Kåre Wold
+```

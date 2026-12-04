@@ -163,36 +163,39 @@ Reidar Sliper
 
 ## Endelig Rekkefølge
 
-**`Rankingpoeng Ligapoeng`**\
-`1. Tore Lie, Pravda BHK              60 rankingpoeng  60 ligapoeng`\
-`2. Espen Selbæk, TBHK                55 rankingpoeng  55 ligapoeng`\
-`3. Daniel Remmem, TBHK               50 rankingpoeng  50 ligapoeng`\
-`4. Jarle Eide, Kvernaland BHK        45 rankingpoeng  45 ligapoeng`\
-`5. Frode Horvath, Kvernaland BHK     40 rankingpoeng  40 ligapoeng`\
-`6. Øyvind Rønne, TBHK                38 rankingpoeng  38 ligapoeng`\
-`7. Yngve Aasheim, TBHK               36 rankingpoeng  36 ligapoeng`\
-`8. Jim Nordli, A2FPK                 34 rankingpoeng  34 ligapoeng`\
-`9. Trygve Lie, Pravda BHK            30 rankingpoeng  30 ligapoeng`\
-`10. Egil Berg, Risvollan BHK          29 rankingpoeng  29 ligapoeng`\
-`11. Dag Roar Nilsen, Terra Spiff      28 rankingpoeng  28 ligapoeng`\
-`12. Arne Solberg, A2FPK               27 rankingpoeng  27 ligapoeng`\
-`13. Peter Eriksson, Östersund                          26 ligapoeng`\
-`14. Simen Johansen, Huldrabu Nøkkers  26 rankingpoeng  25 ligapoeng`\
-`15. Carl Fredrik Hersoug, TBHK        25 rankingpoeng  24 ligapoeng`\
-`16. Roy Persen, Sth. Blues            24 rankingpoeng  23 ligapoeng`\
-`17. Are Horn, Risvollan               23 rankingpoeng  20 ligapoeng`\
-`18. Fat Joe, Westpoint                20 rankingpoeng  19 ligapoeng`\
-`19. The Rock, Westpoint               19 rankingpoeng  18 ligapoeng`\
-`20. Reidar Sliper, TBHK               18 rankingpoeng  17 ligapoeng`\
-`21. Trond Selseng, TBHK               17 rankingpoeng  16 ligapoeng`\
-`22. Perra Svärd, Östersund                             15 ligapoeng`\
-`23. Stian Furuhaug, Risvollan BHK     16 rankingpoeng  14 ligapoeng`\
-`24. Hallvard Sægrov, TBHK             15 rankingpoeng  13 ligapoeng`\
-`25. Arve Oftedal, Kvernaland BHK      14 rankingpoeng  12 ligapoeng`\
-`26. Jonas Eidenby, Östersund                           11 ligapoeng`\
-`27. Crazy Kakk, Westpoint             13 rankingpoeng  10 ligapoeng`\
-`28. Vidar Hauan, Risvollan BHK        12 rankingpoeng  09 ligapoeng`\
-`29. The Kidd, Westpoint               11 rankingpoeng  08 ligapoeng`\
-`30. Stian Moursund, Spiss Express     10 rankingpoeng  07 ligapoeng`\
-`31. Sigbjørn Strømsnes, TBHK          09 rankingpoeng  06 ligapoeng`\
-`32. Fredrik Grande Lund, klubbløs     08 rankingpoeng  05 ligapoeng`
+**`Rankingpoeng Ligapoeng`**
+
+```text
+1. Tore Lie, Pravda BHK              60 rankingpoeng  60 ligapoeng
+2. Espen Selbæk, TBHK                55 rankingpoeng  55 ligapoeng
+3. Daniel Remmem, TBHK               50 rankingpoeng  50 ligapoeng
+4. Jarle Eide, Kvernaland BHK        45 rankingpoeng  45 ligapoeng
+5. Frode Horvath, Kvernaland BHK     40 rankingpoeng  40 ligapoeng
+6. Øyvind Rønne, TBHK                38 rankingpoeng  38 ligapoeng
+7. Yngve Aasheim, TBHK               36 rankingpoeng  36 ligapoeng
+8. Jim Nordli, A2FPK                 34 rankingpoeng  34 ligapoeng
+9. Trygve Lie, Pravda BHK            30 rankingpoeng  30 ligapoeng
+10. Egil Berg, Risvollan BHK          29 rankingpoeng  29 ligapoeng
+11. Dag Roar Nilsen, Terra Spiff      28 rankingpoeng  28 ligapoeng
+12. Arne Solberg, A2FPK               27 rankingpoeng  27 ligapoeng
+13. Peter Eriksson, Östersund                          26 ligapoeng
+14. Simen Johansen, Huldrabu Nøkkers  26 rankingpoeng  25 ligapoeng
+15. Carl Fredrik Hersoug, TBHK        25 rankingpoeng  24 ligapoeng
+16. Roy Persen, Sth. Blues            24 rankingpoeng  23 ligapoeng
+17. Are Horn, Risvollan               23 rankingpoeng  20 ligapoeng
+18. Fat Joe, Westpoint                20 rankingpoeng  19 ligapoeng
+19. The Rock, Westpoint               19 rankingpoeng  18 ligapoeng
+20. Reidar Sliper, TBHK               18 rankingpoeng  17 ligapoeng
+21. Trond Selseng, TBHK               17 rankingpoeng  16 ligapoeng
+22. Perra Svärd, Östersund                             15 ligapoeng
+23. Stian Furuhaug, Risvollan BHK     16 rankingpoeng  14 ligapoeng
+24. Hallvard Sægrov, TBHK             15 rankingpoeng  13 ligapoeng
+25. Arve Oftedal, Kvernaland BHK      14 rankingpoeng  12 ligapoeng
+26. Jonas Eidenby, Östersund                           11 ligapoeng
+27. Crazy Kakk, Westpoint             13 rankingpoeng  10 ligapoeng
+28. Vidar Hauan, Risvollan BHK        12 rankingpoeng  09 ligapoeng
+29. The Kidd, Westpoint               11 rankingpoeng  08 ligapoeng
+30. Stian Moursund, Spiss Express     10 rankingpoeng  07 ligapoeng
+31. Sigbjørn Strømsnes, TBHK          09 rankingpoeng  06 ligapoeng
+32. Fredrik Grande Lund, klubbløs     08 rankingpoeng  05 ligapoeng
+```

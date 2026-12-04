@@ -163,38 +163,40 @@ Tore Lie - H Brodin 2-4 (4-5,4-2,5-0,2-4,2-3sd,2-8)
 
 ## Sluttstilling
 
-`                                       Ligapoeng  Rankingpoeng`\
-`1.  Henrik Brodin, Bobbysocks BHK         60             `\
-`2.  Tore Lie, Pravda BHK                  55           60     `\
-`3.  Espen Selbæk, Trondheim BHK           50           55`\
-`4.  Jarle Eide, Kvernaland BHK            45           50`\
-`5.  Øyvind Hansen, A2fPK                  40           45`\
-`6.  Trygve Lie, Pravda BHK                38           40`\
-`7.  Jim Nordli, A2fPK                     36           38`\
-`8.  Daniel Remmem, Trondheim BHK          34           36`\
-`9.  Dag Roar Nilsen, Terra Spiff          30           34`\
-`10. GT Brovold, A2fPK                     29           30`\
-`11. Martin Brodin, Pravda                 28             `\
-`12. Øyvind Rønne, Trondheim BHK           27           29`\
-`13. Per-Erik Wilsbeck, Terra Spiff        26           28`\
-`14. Simen Johansen, Huldrabu Nøkkers      25           27          `\
-`15. Arne Solberg, A2fPK                      24           26`\
-`16. Jørn Moldvær, Tønsberg BHK            23           25`\
-`17. Magnus Boivie, Blue Bullets           20             `\
-`18. Carl Fr. Hersoug, Trondheim BHK       19           24`\
-`19. C. Borchgrevink-Lund, Skien Powerp.   18           23`\
-`20. Tore Sørheim, A2fPK                   17           20`\
-`21. Svein Inge Omholt, Skien Powerpucks   16           19`\
-`22. Glenn Hansen, Tønsberg BHK            15           18`\
-`23. Henning Risvold, Tønsberg BHK         14           17`\
-`24. Jon Arild Pettersen, Tønsberg BHK     13           16`\
-`25. Kenneth Hansen, Tønsberg BHK          12           15`\
-`26. Geir Arne Brenna, Tønsberg BHK        11           14`\
-`27. Morten Olaussen, Skien Powerpucks     10           13`\
-`28. Øystein Omli, Tønsberg BHK             9           12`\
-`29. Thomas Lunder, Tønsberg BHK            8           11`\
-`30. Asbjørn Fossli, Tønsberg BHK           7           10`\
-`31. Simen Andresen, Tønsberg BHK           6            9`\
-`32. Håkon Sønstebø, Westlife Boyz          5            8`\
-`33. Ole Petter Fremmegård, A2fPK           4            7`\
-`34. Harald Westre, A2fPK                   3            6`
+```text
+                                       Ligapoeng  Rankingpoeng
+1.  Henrik Brodin, Bobbysocks BHK         60             
+2.  Tore Lie, Pravda BHK                  55           60     
+3.  Espen Selbæk, Trondheim BHK           50           55
+4.  Jarle Eide, Kvernaland BHK            45           50
+5.  Øyvind Hansen, A2fPK                  40           45
+6.  Trygve Lie, Pravda BHK                38           40
+7.  Jim Nordli, A2fPK                     36           38
+8.  Daniel Remmem, Trondheim BHK          34           36
+9.  Dag Roar Nilsen, Terra Spiff          30           34
+10. GT Brovold, A2fPK                     29           30
+11. Martin Brodin, Pravda                 28             
+12. Øyvind Rønne, Trondheim BHK           27           29
+13. Per-Erik Wilsbeck, Terra Spiff        26           28
+14. Simen Johansen, Huldrabu Nøkkers      25           27          
+15. Arne Solberg, A2fPK                      24           26
+16. Jørn Moldvær, Tønsberg BHK            23           25
+17. Magnus Boivie, Blue Bullets           20             
+18. Carl Fr. Hersoug, Trondheim BHK       19           24
+19. C. Borchgrevink-Lund, Skien Powerp.   18           23
+20. Tore Sørheim, A2fPK                   17           20
+21. Svein Inge Omholt, Skien Powerpucks   16           19
+22. Glenn Hansen, Tønsberg BHK            15           18
+23. Henning Risvold, Tønsberg BHK         14           17
+24. Jon Arild Pettersen, Tønsberg BHK     13           16
+25. Kenneth Hansen, Tønsberg BHK          12           15
+26. Geir Arne Brenna, Tønsberg BHK        11           14
+27. Morten Olaussen, Skien Powerpucks     10           13
+28. Øystein Omli, Tønsberg BHK             9           12
+29. Thomas Lunder, Tønsberg BHK            8           11
+30. Asbjørn Fossli, Tønsberg BHK           7           10
+31. Simen Andresen, Tønsberg BHK           6            9
+32. Håkon Sønstebø, Westlife Boyz          5            8
+33. Ole Petter Fremmegård, A2fPK           4            7
+34. Harald Westre, A2fPK                   3            6
+```

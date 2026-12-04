@@ -166,48 +166,50 @@ Lie - Horvath 4-3 (0-2,5-1,3-2sd,3-4,7-2,1-3,2-1sd)
 
 ## Sluttstilling Fredrikstad Open 2001
 
-`Plassering, Navn              Klubb               Ligapoeng    Rankingpoeng`\
-`1.  Tore Lie                  St.haugen Blues         60            60`\
-`2.  Frode Horvath             Noble Bygdemenn         55            55`\
-`3.  Geir Tonny Brovold        A2FPK                   50            50`\
-`4.  Martin Brodin             TK Tigers (S)           45            --`\
-`5.  Øyvind Hansen             A2FPK                   40            45`\
-`6.  Espen Selbæk              Trondheim BHK           38            40`\
-`7.  Per Erik Wilsbeck         Terra Spiff             36            38`\
-`8.  Tore Sørheim              A2FPK                   34            36`\
-`9.  Dag Roar Nilsen           Terra Spiff             30            34`\
-`10. Ulf Grefsgaard            St.haugen Blues         29            30`\
-`11. Are Horn                  Risvollan BHK           28            29`\
-`12. Bjørn Erik Wenneberg      A2FPK                   27            28`\
-`13. Pål Bakken                Trondheim BHK           26            27`\
-`14. Martin Hermansen          Fredrikstad PH          25            26`\
-`15. Egil Berg                 Risvollan BHK           24            25`\
-`16. Jim Nordli                A2FPK                   23            24`\
-`17. Martin Claesson           Blue Bullets (S)        20            --`\
-`18. Jørn Skjeveland           BHK Rookie              19            23`\
-`19. Hans Øyvind Sagen         Shuffle United          18            20`\
-`20. Glenn Hansen              Tønsberg BHK            17            19`\
-`21. Bård Sundberg             Risvollan BHK           16            18`\
-`22. Roy Persen                St.haugen Blues         15            17`\
-`23. Jon Arild Pettersen       Tønsberg BHK            14            16`\
-`24. Trond Ludvigsen           BHK Rookie              13            15`\
-`25. Jørn Moldvær              Tønsberg BHK            12            14`\
-`26. Morten Johannessen        Fredrikstad PH          11            13`\
-`27. John Wreland              Blue Bullets (S)        10            --`\
-`28. Arne Mahatma Solberg      A2FPK                    9            12`\
-`29. Lars Erik Klausen         BHK Rookie               8            11`\
-`30. Magnus Boivie             Blue Bullets (S)         7            --`\
-`31. Kåre Martin Leth          Viken                    6            10`\
-`32. Håkon Mauland             Aschehoug BHK            5             9`\
-`33. Martin Aasbrenn           Fredrikstad PH           4             8`\
-`34. Øystein Nesse             Trondheim BHK            3             7`\
-`35. Charlie Winger            Viken                    2             6`\
-`36. Nikolai Smith             A2FPK                    1             5`\
-`37. Asbjørn Fossli            Svarstad Ghosts          0             4`\
-`38. Tore Maurland             Aschehoug BHK            0             3`\
-`39. Knut Norstad              Fredrikstad PH           0             2`\
-`40. Håkon Haga                Svarstad Ghosts          0             1`\
-`41. Anders Ruud               Fredrikstad PH           0             0`\
-`42. Michael Selley            Aschehoug BHK            0             0`\
-`43. Gjermund Mauland          Aschehoug BHK            0             0`\
-`44. Glenn Kristiansen         Fredrikstad PH           0             0`
+```text
+Plassering, Navn              Klubb               Ligapoeng    Rankingpoeng
+1.  Tore Lie                  St.haugen Blues         60            60
+2.  Frode Horvath             Noble Bygdemenn         55            55
+3.  Geir Tonny Brovold        A2FPK                   50            50
+4.  Martin Brodin             TK Tigers (S)           45            --
+5.  Øyvind Hansen             A2FPK                   40            45
+6.  Espen Selbæk              Trondheim BHK           38            40
+7.  Per Erik Wilsbeck         Terra Spiff             36            38
+8.  Tore Sørheim              A2FPK                   34            36
+9.  Dag Roar Nilsen           Terra Spiff             30            34
+10. Ulf Grefsgaard            St.haugen Blues         29            30
+11. Are Horn                  Risvollan BHK           28            29
+12. Bjørn Erik Wenneberg      A2FPK                   27            28
+13. Pål Bakken                Trondheim BHK           26            27
+14. Martin Hermansen          Fredrikstad PH          25            26
+15. Egil Berg                 Risvollan BHK           24            25
+16. Jim Nordli                A2FPK                   23            24
+17. Martin Claesson           Blue Bullets (S)        20            --
+18. Jørn Skjeveland           BHK Rookie              19            23
+19. Hans Øyvind Sagen         Shuffle United          18            20
+20. Glenn Hansen              Tønsberg BHK            17            19
+21. Bård Sundberg             Risvollan BHK           16            18
+22. Roy Persen                St.haugen Blues         15            17
+23. Jon Arild Pettersen       Tønsberg BHK            14            16
+24. Trond Ludvigsen           BHK Rookie              13            15
+25. Jørn Moldvær              Tønsberg BHK            12            14
+26. Morten Johannessen        Fredrikstad PH          11            13
+27. John Wreland              Blue Bullets (S)        10            --
+28. Arne Mahatma Solberg      A2FPK                    9            12
+29. Lars Erik Klausen         BHK Rookie               8            11
+30. Magnus Boivie             Blue Bullets (S)         7            --
+31. Kåre Martin Leth          Viken                    6            10
+32. Håkon Mauland             Aschehoug BHK            5             9
+33. Martin Aasbrenn           Fredrikstad PH           4             8
+34. Øystein Nesse             Trondheim BHK            3             7
+35. Charlie Winger            Viken                    2             6
+36. Nikolai Smith             A2FPK                    1             5
+37. Asbjørn Fossli            Svarstad Ghosts          0             4
+38. Tore Maurland             Aschehoug BHK            0             3
+39. Knut Norstad              Fredrikstad PH           0             2
+40. Håkon Haga                Svarstad Ghosts          0             1
+41. Anders Ruud               Fredrikstad PH           0             0
+42. Michael Selley            Aschehoug BHK            0             0
+43. Gjermund Mauland          Aschehoug BHK            0             0
+44. Glenn Kristiansen         Fredrikstad PH           0             0
+```

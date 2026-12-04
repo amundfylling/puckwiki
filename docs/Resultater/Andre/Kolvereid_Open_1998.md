@@ -98,18 +98,20 @@ Lie-Selbæk 4-1(4-3,5-3,2-3\*,6-2,4-2)
 
 ## Sluttstilling Kolvereid Open 1998
 
-`1.  Tore Lie       LBHT`\
-`2.  Espen Selbæk   TBHK`\
-`3.  Thomas Joyce   LBHT`\
-`4.  Ulf Grefsgård  OBHK`\
-`5.  Roy Persen     OBHK`\
-`6.  Terje Julusmoen    TBHK`\
-`7.  Marius Smaaberg    OBHK`\
-`8.  P.E.W. Johansen    TerraSpiff`\
-`9.  Dag Sandnesaunet   KoBHK`\
-`10. Erik A. Måøy   KoBHK`\
-`11. Reidar Sliper  TBHK`\
-`12. Ståle Husby        KoBHK`\
-`13. Kai Nilsen     KoBHK`\
-`14. Rune Måøy      KoBHK`\
-`15. D.J. Sørhaug   KoBHK`
+```text
+1.  Tore Lie       LBHT
+2.  Espen Selbæk   TBHK
+3.  Thomas Joyce   LBHT
+4.  Ulf Grefsgård  OBHK
+5.  Roy Persen     OBHK
+6.  Terje Julusmoen    TBHK
+7.  Marius Smaaberg    OBHK
+8.  P.E.W. Johansen    TerraSpiff
+9.  Dag Sandnesaunet   KoBHK
+10. Erik A. Måøy   KoBHK
+11. Reidar Sliper  TBHK
+12. Ståle Husby        KoBHK
+13. Kai Nilsen     KoBHK
+14. Rune Måøy      KoBHK
+15. D.J. Sørhaug   KoBHK
+```

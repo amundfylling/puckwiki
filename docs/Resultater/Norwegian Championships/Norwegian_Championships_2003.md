@@ -226,56 +226,58 @@ Hansen - Brovold 4-1 (5-4,2-3,5-2,4-2,4-3sd) - Mf. 20-14
 
 ## Sluttstilling Individuelt
 
-`                                                Liga/rankingpoeng`\
-`1.  Øyvind Hansen                A2FPK                 70`\
-`2.  Geir T Brovold               A2FPK                 60`\
-`3.  Jarle Eide                   KBHK                  55`\
-`4.  Trygve Lie                   Pravda BHK            50`\
-`5.  Espen Selbæk                 TBHK                  45`\
-`6.  Yngve Aasheim                TBHK                  42`\
-`7.  Frode Hòrvàth                KBHK                  39`\
-`8.  Jim Nordli                   A2fPK                 36`\
-`9.  Tore Lie                     Pravda BHK            34`\
-`10. Per-Erik Wilsbeck            Terra Spiff           33`\
-`11. Dag Roar Nilsen              Terra Spiff           32`\
-`12. Daniel Remmem                TBHK                  31`\
-`13. Geir Myklebust               KBHK                  30`\
-`14. Egil Berg                    Risvollan             29`\
-`15. Øyvind Rønne                 Trondheim BHK         28`\
-`16. Marius Smaaberg              St. Blues             27`\
-`17. Tore Sørheim                 A2fPK                 24`\
-`18. Arne Solberg                 A2fPK                 23`\
-`19. Øystein Nesse                TBHK                  22`\
-`20. Are Horn                     Risvollan             21`\
-`21. Pål Bakken                   TBHK                  20`\
-`22. Ulf Grefsgaard               St.Blues              19`\
-`23. Trond Selseng                TBHK                  18`\
-`24. Carl F Hersoug               Trondheim BHK         17`\
-`25. Simen Johansen               Huldrabu Nøkkers      16`\
-`26. Kenneth Hansen               Tønsberg BHK          15`\
-`27. Hans Øyvind Sagen            Shuffle United        14`\
-`28. Vidar Hauan                  Risvollan BHK         13`\
-`29. Svein Inge Omholt            Skien Powerpucks      12`\
-`30. Kjetil Sagen                 Shuffle United        11`\
-`31. Jørn Moldvær                 Tønsberg BHK          10`\
-`32. Reidar Sliper                Trondheim BHK          9`\
-`33. Hallvard Sægrov              Trondheim BHK          8`\
-`34. The Rock                     Westpoint Vampires     7`\
-`35. Espen Sagen                  Shuffle United         6`\
-`36. Crazy Kakk                   Westpoint Vampires     5`\
-`37. Asbjørn Fossli               Tønsberg BHK           4`\
-`38. Arve Oftedal                 Kvernaland BHK         3`\
-`39. Christian Bøen               Skien Powerpucks       2`\
-`40. Roger Bashir                 Tønsberg BHK           1`\
-`41. The Kidd                     Westpoint Vampires`\
-`42. Christian Borchgrevink-Lund  Sken Powerpucks`\
-`43. Michael Selley               Aschehoug BHK`\
-`44. Aslak Johansen               Huldrabu Nøkkers`\
-`45. Alvin Damman                 Trinity BHK`\
-`46. PJ Pornstar                  Westlife Boyz`\
-`47. Håkon Sønstebø               Westlife Boyz`\
-`48. Are Damman                   Trinity BHK`\
-`49. Anders Kase                  Huldrabu Nøkkers`\
+```text
+                                                Liga/rankingpoeng
+1.  Øyvind Hansen                A2FPK                 70
+2.  Geir T Brovold               A2FPK                 60
+3.  Jarle Eide                   KBHK                  55
+4.  Trygve Lie                   Pravda BHK            50
+5.  Espen Selbæk                 TBHK                  45
+6.  Yngve Aasheim                TBHK                  42
+7.  Frode Hòrvàth                KBHK                  39
+8.  Jim Nordli                   A2fPK                 36
+9.  Tore Lie                     Pravda BHK            34
+10. Per-Erik Wilsbeck            Terra Spiff           33
+11. Dag Roar Nilsen              Terra Spiff           32
+12. Daniel Remmem                TBHK                  31
+13. Geir Myklebust               KBHK                  30
+14. Egil Berg                    Risvollan             29
+15. Øyvind Rønne                 Trondheim BHK         28
+16. Marius Smaaberg              St. Blues             27
+17. Tore Sørheim                 A2fPK                 24
+18. Arne Solberg                 A2fPK                 23
+19. Øystein Nesse                TBHK                  22
+20. Are Horn                     Risvollan             21
+21. Pål Bakken                   TBHK                  20
+22. Ulf Grefsgaard               St.Blues              19
+23. Trond Selseng                TBHK                  18
+24. Carl F Hersoug               Trondheim BHK         17
+25. Simen Johansen               Huldrabu Nøkkers      16
+26. Kenneth Hansen               Tønsberg BHK          15
+27. Hans Øyvind Sagen            Shuffle United        14
+28. Vidar Hauan                  Risvollan BHK         13
+29. Svein Inge Omholt            Skien Powerpucks      12
+30. Kjetil Sagen                 Shuffle United        11
+31. Jørn Moldvær                 Tønsberg BHK          10
+32. Reidar Sliper                Trondheim BHK          9
+33. Hallvard Sægrov              Trondheim BHK          8
+34. The Rock                     Westpoint Vampires     7
+35. Espen Sagen                  Shuffle United         6
+36. Crazy Kakk                   Westpoint Vampires     5
+37. Asbjørn Fossli               Tønsberg BHK           4
+38. Arve Oftedal                 Kvernaland BHK         3
+39. Christian Bøen               Skien Powerpucks       2
+40. Roger Bashir                 Tønsberg BHK           1
+41. The Kidd                     Westpoint Vampires
+42. Christian Borchgrevink-Lund  Sken Powerpucks
+43. Michael Selley               Aschehoug BHK
+44. Aslak Johansen               Huldrabu Nøkkers
+45. Alvin Damman                 Trinity BHK
+46. PJ Pornstar                  Westlife Boyz
+47. Håkon Sønstebø               Westlife Boyz
+48. Are Damman                   Trinity BHK
+49. Anders Kase                  Huldrabu Nøkkers
+```
 
 **Juniorklasse**
 

@@ -98,40 +98,42 @@ Lie - Selbæk 3-4(1-2\*,4-5\*,4-3,7-2,4-1,2-3\*,1-2)
 
 ## Sluttstilling Oslo Open 2000
 
-`1.  Espen Selbæk`\
-`2.  Tore Lie`\
-`3.  Øyvind Hansen`\
-`4.  Jarle Eide`\
-`5.  Marius Smaaberg`\
-`6.  Geir Tonny Brovold`\
-`7.  Frode Horvath`\
-`8.  Geir Mykle`\
-`9.  Tore Sørheim`\
-`10. Pål Bakken`\
-`11. Terje Julusmoen`\
-`12. Dag Roar Nilsen`\
-`13. Bjørn Erik Wenneberg`\
-`14. Ulf Grefsgård`\
-`15. Roy Persen`\
-`16. Martin Hermansen`\
-`17. Stig Troset`\
-`18. Jon Arild Pettersen`\
-`19. Jim Nordli`\
-`20. Lars Nordmark`\
-`21. Henning Pettersen`\
-`22. Morten Johanessen`\
-`23. Aksel Jøssund`\
-`24. Håkon B. Haga`\
-`25. Asbjørn Fossli`\
-`26. Glenn Hansen`\
-`27. Øyvind Reiersen`\
-`28. Markus Brendmo`\
-`29. Fredrik Jonsson`\
-`30. Thomas Lunder`\
-`31. Erlend Vålandsmyr`\
-`32. Robert Høstland`\
-`33. Knut Erik Norstad`\
-`34. Inge Russenes`\
+```text
+1.  Espen Selbæk
+2.  Tore Lie
+3.  Øyvind Hansen
+4.  Jarle Eide
+5.  Marius Smaaberg
+6.  Geir Tonny Brovold
+7.  Frode Horvath
+8.  Geir Mykle
+9.  Tore Sørheim
+10. Pål Bakken
+11. Terje Julusmoen
+12. Dag Roar Nilsen
+13. Bjørn Erik Wenneberg
+14. Ulf Grefsgård
+15. Roy Persen
+16. Martin Hermansen
+17. Stig Troset
+18. Jon Arild Pettersen
+19. Jim Nordli
+20. Lars Nordmark
+21. Henning Pettersen
+22. Morten Johanessen
+23. Aksel Jøssund
+24. Håkon B. Haga
+25. Asbjørn Fossli
+26. Glenn Hansen
+27. Øyvind Reiersen
+28. Markus Brendmo
+29. Fredrik Jonsson
+30. Thomas Lunder
+31. Erlend Vålandsmyr
+32. Robert Høstland
+33. Knut Erik Norstad
+34. Inge Russenes
+```
 
 **Løiten Line Cup**
 

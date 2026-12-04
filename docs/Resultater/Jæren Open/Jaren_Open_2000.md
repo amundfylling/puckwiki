@@ -124,28 +124,30 @@ Horvath-Hansen 1-4(3-4,3-4\*,4-5\*,4-1,2-6)
 
 ## Sluttstilling Jæren Open 2000
 
-`1.  Øyvind Hansen  A2fPK`\
-`2.  Frode Horvath  JBHL`\
-`3.  Dag Roar Nilsen    Terra Spiff`\
-`4.  Jarle Eide     KvBHK`\
-`5.  Tor Morten Salte   JBHL`\
-`6.  Jim Nordli     A2fPK`\
-`7.  Ronny Engene   Terra Spiff`\
-`8.  Bjørge Undheim JBHL`\
-`9.  Tor Egil Maurseth  JBHL`\
-`10. John K. Fjermestad Blackliners`\
-`11. Svein F. Hestvaag  Blackliners`\
-`12. Ove Idland     JBHL`\
-`13. Frode Hagerup  JBHL`\
-`14. Espen Sagen        Shuffle Utd`\
-`15. Steven Goldfine    Blackliners`\
-`16. Bjørn Hagerup  JBHL`\
-`17. Erik Hagerup   JBHL`\
-`18. Tore Mauland   A2fPK`\
-`19. Steinar Vatne  KvBHK`\
-`20. Geir Arne Moi  Blackliners`\
-`21. Øystein T. Nesse   Shuffle Utd`\
-`22. Kjetil Sagen   Shuffle Utd`\
-`23. Thomas Sekse   Shuffle Utd`\
-`24. Gjermund Mauland   A2fPK`\
-`25. Magnar Solberg JBHL`
+```text
+1.  Øyvind Hansen  A2fPK
+2.  Frode Horvath  JBHL
+3.  Dag Roar Nilsen    Terra Spiff
+4.  Jarle Eide     KvBHK
+5.  Tor Morten Salte   JBHL
+6.  Jim Nordli     A2fPK
+7.  Ronny Engene   Terra Spiff
+8.  Bjørge Undheim JBHL
+9.  Tor Egil Maurseth  JBHL
+10. John K. Fjermestad Blackliners
+11. Svein F. Hestvaag  Blackliners
+12. Ove Idland     JBHL
+13. Frode Hagerup  JBHL
+14. Espen Sagen        Shuffle Utd
+15. Steven Goldfine    Blackliners
+16. Bjørn Hagerup  JBHL
+17. Erik Hagerup   JBHL
+18. Tore Mauland   A2fPK
+19. Steinar Vatne  KvBHK
+20. Geir Arne Moi  Blackliners
+21. Øystein T. Nesse   Shuffle Utd
+22. Kjetil Sagen   Shuffle Utd
+23. Thomas Sekse   Shuffle Utd
+24. Gjermund Mauland   A2fPK
+25. Magnar Solberg JBHL
+```
