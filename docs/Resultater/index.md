@@ -18,7 +18,7 @@ sjuande kamp i åttandelsfinalen under Trondheim Open 12.11.2005.
 
 [Jærligaen](Jærligaen.md)
 
-[Lindåsligaen](Lindåsligaen.md)
+[Lindåsligaen](Lindasligaen/index.md)
 
 [Osloligaen](Osloligaen.md)
 
@@ -28,7 +28,7 @@ sjuande kamp i åttandelsfinalen under Trondheim Open 12.11.2005.
 
 [Tønsbergligaen](Tønsbergligaen.md)
 
-[Volda Open](Volda Open/Volda_Open.md)
+[Volda Open](Volda Open/index.md)
 
 ### Uoffisielle turneringar
 
@@ -37,6 +37,6 @@ sjuande kamp i åttandelsfinalen under Trondheim Open 12.11.2005.
 [Bergen Training League](Bergen_Training_League.md)
 
 [Minde Muthapuckers Training
-League](Minde Muthapuckers Training League/Minde_Muthapuckers_Training_League.md)
+League](Minde Muthapuckers Training League/index.md)
 
 [Diverse](Andre/index.md)

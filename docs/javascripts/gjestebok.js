@@ -16,6 +16,8 @@
       });
       hits.textContent = v ? n + ' treff' : '';
     });
+  }
+  function initTip() {
     var t = document.createElement('div'); t.id = 'gb-tip'; t.hidden = true; document.body.appendChild(t);
     document.addEventListener('mouseover', function (e) {
       var el = e.target.closest && e.target.closest('.gjestebok [data-tip]');
@@ -25,5 +27,6 @@
       t.style.left = Math.min(e.clientX + 12, innerWidth - t.offsetWidth - 8) + 'px'; t.style.top = (e.clientY + 14) + 'px';
     });
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+  function start() { initTip(); if (window.document$) window.document$.subscribe(init); else init(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

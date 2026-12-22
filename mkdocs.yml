@@ -2,8 +2,19 @@ site_name: Puckwiki
 site_url: https://wiki.puck.no
 theme:
   name: material
+  custom_dir: overrides
+  language: nn
   features:
     - navigation.indexes # Makes clicking a folder open its index.md
+    - navigation.tabs # Main sections as tabs at the top
+    - navigation.tabs.sticky
+    - navigation.sections # Group headings in the left menu
+    - navigation.path # Breadcrumbs above the title
+    - navigation.prune # Only include the open part of the menu, keeps pages small
+    - navigation.instant # Change page without a full reload
+    - navigation.instant.prefetch
+    - navigation.footer # Previous/next links
+    - navigation.top # Back-to-top button
   palette:
     primary: custom
     accent: custom
@@ -17,4 +28,891 @@ extra_javascript:
 
 plugins:
   - search
-  - awesome-pages # Automatically builds the navigation menu
+  # Old web addresses that now lead to the right page
+  - redirects:
+      redirect_maps:
+        Resultater/Bergen Championships/2014.09.06,Bergen_Championships_Autumn_2012_Students.md: Resultater/Bergen Championships/2014.09.06,_Bergen_Championships_Autumn_2014_Students.md
+        Resultater/Bergen Championships/2014.09.06,Bergen_Championships_Autumn_2014_Students.md: Resultater/Bergen Championships/2014.09.06,_Bergen_Championships_Autumn_2014_Students.md
+        Resultater/Bergensliga/2011.03.10,_Bergensliga_Spring_2011_nr_9_(manglar).md: Resultater/Bergensliga/2011.03.10,_Bergensliga_Spring_2011_nr_9_(ufullstendig,_grunnspel_manglar).md
+        Resultater/Bergensliga/2014.01.16,_Bergensliga_Spring_2014_nr_7.md: Resultater/Bergensliga/2014.02.20,_Bergensliga_Spring_2014_nr_7.md
+        Resultater/Bergensliga/2014.10.30,_Bergensliga_Autumn_2014_nr_12.md: Resultater/Bergensliga/2014.11.06,_Bergensliga_Autumn_2014_nr_12.md
+        Resultater/Bergensliga/2015.03.19,_Bergensliga_Spring_2015_nr_12.md: Resultater/Bergensliga/2015.03.26,_Bergensliga_Spring_2015_nr_12.md
+        Resultater/Bergensliga/2016.01.218_Bergensliga_Spring_2016_nr_4.md: Resultater/Bergensliga/2016.01.28_Bergensliga_Spring_2016_nr_4.md
+        Resultater/Bergensliga/2016.09.015_Bergensliga_Autumn_2016_nr_5.md: Resultater/Bergensliga/2016.09.15_Bergensliga_Autumn_2016_nr_5.md
+        Resultater/Minde Muthapuckers Training League/Minde_Muthapuckers_Training_League_2014.md: Resultater/Minde Muthapuckers Training League/Minde_Muthapuckers_Training_League_2014_nr_2.md
+        Resultater/Minde Muthapuckers Training League/Minde_Muthapuckers_Training_League_2015.md: Resultater/Minde Muthapuckers Training League/Minde_Muthapuckers_Training_League_2014_nr_1.md
+        Turneringsguide/Turneringsguide.prepping.md: Turneringsguide/Turneringsguide:_Prepping.md
+        Turneringsguide/Turneringsguide.retningslinjer.md: Turneringsguide/Turneringsguide:_Generelle_rettningslinjer.md
+        Resultater/Volda Open/Volda_Open.md: Resultater/Volda Open/index.md
+        Resultater/Bergen Sumarliga/Bergen_Sumarliga.md: Resultater/Bergen Sumarliga/index.md
+        Resultater/Bizarro City Internliga/Bizarro_City_Internliga.md: Resultater/Bizarro City Internliga/index.md
+        Resultater/Minde Muthapuckers Training League/Minde_Muthapuckers_Training_League.md: Resultater/Minde Muthapuckers Training League/index.md
+        Resultater/Lindåsligaen.md: Resultater/Lindasligaen/index.md
+
+# Pages that are kept, but left out of the menu because the same results are already listed
+not_in_nav: |
+  /Resultater/Bergensliga/2003.09.17,_Bergensliga_Autumn_2003_nr_2.md
+  /Resultater/Bergensliga/2004.10.06,_Bergensliga_Autumn_2004_nr_6.md
+  /Resultater/Bergensliga/2009.03.04,_Bergensliga_Spring_2009_nr_8_(ufullstendig).md
+  /Resultater/Bergensliga/2011.03.10,_Bergensliga_Spring_2011_nr_9.md
+  /Resultater/Bizarro City Internliga/2005.06.04,_Bizarro_City_Internliga.md
+  /Resultater/Bizarro City Internliga/2005.06.05,_Bizarro_City_Internliga.md
+
+# The menu. The text before the colon is the page's title; the file name decides its web address.
+# New pages must be added here to show up in the menu.
+nav:
+- Hovedside: index.md
+- Resultater:
+  - Resultater/index.md
+  - Lokalligaer:
+    - Bergensligaen:
+      - Resultater/Bergensliga/index.md
+      - Vår 2017:
+        - Resultater/Bergensliga/2017-var/index.md
+        - Runde 1 – 11.01.2017: Resultater/Bergensliga/2017.01.11,_Bergensliga_Spring_2017_nr_1.md
+        - Runde 2 – 18.01.2017: Resultater/Bergensliga/2017.01.18,_Bergensliga_Spring_2017_nr_2.md
+        - Runde 3 – 25.01.2017: Resultater/Bergensliga/2017.01.25,_Bergensliga_Spring_2017_nr_3.md
+        - Runde 4 – 01.02.2017: Resultater/Bergensliga/2017.02.01,_Bergensliga_Spring_2017_nr_4.md
+        - Runde 5 – 08.02.2017: Resultater/Bergensliga/2017.02.08,_Bergensliga_Spring_2017_nr_5.md
+        - Runde 6 – 15.02.2017: Resultater/Bergensliga/2017.02.15,_Bergensliga_Spring_2017_nr_6.md
+        - Runde 7 – 21.02.2017: Resultater/Bergensliga/2017.02.21,_Bergensliga_Spring_2017_nr_7.md
+        - Runde 8 – 01.03.2017: Resultater/Bergensliga/2017.03.01,_Bergensliga_Spring_2017_nr_8.md
+        - Runde 9 – 08.03.2017: Resultater/Bergensliga/2017.03.08,_Bergensliga_Spring_2017_nr_9.md
+        - Runde 10 – 15.03.2017: Resultater/Bergensliga/2017.03.15,_Bergensliga_Spring_2017_nr_10.md
+        - Runde 11 – 22.03.2017: Resultater/Bergensliga/2017.03.22,_Bergensliga_Spring_2017_nr_11.md
+        - Runde 12 – 29.03.2017: Resultater/Bergensliga/2017.03.29,_Bergensliga_Spring_2017_nr_12.md
+        - Runde 13 – 05.04.2017: Resultater/Bergensliga/2017.04.05,_Bergensliga_Spring_2017_nr_13.md
+        - Runde 14 – 05.04.2017: Resultater/Bergensliga/2017.04.05,_Bergensliga_Spring_2017_nr_14.md
+        - Runde 14 – 19.04.2017: Resultater/Bergensliga/2017.04.19,_Bergensliga_Spring_2017_nr_14.md
+      - Haust 2016:
+        - Resultater/Bergensliga/2016-haust/index.md
+        - Runde 1 – 17.08.2016: Resultater/Bergensliga/2016.08.17,_Bergensliga_Autumn_2016_nr_1.md
+        - Runde 2 – 25.08.2016: Resultater/Bergensliga/2016.08.25,_Bergensliga_Autumn_2016_nr_2.md
+        - Runde 3 – 01.09.2016: Resultater/Bergensliga/2016.09.01,_Bergensliga_Autumn_2016_nr_3.md
+        - Runde 4 – 08.09.2016: Resultater/Bergensliga/2016.09.08,_Bergensliga_Autumn_2016_nr_4.md
+        - Runde 5 – 15.09.2016: Resultater/Bergensliga/2016.09.15_Bergensliga_Autumn_2016_nr_5.md
+        - Runde 6 – 22.09.2016: Resultater/Bergensliga/2016.09.22_Bergensliga_Autumn_2016_nr_6.md
+        - Runde 7 – 29.09.2016: Resultater/Bergensliga/2016.09.29_Bergensliga_Autumn_2016_nr_7.md
+        - Runde 8 – 06.10.2016: Resultater/Bergensliga/2016.10.06_Bergensliga_Autumn_2016_nr_8.md
+        - Runde 9 – 13.10.2016: Resultater/Bergensliga/2016.10.13_Bergensliga_Autumn_2016_nr_9.md
+        - Runde 10 – 20.10.2016: Resultater/Bergensliga/2016.10.20_Bergensliga_Autumn_2016_nr_10.md
+        - Runde 11 – 27.10.2016: Resultater/Bergensliga/2016.10.27_Bergensliga_Autumn_2016_nr_11.md
+        - Runde 12 – 03.11.2016: Resultater/Bergensliga/2016.11.03_Bergensliga_Autumn_2016_nr_12.md
+        - Runde 13 – 10.11.2016: Resultater/Bergensliga/2016.11.10_Bergensliga_Autumn_2016_nr_13.md
+        - Runde 14 – 17.11.2016: Resultater/Bergensliga/2016.11.17_Bergensliga_Autumn_2016_nr_14.md
+        - Runde 15 – 24.11.2016: Resultater/Bergensliga/2016.11.24_Bergensliga_Autumn_2016_nr_15.md
+        - Runde 16 – 01.12.2016: Resultater/Bergensliga/2016.12.01_Bergensliga_Autumn_2016_nr_16.md
+        - Runde 17 – 08.12.2016: Resultater/Bergensliga/2016.12.08_Bergensliga_Autumn_2016_nr_17.md
+        - Runde 18 – 15.12.2016: Resultater/Bergensliga/2016.12.15_Bergensliga_Autumn_2016_nr_18.md
+      - Vår 2016:
+        - Resultater/Bergensliga/2016-var/index.md
+        - Runde 1 – 06.01.2016: Resultater/Bergensliga/2016.01.06,_Bergensliga_Spring_2016_nr_1.md
+        - Runde 2 – 14.01.2016: Resultater/Bergensliga/2016.01.14,_Bergensliga_Spring_2016_nr_2.md
+        - Runde 3 – 21.01.2016: Resultater/Bergensliga/2016.01.21,_Bergensliga_Spring_2016_nr_3.md
+        - Runde 4 – 28.01.2016: Resultater/Bergensliga/2016.01.28_Bergensliga_Spring_2016_nr_4.md
+        - Runde 5 – 04.02.2016: Resultater/Bergensliga/2016.02.04_Bergensliga_Spring_2016_nr_5.md
+        - Runde 6 – 11.02.2016: Resultater/Bergensliga/2016.02.11_Bergensliga_Spring_2016_nr_6.md
+        - Runde 7 – 18.02.2016: Resultater/Bergensliga/2016.02.18_Bergensliga_Spring_2016_nr_7.md
+        - Runde 8 – 25.02.2016: Resultater/Bergensliga/2016.02.25_Bergensliga_Spring_2016_nr_8.md
+        - Runde 9 – 03.03.2016: Resultater/Bergensliga/2016.03.03_Bergensliga_Spring_2016_nr_9.md
+        - Runde 10 – 10.03.2016: Resultater/Bergensliga/2016.03.10_Bergensliga_Spring_2016_nr_10.md
+        - Runde 11 – 17.03.2016: Resultater/Bergensliga/2016.03.17_Bergensliga_Spring_2016_nr_11.md
+        - Runde 12 – 31.03.2016: Resultater/Bergensliga/2016.03.31_Bergensliga_Spring_2016_nr_12.md
+        - Runde 13 – 07.04.2016: Resultater/Bergensliga/2016.04.07_Bergensliga_Spring_2016_nr_13.md
+        - Runde 14 – 14.04.2016: Resultater/Bergensliga/2016.04.14_Bergensliga_Spring_2016_nr_14.md
+        - Runde 15 – 21.04.2016: Resultater/Bergensliga/2016.04.21_Bergensliga_Spring_2016_nr_15.md
+        - Runde 16 – 28.04.2016: Resultater/Bergensliga/2016.04.28_Bergensliga_Spring_2016_nr_16.md
+        - Runde 17 – 04.05.2016: Resultater/Bergensliga/2016.05.04_Bergensliga_Spring_2016_nr_17.md
+        - Runde 18 – 12.05.2016: Resultater/Bergensliga/2016.05.12_Bergensliga_Spring_2016_nr_18.md
+        - Runde 19 – 19.05.2016: Resultater/Bergensliga/2016.05.19_Bergensliga_Spring_2016_nr_19.md
+        - Runde 20 – 26.05.2016: Resultater/Bergensliga/2016.05.26_Bergensliga_Spring_2016_nr_20.md
+        - Runde 21 – 02.06.2016: Resultater/Bergensliga/2016.06.02_Bergensliga_Spring_2016_nr_21.md
+        - Runde 22 – 09.06.2016: Resultater/Bergensliga/2016.06.09_Bergensliga_Spring_2016_nr_22.md
+      - Haust 2015:
+        - Resultater/Bergensliga/2015-haust/index.md
+        - Runde 1 – 20.08.2015: Resultater/Bergensliga/2015.08.20,_Bergensliga_Autumn_2015_nr_1.md
+        - Runde 2 – 27.08.2015: Resultater/Bergensliga/2015.08.27,_Bergensliga_Autumn_2015_nr_2.md
+        - Runde 3 – 03.09.2015: Resultater/Bergensliga/2015.09.03,_Bergensliga_Autumn_2015_nr_3.md
+        - Runde 4 – 10.09.2015: Resultater/Bergensliga/2015.09.10,_Bergensliga_Autumn_2015_nr_4.md
+        - Runde 5 – 17.09.2015: Resultater/Bergensliga/2015.09.17,_Bergensliga_Autumn_2015_nr_5.md
+        - Runde 6 – 24.09.2015: Resultater/Bergensliga/2015.09.24,_Bergensliga_Autumn_2015_nr_6.md
+        - Runde 7 – 01.10.2015: Resultater/Bergensliga/2015.10.01,_Bergensliga_Autumn_2015_nr_7.md
+        - Runde 8 – 08.10.2015: Resultater/Bergensliga/2015.10.08,_Bergensliga_Autumn_2015_nr_8.md
+        - Runde 9 – 15.10.2015: Resultater/Bergensliga/2015.10.15,_Bergensliga_Autumn_2015_nr_9.md
+        - Runde 10 – 22.10.2015: Resultater/Bergensliga/2015.10.22,_Bergensliga_Autumn_2015_nr_10.md
+        - Runde 11 – 29.10.2015: Resultater/Bergensliga/2015.10.29,_Bergensliga_Autumn_2015_nr_11.md
+        - Runde 12 – 05.11.2015: Resultater/Bergensliga/2015.11.05,_Bergensliga_Autumn_2015_nr_12.md
+        - Runde 13 – 12.11.2015: Resultater/Bergensliga/2015.11.12,_Bergensliga_Autumn_2015_nr_13.md
+        - Runde 14 – 19.11.2015: Resultater/Bergensliga/2015.11.19,_Bergensliga_Autumn_2015_nr_14.md
+        - Runde 15 – 26.11.2015: Resultater/Bergensliga/2015.11.26,_Bergensliga_Autumn_2015_nr_15.md
+        - Runde 16 – 03.12.2015: Resultater/Bergensliga/2015.12.03,_Bergensliga_Autumn_2015_nr_16.md
+        - Runde 17 – 10.12.2015: Resultater/Bergensliga/2015.12.10,_Bergensliga_Autumn_2015_nr_17.md
+        - Runde 18 – 17.12.2015: Resultater/Bergensliga/2015.12.17,_Bergensliga_Autumn_2015_nr_18.md
+      - Vår 2015:
+        - Resultater/Bergensliga/2015-var/index.md
+        - Runde 1 – 08.01.2015: Resultater/Bergensliga/2015.01.08,_Bergensliga_Spring_2015_nr_1.md
+        - Runde 2 – 15.01.2015: Resultater/Bergensliga/2015.01.15,_Bergensliga_Spring_2015_nr_2.md
+        - Runde 3 – 22.01.2015: Resultater/Bergensliga/2015.01.22,_Bergensliga_Spring_2015_nr_3.md
+        - Runde 4 – 29.01.2015: Resultater/Bergensliga/2015.01.29,_Bergensliga_Spring_2015_nr_4.md
+        - Runde 5 – 05.02.2015: Resultater/Bergensliga/2015.02.05,_Bergensliga_Spring_2015_nr_5.md
+        - Runde 6 – 12.02.2015: Resultater/Bergensliga/2015.02.12,_Bergensliga_Spring_2015_nr_6.md
+        - Runde 7 – 19.02.2015: Resultater/Bergensliga/2015.02.19,_Bergensliga_Spring_2015_nr_7.md
+        - Runde 8 – 26.02.2015: Resultater/Bergensliga/2015.02.26,_Bergensliga_Spring_2015_nr_8.md
+        - Runde 9 – 05.03.2015: Resultater/Bergensliga/2015.03.05,_Bergensliga_Spring_2015_nr_9.md
+        - Runde 10 – 12.03.2015: Resultater/Bergensliga/2015.03.12,_Bergensliga_Spring_2015_nr_10.md
+        - Runde 11 – 19.03.2015: Resultater/Bergensliga/2015.03.19,_Bergensliga_Spring_2015_nr_11.md
+        - Runde 12 – 26.03.2015: Resultater/Bergensliga/2015.03.26,_Bergensliga_Spring_2015_nr_12.md
+        - Runde 13 – 09.04.2015: Resultater/Bergensliga/2015.04.09,_Bergensliga_Spring_2015_nr_13.md
+        - Runde 14 – 16.04.2015: Resultater/Bergensliga/2015.04.16,_Bergensliga_Spring_2015_nr_14.md
+        - Runde 15 – 23.04.2015: Resultater/Bergensliga/2015.04.23,_Bergensliga_Spring_2015_nr_15.md
+        - Runde 16 – 30.04.2015: Resultater/Bergensliga/2015.04.30,_Bergensliga_Spring_2015_nr_16.md
+        - Runde 17 – 07.05.2015: Resultater/Bergensliga/2015.05.07,_Bergensliga_Spring_2015_nr_17.md
+        - Runde 18 – 13.05.2015: Resultater/Bergensliga/2015.05.13,_Bergensliga_Spring_2015_nr_18.md
+        - Runde 19 – 21.05.2015: Resultater/Bergensliga/2015.05.21,_Bergensliga_Spring_2015_nr_19.md
+        - Runde 20 – 28.05.2015: Resultater/Bergensliga/2015.05.28,_Bergensliga_Spring_2015_nr_20.md
+        - Runde 21 – 04.06.2015: Resultater/Bergensliga/2015.06.04,_Bergensliga_Spring_2015_nr_21.md
+        - Runde 22 – 11.06.2015: Resultater/Bergensliga/2015.06.11,_Bergensliga_Spring_2015_nr_22.md
+      - Haust 2014:
+        - Resultater/Bergensliga/2014-haust/index.md
+        - Runde 1 – 21.08.2014: Resultater/Bergensliga/2014.08.21,_Bergensliga_Autumn_2014_nr_1.md
+        - Runde 2 – 28.08.2014: Resultater/Bergensliga/2014.08.28,_Bergensliga_Autumn_2014_nr_2.md
+        - Runde 3 – 04.09.2014: Resultater/Bergensliga/2014.09.04,_Bergensliga_Autumn_2014_nr_3.md
+        - Runde 4 – 11.09.2014: Resultater/Bergensliga/2014.09.11,_Bergensliga_Autumn_2014_nr_4.md
+        - Runde 5 – 18.09.2014: Resultater/Bergensliga/2014.09.18,_Bergensliga_Autumn_2014_nr_5.md
+        - Runde 6 – 25.09.2014: Resultater/Bergensliga/2014.09.25,_Bergensliga_Autumn_2014_nr_6.md
+        - Runde 7 – 02.10.2014: Resultater/Bergensliga/2014.10.02,_Bergensliga_Autumn_2014_nr_7.md
+        - Runde 8 – 09.10.2014: Resultater/Bergensliga/2014.10.09,_Bergensliga_Autumn_2014_nr_8.md
+        - Runde 9 – 16.10.2014: Resultater/Bergensliga/2014.10.16,_Bergensliga_Autumn_2014_nr_9.md
+        - Runde 10 – 23.10.2014: Resultater/Bergensliga/2014.10.23,_Bergensliga_Autumn_2014_nr_10.md
+        - Runde 11 – 30.10.2014: Resultater/Bergensliga/2014.10.30,_Bergensliga_Autumn_2014_nr_11.md
+        - Runde 12 – 06.11.2014: Resultater/Bergensliga/2014.11.06,_Bergensliga_Autumn_2014_nr_12.md
+        - Runde 13 – 13.11.2014: Resultater/Bergensliga/2014.11.13,_Bergensliga_Autumn_2014_nr_13.md
+        - Runde 14 – 20.11.2014: Resultater/Bergensliga/2014.11.20,_Bergensliga_Autumn_2014_nr_14.md
+        - Runde 15 – 27.11.2014: Resultater/Bergensliga/2014.11.27,_Bergensliga_Autumn_2014_nr_15.md
+        - Runde 16 – 04.12.2014: Resultater/Bergensliga/2014.12.04,_Bergensliga_Autumn_2014_nr_16.md
+        - Runde 17 – 11.12.2014: Resultater/Bergensliga/2014.12.11,_Bergensliga_Autumn_2014_nr_17.md
+        - Runde 18 – 18.12.2014: Resultater/Bergensliga/2014.12.18,_Bergensliga_Autumn_2014_nr_18.md
+      - Vår 2014:
+        - Resultater/Bergensliga/2014-var/index.md
+        - Runde 1 – 09.01.2014: Resultater/Bergensliga/2014.01.09,_Bergensliga_Spring_2014_nr_1.md
+        - Runde 2 – 16.01.2014: Resultater/Bergensliga/2014.01.16,_Bergensliga_Spring_2014_nr_2.md
+        - Runde 3 – 23.01.2014: Resultater/Bergensliga/2014.01.23,_Bergensliga_Spring_2014_nr_3.md
+        - Runde 4 – 30.01.2014: Resultater/Bergensliga/2014.01.30,_Bergensliga_Spring_2014_nr_4.md
+        - Runde 5 – 06.02.2014: Resultater/Bergensliga/2014.02.06,_Bergensliga_Spring_2014_nr_5.md
+        - Runde 6 – 13.02.2014: Resultater/Bergensliga/2014.02.13,_Bergensliga_Spring_2014_nr_6.md
+        - Runde 7 – 20.02.2014: Resultater/Bergensliga/2014.02.20,_Bergensliga_Spring_2014_nr_7.md
+        - Runde 8 – 27.02.2014: Resultater/Bergensliga/2014.02.27,_Bergensliga_Spring_2014_nr_8.md
+        - Runde 9 – 06.03.2014: Resultater/Bergensliga/2014.03.06,_Bergensliga_Spring_2014_nr_9.md
+        - Runde 10 – 13.03.2014: Resultater/Bergensliga/2014.03.13,_Bergensliga_Spring_2014_nr_10.md
+        - Runde 11 – 20.03.2014: Resultater/Bergensliga/2014.03.20,_Bergensliga_Spring_2014_nr_11.md
+        - Runde 12 – 27.03.2014: Resultater/Bergensliga/2014.03.27,_Bergensliga_Spring_2014_nr_12.md
+        - Runde 13 – 03.04.2014: Resultater/Bergensliga/2014.04.03,_Bergensliga_Spring_2014_nr_13.md
+        - Runde 14 – 10.04.2014: Resultater/Bergensliga/2014.04.10,_Bergensliga_Spring_2014_nr_14.md
+        - Runde 15 – 24.04.2014: Resultater/Bergensliga/2014.04.24,_Bergensliga_Spring_2014_nr_15.md
+        - Runde 16 – 30.04.2014: Resultater/Bergensliga/2014.04.30,_Bergensliga_Spring_2014_nr_16.md
+        - Runde 17 – 08.05.2014: Resultater/Bergensliga/2014.05.08,_Bergensliga_Spring_2014_nr_17.md
+        - Runde 18 – 15.05.2014: Resultater/Bergensliga/2014.05.15,_Bergensliga_Spring_2014_nr_18.md
+        - Runde 19 – 22.05.2014: Resultater/Bergensliga/2014.05.22,_Bergensliga_Spring_2014_nr_19.md
+        - Runde 20 – 28.05.2014: Resultater/Bergensliga/2014.05.28,_Bergensliga_Spring_2014_nr_20.md
+        - Runde 21 – 05.06.2014: Resultater/Bergensliga/2014.06.05,_Bergensliga_Spring_2014_nr_21.md
+        - Runde 22 – 12.06.2014: Resultater/Bergensliga/2014.06.12,_Bergensliga_Spring_2014_nr_22.md
+      - Haust 2013:
+        - Resultater/Bergensliga/2013-haust/index.md
+        - Runde 1 – 15.08.2013: Resultater/Bergensliga/2013.08.15,_Bergensliga_Autumn_2013_nr_1.md
+        - Runde 2 – 22.08.2013: Resultater/Bergensliga/2013.08.22,_Bergensliga_Autumn_2013_nr_2.md
+        - Runde 3 – 29.08.2013: Resultater/Bergensliga/2013.08.29,_Bergensliga_Autumn_2013_nr_3.md
+        - Runde 4 – 05.09.2013: Resultater/Bergensliga/2013.09.05,_Bergensliga_Autumn_2013_nr_4.md
+        - Runde 5 – 12.09.2013: Resultater/Bergensliga/2013.09.12,_Bergensliga_Autumn_2013_nr_5.md
+        - Runde 6 – 19.09.2013: Resultater/Bergensliga/2013.09.19,_Bergensliga_Autumn_2013_nr_6.md
+        - Runde 7 – 26.09.2013: Resultater/Bergensliga/2013.09.26,_Bergensliga_Autumn_2013_nr_7.md
+        - Runde 8 – 03.10.2013: Resultater/Bergensliga/2013.10.03,_Bergensliga_Autumn_2013_nr_8.md
+        - Runde 9 – 10.10.2013: Resultater/Bergensliga/2013.10.10,_Bergensliga_Autumn_2013_nr_9.md
+        - Runde 10 – 17.10.2013: Resultater/Bergensliga/2013.10.17,_Bergensliga_Autumn_2013_nr_10.md
+        - Runde 11 – 24.10.2013: Resultater/Bergensliga/2013.10.24,_Bergensliga_Autumn_2013_nr_11.md
+        - Runde 12 – 31.10.2013: Resultater/Bergensliga/2013.10.31,_Bergensliga_Autumn_2013_nr_12.md
+        - Runde 13 – 07.11.2013: Resultater/Bergensliga/2013.11.07,_Bergensliga_Autumn_2013_nr_13.md
+        - Runde 14 – 14.11.2013: Resultater/Bergensliga/2013.11.14,_Bergensliga_Autumn_2013_nr_14.md
+        - Runde 15 – 21.11.2013: Resultater/Bergensliga/2013.11.21,_Bergensliga_Autumn_2013_nr_15.md
+        - Runde 16 – 28.11.2013: Resultater/Bergensliga/2013.11.28,_Bergensliga_Autumn_2013_nr_16.md
+        - Runde 17 – 05.12.2013: Resultater/Bergensliga/2013.12.05,_Bergensliga_Autumn_2013_nr_17.md
+        - Runde 18 – 12.12.2013: Resultater/Bergensliga/2013.12.12,_Bergensliga_Autumn_2013_nr_18.md
+        - Runde 19 – 19.12.2013: Resultater/Bergensliga/2013.12.19,_Bergensliga_Autumn_2013_nr_19.md
+      - Vår 2013:
+        - Resultater/Bergensliga/2013-var/index.md
+        - Runde 1 – 10.01.2013: Resultater/Bergensliga/2013.01.10,_Bergensliga_Spring_2013_nr_1.md
+        - Runde 2 – 17.01.2013: Resultater/Bergensliga/2013.01.17,_Bergensliga_Spring_2013_nr_2.md
+        - Runde 3 – 24.01.2013: Resultater/Bergensliga/2013.01.24,_Bergensliga_Spring_2013_nr_3.md
+        - Runde 4 – 31.01.2013: Resultater/Bergensliga/2013.01.31,_Bergensliga_Spring_2013_nr_4.md
+        - Runde 5 – 07.02.2013: Resultater/Bergensliga/2013.02.07,_Bergensliga_Spring_2013_nr_5.md
+        - Runde 6 – 14.02.2013: Resultater/Bergensliga/2013.02.14,_Bergensliga_Spring_2013_nr_6.md
+        - Runde 7 – 21.02.2013: Resultater/Bergensliga/2013.02.21,_Bergensliga_Spring_2013_nr_7.md
+        - Runde 8 – 28.02.2013: Resultater/Bergensliga/2013.02.28,_Bergensliga_Spring_2013_nr_8.md
+        - Runde 9 – 07.03.2013: Resultater/Bergensliga/2013.03.07,_Bergensliga_Spring_2013_nr_9.md
+        - Runde 10 – 14.03.2013: Resultater/Bergensliga/2013.03.14,_Bergensliga_Spring_2013_nr_10.md
+        - Runde 11 – 21.03.2013: Resultater/Bergensliga/2013.03.21,_Bergensliga_Spring_2013_nr_11.md
+        - Runde 12 – 04.04.2013: Resultater/Bergensliga/2013.04.04,_Bergensliga_Spring_2013_nr_12.md
+        - Runde 13 – 11.04.2013: Resultater/Bergensliga/2013.04.11,_Bergensliga_Spring_2013_nr_13.md
+        - Runde 14 – 18.04.2013: Resultater/Bergensliga/2013.04.18,_Bergensliga_Spring_2013_nr_14.md
+        - Runde 15 – 25.04.2013: Resultater/Bergensliga/2013.04.25,_Bergensliga_Spring_2013_nr_15.md
+        - Runde 16 – 02.05.2013: Resultater/Bergensliga/2013.05.02,_Bergensliga_Spring_2013_nr_16.md
+        - Runde 17 – 08.05.2013: Resultater/Bergensliga/2013.05.08,_Bergensliga_Spring_2013_nr_17.md
+        - Runde 18 – 16.05.2013: Resultater/Bergensliga/2013.05.16,_Bergensliga_Spring_2013_nr_18.md
+        - Runde 19 – 23.05.2013: Resultater/Bergensliga/2013.05.23,_Bergensliga_Spring_2013_nr_19.md
+        - Runde 20 – 30.05.2013: Resultater/Bergensliga/2013.05.30,_Bergensliga_Spring_2013_nr_20.md
+        - Runde 21 – 06.06.2013: Resultater/Bergensliga/2013.06.06,_Bergensliga_Spring_2013_nr_21.md
+        - Runde 22 – 13.06.2013: Resultater/Bergensliga/2013.06.13,_Bergensliga_Spring_2013_nr_22.md
+      - Haust 2012:
+        - Resultater/Bergensliga/2012-haust/index.md
+        - Runde 1 – 16.08.2012: Resultater/Bergensliga/2012.08.16,_Bergensliga_Autumn_2012_nr_1.md
+        - Runde 2 – 23.08.2012: Resultater/Bergensliga/2012.08.23,_Bergensliga_Autumn_2012_nr_2.md
+        - Runde 3 – 30.08.2012: Resultater/Bergensliga/2012.08.30,_Bergensliga_Autumn_2012_nr_3.md
+        - Runde 4 – 06.09.2012: Resultater/Bergensliga/2012.09.06,_Bergensliga_Autumn_2012_nr_4.md
+        - Runde 5 – 13.09.2012: Resultater/Bergensliga/2012.09.13,_Bergensliga_Autumn_2012_nr_5.md
+        - Runde 6 – 20.09.2012: Resultater/Bergensliga/2012.09.20,_Bergensliga_Autumn_2012_nr_6.md
+        - Runde 7 – 27.09.2012: Resultater/Bergensliga/2012.09.27,_Bergensliga_Autumn_2012_nr_7.md
+        - Runde 8 – 04.10.2012: Resultater/Bergensliga/2012.10.04,_Bergensliga_Autumn_2012_nr_8.md
+        - Runde 9 – 11.10.2012: Resultater/Bergensliga/2012.10.11,_Bergensliga_Autumn_2012_nr_9.md
+        - Runde 10 – 18.10.2012: Resultater/Bergensliga/2012.10.18,_Bergensliga_Autumn_2012_nr_10.md
+        - Runde 11 – 25.10.2012: Resultater/Bergensliga/2012.10.25,_Bergensliga_Autumn_2012_nr_11.md
+        - Runde 12 – 01.11.2012: Resultater/Bergensliga/2012.11.01,_Bergensliga_Autumn_2012_nr_12.md
+        - Runde 13 – 08.11.2012: Resultater/Bergensliga/2012.11.08,_Bergensliga_Autumn_2012_nr_13.md
+        - Runde 14 – 15.11.2012: Resultater/Bergensliga/2012.11.15,_Bergensliga_Autumn_2012_nr_14.md
+        - Runde 15 – 22.11.2012: Resultater/Bergensliga/2012.11.22,_Bergensliga_Autumn_2012_nr_15.md
+        - Runde 16 – 29.11.2012: Resultater/Bergensliga/2012.11.29,_Bergensliga_Autumn_2012_nr_16.md
+        - Runde 17 – 06.12.2012: Resultater/Bergensliga/2012.12.06,_Bergensliga_Autumn_2012_nr_17.md
+        - Runde 18 – 13.12.2012: Resultater/Bergensliga/2012.12.13,_Bergensliga_Autumn_2012_nr_18.md
+      - Vår 2012:
+        - Resultater/Bergensliga/2012-var/index.md
+        - Runde 1 – 05.01.2012: Resultater/Bergensliga/2012.01.05,_Bergensliga_Spring_2012_nr_1.md
+        - Runde 2 – 12.01.2012: Resultater/Bergensliga/2012.01.12,_Bergensliga_Spring_2012_nr_2.md
+        - Runde 3 – 19.01.2012: Resultater/Bergensliga/2012.01.19,_Bergensliga_Spring_2012_nr_3.md
+        - Runde 4 – 26.01.2012: Resultater/Bergensliga/2012.01.26,_Bergensliga_Spring_2012_nr_4.md
+        - Runde 5 – 02.02.2012: Resultater/Bergensliga/2012.02.02,_Bergensliga_Spring_2012_nr_5.md
+        - Runde 6 – 09.02.2012: Resultater/Bergensliga/2012.02.09,_Bergensliga_Spring_2012_nr_6.md
+        - Runde 7 – 16.02.2012: Resultater/Bergensliga/2012.02.16,_Bergensliga_Spring_2012_nr_7.md
+        - Runde 8 – 23.02.2012: Resultater/Bergensliga/2012.02.23,_Bergensliga_Spring_2012_nr_8.md
+        - Runde 9 – 01.03.2012: Resultater/Bergensliga/2012.03.01,_Bergensliga_Spring_2012_nr_9.md
+        - Runde 10 – 08.03.2012: Resultater/Bergensliga/2012.03.08,_Bergensliga_Spring_2012_nr_10.md
+        - Runde 11 – 15.03.2012: Resultater/Bergensliga/2012.03.15,_Bergensliga_Spring_2012_nr_11.md
+        - Runde 12 – 22.03.2012: Resultater/Bergensliga/2012.03.22,_Bergensliga_Spring_2012_nr_12.md
+        - Runde 13 – 29.03.2012: Resultater/Bergensliga/2012.03.29,_Bergensliga_Spring_2012_nr_13.md
+        - Runde 14 – 12.04.2012: Resultater/Bergensliga/2012.04.12,_Bergensliga_Spring_2012_nr_14.md
+        - Runde 15 – 19.04.2012: Resultater/Bergensliga/2012.04.19,_Bergensliga_Spring_2012_nr_15.md
+        - Runde 16 – 26.04.2012: Resultater/Bergensliga/2012.04.26,_Bergensliga_Spring_2012_nr_16.md
+        - Runde 17 – 03.05.2012: Resultater/Bergensliga/2012.05.03,_Bergensliga_Spring_2012_nr_17.md
+        - Runde 18 – 10.05.2012: Resultater/Bergensliga/2012.05.10,_Bergensliga_Spring_2012_nr_18.md
+        - Runde 19 – 18.05.2012: Resultater/Bergensliga/2012.05.18,_Bergensliga_Spring_2012_nr_19.md
+        - Runde 20 – 24.05.2012: Resultater/Bergensliga/2012.05.24,_Bergensliga_Spring_2012_nr_20.md
+        - Runde 21 – 31.05.2012: Resultater/Bergensliga/2012.05.31,_Bergensliga_Spring_2012_nr_21.md
+        - Runde 22 – 07.06.2012: Resultater/Bergensliga/2012.06.07,_Bergensliga_Spring_2012_nr_22.md
+      - Haust 2011:
+        - Resultater/Bergensliga/2011-haust/index.md
+        - Runde 1 – 11.08.2011: Resultater/Bergensliga/2011.08.11,_Bergensliga_Autumn_2011_nr_1.md
+        - Runde 2 – 18.08.2011: Resultater/Bergensliga/2011.08.18,_Bergensliga_Autumn_2011_nr_2.md
+        - Runde 3 – 25.08.2011: Resultater/Bergensliga/2011.08.25,_Bergensliga_Autumn_2011_nr_3.md
+        - Runde 4 – 01.09.2011: Resultater/Bergensliga/2011.09.01,_Bergensliga_Autumn_2011_nr_4.md
+        - Runde 5 – 08.09.2011: Resultater/Bergensliga/2011.09.08,_Bergensliga_Autumn_2011_nr_5.md
+        - Runde 6 – 15.09.2011: Resultater/Bergensliga/2011.09.15,_Bergensliga_Autumn_2011_nr_6.md
+        - Runde 7 – 22.09.2011: Resultater/Bergensliga/2011.09.22,_Bergensliga_Autumn_2011_nr_7.md
+        - Runde 8 – 29.09.2011: Resultater/Bergensliga/2011.09.29,_Bergensliga_Autumn_2011_nr_8.md
+        - Runde 9 – 06.10.2011: Resultater/Bergensliga/2011.10.06,_Bergensliga_Autumn_2011_nr_9.md
+        - Runde 10 – 13.10.2011: Resultater/Bergensliga/2011.10.13,_Bergensliga_Autumn_2011_nr_10.md
+        - Runde 11 – 20.10.2011: Resultater/Bergensliga/2011.10.20,_Bergensliga_Autumn_2011_nr_11.md
+        - Runde 12 – 27.10.2011: Resultater/Bergensliga/2011.10.27,_Bergensliga_Autumn_2011_nr_12.md
+        - Runde 13 – 03.11.2011: Resultater/Bergensliga/2011.11.03,_Bergensliga_Autumn_2011_nr_13.md
+        - Runde 14 – 10.11.2011: Resultater/Bergensliga/2011.11.10,_Bergensliga_Autumn_2011_nr_14.md
+        - Runde 15 – 17.11.2011: Resultater/Bergensliga/2011.11.17,_Bergensliga_Autumn_2011_nr_15.md
+        - Runde 16 – 24.11.2011: Resultater/Bergensliga/2011.11.24,_Bergensliga_Autumn_2011_nr_16.md
+        - Runde 17 – 01.12.2011: Resultater/Bergensliga/2011.12.01,_Bergensliga_Autumn_2011_nr_17.md
+        - Runde 18 – 08.12.2011: Resultater/Bergensliga/2011.12.08,_Bergensliga_Autumn_2011_nr_18.md
+        - Runde 19 – 15.12.2011: Resultater/Bergensliga/2011.12.15,_Bergensliga_Autumn_2011_nr_19.md
+      - Vår 2011:
+        - Resultater/Bergensliga/2011-var/index.md
+        - Runde 1 – 11.01.2011: Resultater/Bergensliga/2011.01.11,_Bergensliga_Spring_2011_nr_1.md
+        - Runde 2 – 18.01.2011: Resultater/Bergensliga/2011.01.18,_Bergensliga_Spring_2011_nr_2.md
+        - Runde 3 – 25.01.2011: Resultater/Bergensliga/2011.01.25,_Bergensliga_Spring_2011_nr_3.md
+        - Runde 4 – 03.02.2011: Resultater/Bergensliga/2011.02.03,_Bergensliga_Spring_2011_nr_4.md
+        - Runde 5 – 10.02.2011: Resultater/Bergensliga/2011.02.10,_Bergensliga_Spring_2011_nr_5.md
+        - Runde 6 – 17.02.2011: Resultater/Bergensliga/2011.02.17,_Bergensliga_Spring_2011_nr_6.md
+        - Runde 7 – 24.02.2011: Resultater/Bergensliga/2011.02.24,_Bergensliga_Spring_2011_nr_7.md
+        - Runde 8 – 03.03.2011: Resultater/Bergensliga/2011.03.03,_Bergensliga_Spring_2011_nr_8.md
+        - Runde 9 – 10.03.2011 (ufullstendig): Resultater/Bergensliga/2011.03.10,_Bergensliga_Spring_2011_nr_9_(ufullstendig,_grunnspel_manglar).md
+        - Runde 10 – 17.03.2011: Resultater/Bergensliga/2011.03.17,_Bergensliga_Spring_2011_nr_10.md
+        - Runde 11 – 31.03.2011: Resultater/Bergensliga/2011.03.31,_Bergensliga_Spring_2011_nr_11.md
+        - Runde 12 – 07.04.2011: Resultater/Bergensliga/2011.04.07,_Bergensliga_Spring_2011_nr_12.md
+        - Runde 13 – 14.04.2011: Resultater/Bergensliga/2011.04.14,_Bergensliga_Spring_2011_nr_13.md
+        - Runde 14 – 28.04.2011: Resultater/Bergensliga/2011.04.28,_Bergensliga_Spring_2011_nr_14.md
+        - Runde 15 – 05.05.2011: Resultater/Bergensliga/2011.05.05,_Bergensliga_Spring_2011_nr_15.md
+        - Runde 16 – 12.05.2011: Resultater/Bergensliga/2011.05.12,_Bergensliga_Spring_2011_nr_16.md
+        - Runde 17 – 19.05.2011: Resultater/Bergensliga/2011.05.19,_Bergensliga_Spring_2011_nr_17.md
+        - Runde 18 – 02.06.2011: Resultater/Bergensliga/2011.06.02,_Bergensliga_Spring_2011_nr_18.md
+        - Runde 19 – 07.06.2011: Resultater/Bergensliga/2011.06.07,_Bergensliga_Spring_2011_nr_19.md
+        - Runde 20 – 09.06.2011: Resultater/Bergensliga/2011.06.09,_Bergensliga_Spring_2011_nr_20.md
+        - Runde 21 – 16.06.2011: Resultater/Bergensliga/2011.06.16,_Bergensliga_Spring_2011_nr_21.md
+        - Runde 22 – 21.06.2011: Resultater/Bergensliga/2011.06.21,_Bergensliga_Spring_2011_nr_22.md
+        - Runde 23 – 30.06.2011: Resultater/Bergensliga/2011.06.30,_Bergensliga_Spring_2011_nr_23.md
+      - Haust 2010:
+        - Resultater/Bergensliga/2010-haust/index.md
+        - Runde 1 – 24.08.2010: Resultater/Bergensliga/2010.08.24,_Bergensliga_Autumn_2010_nr_1.md
+        - Runde 2 – 31.08.2010: Resultater/Bergensliga/2010.08.31,_Bergensliga_Autumn_2010_nr_2.md
+        - Runde 3 – 07.09.2010: Resultater/Bergensliga/2010.09.07,_Bergensliga_Autumn_2010_nr_3.md
+        - Runde 4 – 14.09.2010: Resultater/Bergensliga/2010.09.14,_Bergensliga_Autumn_2010_nr_4.md
+        - Runde 5 – 21.09.2010: Resultater/Bergensliga/2010.09.21,_Bergensliga_Autumn_2010_nr_5.md
+        - Runde 6 – 05.10.2010: Resultater/Bergensliga/2010.10.05,_Bergensliga_Autumn_2010_nr_6.md
+        - Runde 7 – 19.10.2010: Resultater/Bergensliga/2010.10.19,_Bergensliga_Autumn_2010_nr_7.md
+        - Runde 8 – 26.10.2010: Resultater/Bergensliga/2010.10.26,_Bergensliga_Autumn_2010_nr_8.md
+        - Runde 9 – 09.11.2010: Resultater/Bergensliga/2010.11.09,_Bergensliga_Autumn_2010_nr_9.md
+        - Runde 10 – 16.11.2010: Resultater/Bergensliga/2010.11.16,_Bergensliga_Autumn_2010_nr_10.md
+        - Runde 11 – 23.11.2010: Resultater/Bergensliga/2010.11.23,_Bergensliga_Autumn_2010_nr_11.md
+        - Runde 12 – 30.11.2010: Resultater/Bergensliga/2010.11.30,_Bergensliga_Autumn_2010_nr_12.md
+        - Runde 13 – 07.12.2010: Resultater/Bergensliga/2010.12.07,_Bergensliga_Autumn_2010_nr_13.md
+        - Runde 14 – 14.12.2010: Resultater/Bergensliga/2010.12.14,_Bergensliga_Autumn_2010_nr_14.md
+      - Vår 2010:
+        - Resultater/Bergensliga/2010-var/index.md
+        - Runde 1 – 19.01.2010: Resultater/Bergensliga/2010.01.19,_Bergensliga_Spring_2010_nr_1.md
+        - Runde 2 – 28.01.2010: Resultater/Bergensliga/2010.01.28,_Bergensliga_Spring_2010_nr_2.md
+        - Runde 3 – 04.02.2010: Resultater/Bergensliga/2010.02.04,_Bergensliga_Spring_2010_nr_3.md
+        - Runde 4 – 02.03.2010: Resultater/Bergensliga/2010.03.02,_Bergensliga_Spring_2010_nr_4.md
+        - Runde 5 – 09.03.2010: Resultater/Bergensliga/2010.03.09,_Bergensliga_Spring_2010_nr_5.md
+        - Runde 6 – 23.03.2010: Resultater/Bergensliga/2010.03.23,_Bergensliga_Spring_2010_nr_6.md
+        - Runde 7 – 06.04.2010: Resultater/Bergensliga/2010.04.06,_Bergensliga_Spring_2010_nr_7.md
+      - Haust 2009:
+        - Resultater/Bergensliga/2009-haust/index.md
+        - Runde 1 – 25.08.2009: Resultater/Bergensliga/2009.08.25,_Bergensliga_Autumn_2009_nr_1.md
+        - Runde 2 – 01.09.2009: Resultater/Bergensliga/2009.09.01,_Bergensliga_Autumn_2009_nr_2.md
+        - Runde 3 – 08.09.2009: Resultater/Bergensliga/2009.09.08,_Bergensliga_Autumn_2009_nr_3.md
+        - Runde 4 – 15.09.2009: Resultater/Bergensliga/2009.09.15,_Bergensliga_Autumn_2009_nr_4.md
+        - Runde 5 – 22.09.2009: Resultater/Bergensliga/2009.09.22,_Bergensliga_Autumn_2009_nr_5.md
+        - Runde 6 – 29.09.2009: Resultater/Bergensliga/2009.09.29,_Bergensliga_Autumn_2009_nr_6.md
+        - Runde 7 – 06.10.2009: Resultater/Bergensliga/2009.10.06,_Bergensliga_Autumn_2009_nr_7.md
+        - Runde 8 – 13.10.2009: Resultater/Bergensliga/2009.10.13,_Bergensliga_Autumn_2009_nr_8.md
+        - Runde 9 – 20.10.2009: Resultater/Bergensliga/2009.10.20,_Bergensliga_Autumn_2009_nr_9.md
+        - Runde 10 – 27.10.2009: Resultater/Bergensliga/2009.10.27,_Bergensliga_Autumn_2009_nr_10.md
+        - Runde 11 – 03.11.2009: Resultater/Bergensliga/2009.11.03,_Bergensliga_Autumn_2009_nr_11.md
+        - Runde 12 – 10.11.2009: Resultater/Bergensliga/2009.11.10,_Bergensliga_Autumn_2009_nr_12.md
+        - Runde 13 – 17.11.2009: Resultater/Bergensliga/2009.11.17,_Bergensliga_Autumn_2009_nr_13.md
+        - Runde 14 – 24.11.2009: Resultater/Bergensliga/2009.11.24,_Bergensliga_Autumn_2009_nr_14.md
+        - Runde 15 – 08.12.2009: Resultater/Bergensliga/2009.12.08,_Bergensliga_Autumn_2009_nr_15.md
+        - Runde 16 – 15.12.2009: Resultater/Bergensliga/2009.12.15,_Bergensliga_Autumn_2009_nr_16.md
+      - Vår 2009:
+        - Resultater/Bergensliga/2009-var/index.md
+        - Runde 1 – 14.01.2009: Resultater/Bergensliga/2009.01.14,_Bergensliga_Spring_2009_nr_1.md
+        - Runde 2 – 21.01.2009: Resultater/Bergensliga/2009.01.21,_Bergensliga_Spring_2009_nr_2.md
+        - Runde 3 – 28.01.2009: Resultater/Bergensliga/2009.01.28,_Bergensliga_Spring_2009_nr_3.md
+        - Runde 4 – 04.02.2009: Resultater/Bergensliga/2009.02.04,_Bergensliga_Spring_2009_nr_4.md
+        - Runde 5 – 11.02.2009: Resultater/Bergensliga/2009.02.11,_Bergensliga_Spring_2009_nr_5.md
+        - Runde 6 – 18.02.2009: Resultater/Bergensliga/2009.02.18,_Bergensliga_Spring_2009_nr_6.md
+        - Runde 7 – 25.02.2009: Resultater/Bergensliga/2009.02.25,_Bergensliga_Spring_2009_nr_7.md
+        - Runde 8 – 04.03.2009 (ufullstendig): Resultater/Bergensliga/2009.03.04,_Bergensliga_Spring_2009_nr_8_(ufullstendig,_sluttspel_manglar).md
+        - Runde 8 – 04.03.2009 (alternativ versjon): Resultater/Bergensliga/2009.03.04,_Bergensliga_Spring_2009_nr_8.md
+        - Runde 9 – 11.03.2009: Resultater/Bergensliga/2009.03.11,_Bergensliga_Spring_2009_nr_9.md
+        - Runde 10 – 01.04.2009: Resultater/Bergensliga/2009.04.01,_Bergensliga_Spring_2009_nr_10.md
+        - Runde 11 – 22.04.2009: Resultater/Bergensliga/2009.04.22,_Bergensliga_Spring_2009_nr_11.md
+        - Runde 12 – 29.04.2009: Resultater/Bergensliga/2009.04.29,_Bergensliga_Spring_2009_nr_12.md
+        - Runde 13 – 06.05.2009: Resultater/Bergensliga/2009.05.06,_Bergensliga_Spring_2009_nr_13.md
+        - Runde 14 – 13.05.2009: Resultater/Bergensliga/2009.05.13,_Bergensliga_Spring_2009_nr_14.md
+        - Runde 15 – 20.05.2009: Resultater/Bergensliga/2009.05.20,_Bergensliga_Spring_2009_nr_15.md
+        - Runde 16 – 10.06.2009: Resultater/Bergensliga/2009.06.10,_Bergensliga_Spring_2009_nr_16.md
+      - Haust 2008:
+        - Resultater/Bergensliga/2008-haust/index.md
+        - Runde 1 – 27.08.2008: Resultater/Bergensliga/2008.08.27,_Bergensliga_Autumn_2008_nr_1.md
+        - Runde 2 – 03.09.2008: Resultater/Bergensliga/2008.09.03,_Bergensliga_Autumn_2008_nr_2.md
+        - Runde 3 – 17.09.2008: Resultater/Bergensliga/2008.09.17,_Bergensliga_Autumn_2008_nr_3.md
+        - Runde 4 – 24.09.2008: Resultater/Bergensliga/2008.09.24,_Bergensliga_Autumn_2008_nr_4.md
+        - Runde 5 – 01.10.2008: Resultater/Bergensliga/2008.10.01,_Bergensliga_Autumn_2008_nr_5.md
+        - Runde 6 – 08.10.2008: Resultater/Bergensliga/2008.10.08,_Bergensliga_Autumn_2008_nr_6.md
+        - Runde 7 – 16.10.2008: Resultater/Bergensliga/2008.10.16,_Bergensliga_Autumn_2008_nr_7.md
+        - Runde 8 – 22.10.2008: Resultater/Bergensliga/2008.10.22,_Bergensliga_Autumn_2008_nr_8.md
+        - Runde 9 – 31.10.2008: Resultater/Bergensliga/2008.10.31,_Bergensliga_Autumn_2008_nr_9.md
+        - Runde 10 – 05.11.2008: Resultater/Bergensliga/2008.11.05,_Bergensliga_Autumn_2008_nr_10.md
+        - Runde 11 – 12.11.2008: Resultater/Bergensliga/2008.11.12,_Bergensliga_Autumn_2008_nr_11.md
+        - Runde 12 – 19.11.2008: Resultater/Bergensliga/2008.11.19,_Bergensliga_Autumn_2008_nr_12.md
+        - Runde 13 – 26.11.2008: Resultater/Bergensliga/2008.11.26,_Bergensliga_Autumn_2008_nr_13.md
+        - Runde 14 – 03.12.2008: Resultater/Bergensliga/2008.12.03,_Bergensliga_Autumn_2008_nr_14.md
+      - Vår 2008:
+        - Resultater/Bergensliga/2008-var/index.md
+        - Runde 1 – 09.01.2008: Resultater/Bergensliga/2008.01.09,_Bergensliga_Spring_2008_nr_1.md
+        - Runde 2 – 16.01.2008: Resultater/Bergensliga/2008.01.16,_Bergensliga_Spring_2008_nr_2.md
+        - Runde 3 – 23.01.2008: Resultater/Bergensliga/2008.01.23,_Bergensliga_Spring_2008_nr_3.md
+        - Runde 4 – 30.01.2008: Resultater/Bergensliga/2008.01.30,_Bergensliga_Spring_2008_nr_4.md
+        - Runde 5 – 06.02.2008: Resultater/Bergensliga/2008.02.06,_Bergensliga_Spring_2008_nr_5.md
+        - Runde 6 – 13.02.2008: Resultater/Bergensliga/2008.02.13,_Bergensliga_Spring_2008_nr_6.md
+        - Runde 7 – 20.02.2008: Resultater/Bergensliga/2008.02.20,_Bergensliga_Spring_2008_nr_7.md
+        - Runde 8 – 28.02.2008: Resultater/Bergensliga/2008.02.28,_Bergensliga_Spring_2008_nr_8.md
+        - Runde 9 – 05.03.2008: Resultater/Bergensliga/2008.03.05,_Bergensliga_Spring_2008_nr_9.md
+        - Runde 10 – 12.03.2008: Resultater/Bergensliga/2008.03.12,_Bergensliga_Spring_2008_nr_10.md
+        - Runde 11 – 26.03.2008: Resultater/Bergensliga/2008.03.26,_Bergensliga_Spring_2008_nr_11.md
+        - Runde 12 – 02.04.2008: Resultater/Bergensliga/2008.04.02,_Bergensliga_Spring_2008_nr_12.md
+        - Runde 13 – 09.04.2008: Resultater/Bergensliga/2008.04.09,_Bergensliga_Spring_2008_nr_13.md
+        - Runde 14 – 16.04.2008: Resultater/Bergensliga/2008.04.16,_Bergensliga_Spring_2008_nr_14.md
+        - Runde 15 – 23.04.2008: Resultater/Bergensliga/2008.04.23,_Bergensliga_Spring_2008_nr_15.md
+        - Runde 16 – 30.04.2008: Resultater/Bergensliga/2008.04.30,_Bergensliga_Spring_2008_nr_16.md
+        - Runde 17 – 07.05.2008: Resultater/Bergensliga/2008.05.07,_Bergensliga_Spring_2008_nr_17.md
+        - Runde 18 – 14.05.2008: Resultater/Bergensliga/2008.05.14,_Bergensliga_Spring_2008_nr_18.md
+        - Runde 19 – 21.05.2008: Resultater/Bergensliga/2008.05.21,_Bergensliga_Spring_2008_nr_19.md
+        - Runde 20 – 28.05.2008: Resultater/Bergensliga/2008.05.28,_Bergensliga_Spring_2008_nr_20.md
+      - Haust 2007:
+        - Resultater/Bergensliga/2007-haust/index.md
+        - Runde 1 – 15.08.2007: Resultater/Bergensliga/2007.08.15,_Bergensliga_Autumn_2007_nr_1.md
+        - Runde 2 – 22.08.2007: Resultater/Bergensliga/2007.08.22,_Bergensliga_Autumn_2007_nr_2.md
+        - Runde 3 – 30.08.2007: Resultater/Bergensliga/2007.08.30,_Bergensliga_Autumn_2007_nr_3.md
+        - Runde 4 – 05.09.2007: Resultater/Bergensliga/2007.09.05,_Bergensliga_Autumn_2007_nr_4.md
+        - Runde 5 – 12.09.2007: Resultater/Bergensliga/2007.09.12,_Bergensliga_Autumn_2007_nr_5.md
+        - Runde 6 – 19.09.2007: Resultater/Bergensliga/2007.09.19,_Bergensliga_Autumn_2007_nr_6.md
+        - Runde 7 – 26.09.2007: Resultater/Bergensliga/2007.09.26,_Bergensliga_Autumn_2007_nr_7.md
+        - Runde 8 – 03.10.2007: Resultater/Bergensliga/2007.10.03,_Bergensliga_Autumn_2007_nr_8.md
+        - Runde 9 – 10.10.2007: Resultater/Bergensliga/2007.10.10,_Bergensliga_Autumn_2007_nr_9.md
+        - Runde 10 – 17.10.2007: Resultater/Bergensliga/2007.10.17,_Bergensliga_Autumn_2007_nr_10.md
+        - Runde 11 – 24.10.2007: Resultater/Bergensliga/2007.10.24,_Bergensliga_Autumn_2007_nr_11.md
+        - Runde 12 – 31.10.2007: Resultater/Bergensliga/2007.10.31,_Bergensliga_Autumn_2007_nr_12.md
+        - Runde 13 – 07.11.2007: Resultater/Bergensliga/2007.11.07,_Bergensliga_Autumn_2007_nr_13.md
+        - Runde 14 – 14.11.2007: Resultater/Bergensliga/2007.11.14,_Bergensliga_Autumn_2007_nr_14.md
+        - Runde 15 – 21.11.2007: Resultater/Bergensliga/2007.11.21,_Bergensliga_Autumn_2007_nr_15.md
+        - Runde 16 – 28.11.2007: Resultater/Bergensliga/2007.11.28,_Bergensliga_Autumn_2007_nr_16.md
+        - Runde 17 – 05.12.2007: Resultater/Bergensliga/2007.12.05,_Bergensliga_Autumn_2007_nr_17.md
+        - Runde 18 – 12.12.2007: Resultater/Bergensliga/2007.12.12,_Bergensliga_Autumn_2007_nr_18.md
+      - Vår 2007:
+        - Resultater/Bergensliga/2007-var/index.md
+        - Runde 1 – 10.01.2007: Resultater/Bergensliga/2007.01.10,_Bergensliga_Spring_2007_nr_1.md
+        - Runde 2 – 17.01.2007: Resultater/Bergensliga/2007.01.17,_Bergensliga_Spring_2007_nr_2.md
+        - Runde 3 – 24.01.2007: Resultater/Bergensliga/2007.01.24,_Bergensliga_Spring_2007_nr_3.md
+        - Runde 4 – 31.01.2007: Resultater/Bergensliga/2007.01.31,_Bergensliga_Spring_2007_nr_4.md
+        - Runde 5 – 07.02.2007: Resultater/Bergensliga/2007.02.07,_Bergensliga_Spring_2007_nr_5.md
+        - Runde 6 – 14.02.2007: Resultater/Bergensliga/2007.02.14,_Bergensliga_Spring_2007_nr_6.md
+        - Runde 7 – 21.02.2007: Resultater/Bergensliga/2007.02.21,_Bergensliga_Spring_2007_nr_7.md
+        - Runde 8 – 28.02.2007: Resultater/Bergensliga/2007.02.28,_Bergensliga_Spring_2007_nr_8.md
+        - Runde 9 – 07.03.2007: Resultater/Bergensliga/2007.03.07,_Bergensliga_Spring_2007_nr_9.md
+        - Runde 10 – 14.03.2007: Resultater/Bergensliga/2007.03.14,_Bergensliga_Spring_2007_nr_10.md
+        - Runde 11 – 21.03.2007: Resultater/Bergensliga/2007.03.21,_Bergensliga_Spring_2007_nr_11.md
+        - Runde 12 – 28.03.2007: Resultater/Bergensliga/2007.03.28,_Bergensliga_Spring_2007_nr_12.md
+        - Runde 13 – 11.04.2007: Resultater/Bergensliga/2007.04.11,_Bergensliga_Spring_2007_nr_13.md
+        - Runde 14 – 18.04.2007: Resultater/Bergensliga/2007.04.18,_Bergensliga_Spring_2007_nr_14.md
+        - Runde 15 – 25.04.2007: Resultater/Bergensliga/2007.04.25,_Bergensliga_Spring_2007_nr_15.md
+        - Runde 16 – 23.05.2007: Resultater/Bergensliga/2007.05.23,_Bergensliga_Spring_2007_nr_16.md
+        - Runde 17 – 31.05.2007: Resultater/Bergensliga/2007.05.31,_Bergensliga_Spring_2007_nr_17.md
+      - Haust 2006:
+        - Resultater/Bergensliga/2006-haust/index.md
+        - Runde 1 – 16.08.2006: Resultater/Bergensliga/2006.08.16,_Bergensliga_Autumn_2006_nr_1.md
+        - Runde 2 – 23.08.2006: Resultater/Bergensliga/2006.08.23,_Bergensliga_Autumn_2006_nr_2.md
+        - Runde 3 – 30.08.2006: Resultater/Bergensliga/2006.08.30,_Bergensliga_Autumn_2006_nr_3.md
+        - Runde 4 – 06.09.2006: Resultater/Bergensliga/2006.09.06,_Bergensliga_Autumn_2006_nr_4.md
+        - Runde 5 – 13.09.2006: Resultater/Bergensliga/2006.09.13,_Bergensliga_Autumn_2006_nr_5.md
+        - Runde 6 – 20.09.2006: Resultater/Bergensliga/2006.09.20,_Bergensliga_Autumn_2006_nr_6.md
+        - Runde 7 – 27.09.2006: Resultater/Bergensliga/2006.09.27,_Bergensliga_Autumn_2006_nr_7.md
+        - Runde 8 – 04.10.2006: Resultater/Bergensliga/2006.10.04,_Bergensliga_Autumn_2006_nr_8.md
+        - Runde 9 – 11.10.2006: Resultater/Bergensliga/2006.10.11,_Bergensliga_Autumn_2006_nr_9.md
+        - Runde 10 – 18.10.2006: Resultater/Bergensliga/2006.10.18,_Bergensliga_Autumn_2006_nr_10.md
+        - Runde 11 – 25.10.2006: Resultater/Bergensliga/2006.10.25,_Bergensliga_Autumn_2006_nr_11.md
+        - Runde 12 – 01.11.2006: Resultater/Bergensliga/2006.11.01,_Bergensliga_Autumn_2006_nr_12.md
+        - Runde 13 – 08.11.2006: Resultater/Bergensliga/2006.11.08,_Bergensliga_Autumn_2006_nr_13.md
+        - Runde 14 – 15.11.2006: Resultater/Bergensliga/2006.11.15,_Bergensliga_Autumn_2006_nr_14.md
+        - Runde 15 – 22.11.2006: Resultater/Bergensliga/2006.11.22,_Bergensliga_Autumn_2006_nr_15.md
+        - Runde 16 – 29.11.2006: Resultater/Bergensliga/2006.11.29,_Bergensliga_Autumn_2006_nr_16.md
+        - Runde 17 – 06.12.2006: Resultater/Bergensliga/2006.12.06,_Bergensliga_Autumn_2006_nr_17.md
+        - Runde 18 – 13.12.2006: Resultater/Bergensliga/2006.12.13,_Bergensliga_Autumn_2006_nr_18.md
+      - Vår 2006:
+        - Resultater/Bergensliga/2006-var/index.md
+        - Runde 1 – 11.01.2006: Resultater/Bergensliga/2006.01.11,_Bergensliga_Spring_2006_nr_1.md
+        - Runde 2 – 18.01.2006: Resultater/Bergensliga/2006.01.18,_Bergensliga_Spring_2006_nr_2.md
+        - Runde 3 – 25.01.2006: Resultater/Bergensliga/2006.01.25,_Bergensliga_Spring_2006_nr_3.md
+        - Runde 4 – 01.02.2006: Resultater/Bergensliga/2006.02.01,_Bergensliga_Spring_2006_nr_4.md
+        - Runde 5 – 08.02.2006: Resultater/Bergensliga/2006.02.08,_Bergensliga_Spring_2006_nr_5.md
+        - Runde 6 – 15.02.2006: Resultater/Bergensliga/2006.02.15,_Bergensliga_Spring_2006_nr_6.md
+        - Runde 7 – 22.02.2006: Resultater/Bergensliga/2006.02.22,_Bergensliga_Spring_2006_nr_7.md
+        - Runde 8 – 01.03.2006: Resultater/Bergensliga/2006.03.01,_Bergensliga_Spring_2006_nr_8.md
+        - Runde 9 – 08.03.2006: Resultater/Bergensliga/2006.03.08,_Bergensliga_Spring_2006_nr_9.md
+        - Runde 10 – 15.03.2006: Resultater/Bergensliga/2006.03.15,_Bergensliga_Spring_2006_nr_10.md
+        - Runde 11 – 22.03.2006: Resultater/Bergensliga/2006.03.22,_Bergensliga_Spring_2006_nr_11.md
+        - Runde 12 – 29.03.2006: Resultater/Bergensliga/2006.03.29,_Bergensliga_Spring_2006_nr_12.md
+        - Runde 13 – 05.04.2006: Resultater/Bergensliga/2006.04.05,_Bergensliga_Spring_2006_nr_13.md
+        - Runde 14 – 19.04.2006: Resultater/Bergensliga/2006.04.19,_Bergensliga_Spring_2006_nr_14.md
+      - Haust 2005:
+        - Resultater/Bergensliga/2005-haust/index.md
+        - Runde 1 – 24.08.2005: Resultater/Bergensliga/2005.08.24,_Bergensliga_Autumn_2005_nr_1.md
+        - Runde 2 – 31.08.2005: Resultater/Bergensliga/2005.08.31,_Bergensliga_Autumn_2005_nr_2.md
+        - Runde 3 – 07.09.2005: Resultater/Bergensliga/2005.09.07,_Bergensliga_Autumn_2005_nr_3.md
+        - Runde 4 – 14.09.2005: Resultater/Bergensliga/2005.09.14,_Bergensliga_Autumn_2005_nr_4.md
+        - Runde 5 – 21.09.2005: Resultater/Bergensliga/2005.09.21,_Bergensliga_Autumn_2005_nr_5.md
+        - Runde 6 – 28.09.2005: Resultater/Bergensliga/2005.09.28,_Bergensliga_Autumn_2005_nr_6.md
+        - Runde 7 – 05.10.2005: Resultater/Bergensliga/2005.10.05,_Bergensliga_Autumn_2005_nr_7.md
+        - Runde 8 – 12.10.2005: Resultater/Bergensliga/2005.10.12,_Bergensliga_Autumn_2005_nr_8.md
+        - Runde 9 – 19.10.2005: Resultater/Bergensliga/2005.10.19,_Bergensliga_Autumn_2005_nr_9.md
+        - Runde 10 – 26.10.2005: Resultater/Bergensliga/2005.10.26,_Bergensliga_Autumn_2005_nr_10.md
+        - Runde 11 – 02.11.2005: Resultater/Bergensliga/2005.11.02,_Bergensliga_Autumn_2005_nr_11.md
+        - Runde 12 – 09.11.2005: Resultater/Bergensliga/2005.11.09,_Bergensliga_Autumn_2005_nr_12.md
+        - Runde 13 – 16.11.2005: Resultater/Bergensliga/2005.11.16,_Bergensliga_Autumn_2005_nr_13.md
+        - Runde 14 – 23.11.2005: Resultater/Bergensliga/2005.11.23,_Bergensliga_Autumn_2005_nr_14.md
+        - Runde 15 – 30.11.2005: Resultater/Bergensliga/2005.11.30,_Bergensliga_Autumn_2005_nr_15.md
+        - Runde 16 – 07.12.2005: Resultater/Bergensliga/2005.12.07,_Bergensliga_Autumn_2005_nr_16.md
+        - Runde 17 – 14.12.2005: Resultater/Bergensliga/2005.12.14,_Bergensliga_Autumn_2005_nr_17.md
+      - Vår 2005:
+        - Resultater/Bergensliga/2005-var/index.md
+        - Runde 1 – 05.01.2005: Resultater/Bergensliga/2005.01.05,_Bergensliga_Spring_2005_nr_1.md
+        - Runde 2 – 12.01.2005: Resultater/Bergensliga/2005.01.12,_Bergensliga_Spring_2005_nr_2.md
+        - Runde 3 – 19.01.2005: Resultater/Bergensliga/2005.01.19,_Bergensliga_Spring_2005_nr_3.md
+        - Runde 4 – 26.01.2005: Resultater/Bergensliga/2005.01.26,_Bergensliga_Spring_2005_nr_4.md
+        - Runde 5 – 03.02.2005: Resultater/Bergensliga/2005.02.03,_Bergensliga_Spring_2005_nr_5.md
+        - Runde 6 – 09.02.2005: Resultater/Bergensliga/2005.02.09,_Bergensliga_Spring_2005_nr_6.md
+        - Runde 7 – 16.02.2005: Resultater/Bergensliga/2005.02.16,_Bergensliga_Spring_2005_nr_7.md
+        - Runde 8 – 23.02.2005: Resultater/Bergensliga/2005.02.23,_Bergensliga_Spring_2005_nr_8.md
+        - Runde 9 – 02.03.2005: Resultater/Bergensliga/2005.03.02,_Bergensliga_Spring_2005_nr_9.md
+        - Runde 10 – 09.03.2005: Resultater/Bergensliga/2005.03.09,_Bergensliga_Spring_2005_nr_10.md
+        - Runde 11 – 17.03.2005: Resultater/Bergensliga/2005.03.17,_Bergensliga_Spring_2005_nr_11.md
+        - Runde 12 – 30.03.2005: Resultater/Bergensliga/2005.03.30,_Bergensliga_Spring_2005_nr_12.md
+        - Runde 13 – 06.04.2005: Resultater/Bergensliga/2005.04.06,_Bergensliga_Spring_2005_nr_13.md
+        - Runde 14 – 13.04.2005: Resultater/Bergensliga/2005.04.13,_Bergensliga_Spring_2005_nr_14.md
+        - Runde 15 – 20.04.2005: Resultater/Bergensliga/2005.04.20,_Bergensliga_Spring_2005_nr_15.md
+        - Runde 16 – 27.04.2005: Resultater/Bergensliga/2005.04.27,_Bergensliga_Spring_2005_nr_16.md
+        - Runde 17 – 04.05.2005: Resultater/Bergensliga/2005.05.04,_Bergensliga_Spring_2005_nr_17.md
+        - Runde 18 – 11.05.2005: Resultater/Bergensliga/2005.05.11,_Bergensliga_Spring_2005_nr_18.md
+        - Runde 19 – 18.05.2005: Resultater/Bergensliga/2005.05.18,_Bergensliga_Spring_2005_nr_19.md
+      - Haust 2004:
+        - Resultater/Bergensliga/2004-haust/index.md
+        - Runde 1 – 01.09.2004 (ufullstendig): Resultater/Bergensliga/2004.09.01,_Bergensliga_Autumn_2004_nr_1_(ufullstendig).md
+        - Runde 1 – 01.09.2004 (alternativ versjon): Resultater/Bergensliga/2004.09.01,_Bergensliga_Autumn_2004_nr_1.md
+        - Runde 2 – 08.09.2004: Resultater/Bergensliga/2004.09.08,_Bergensliga_Autumn_2004_nr_2.md
+        - Runde 3 – 15.09.2004: Resultater/Bergensliga/2004.09.15,_Bergensliga_Autumn_2004_nr_3.md
+        - Runde 4 – 22.09.2004: Resultater/Bergensliga/2004.09.22,_Bergensliga_Autumn_2004_nr_4.md
+        - Runde 5 – 29.09.2004: Resultater/Bergensliga/2004.09.29,_Bergensliga_Autumn_2004_nr_5.md
+        - Runde 6 – 06.10.2004 (ufullstendig): Resultater/Bergensliga/2004.10.06,_Bergensliga_Autumn_2004_nr_6_(ufullstendig).md
+        - Runde 7 – 13.10.2004: Resultater/Bergensliga/2004.10.13,_Bergensliga_Autumn_2004_nr_7.md
+        - Runde 8 – 27.10.2004: Resultater/Bergensliga/2004.10.27,_Bergensliga_Autumn_2004_nr_8.md
+        - Runde 9 – 03.11.2004: Resultater/Bergensliga/2004.11.03,_Bergensliga_Autumn_2004_nr_9.md
+        - Runde 10 – 10.11.2004: Resultater/Bergensliga/2004.11.10,_Bergensliga_Autumn_2004_nr_10.md
+        - Runde 11 – 17.11.2004: Resultater/Bergensliga/2004.11.17,_Bergensliga_Autumn_2004_nr_11.md
+        - Runde 12 – 24.11.2004: Resultater/Bergensliga/2004.11.24,_Bergensliga_Autumn_2004_nr_12.md
+        - Runde 13 – 02.12.2004: Resultater/Bergensliga/2004.12.02,_Bergensliga_Autumn_2004_nr_13.md
+        - Runde 14 – 08.12.2004: Resultater/Bergensliga/2004.12.08,_Bergensliga_Autumn_2004_nr_14.md
+        - Runde 15 – 15.12.2004: Resultater/Bergensliga/2004.12.15,_Bergensliga_Autumn_2004_nr_15.md
+      - Vår 2004:
+        - Resultater/Bergensliga/2004-var/index.md
+        - Runde 1 – 28.01.2004: Resultater/Bergensliga/2004.01.28,_Bergensliga_Spring_2004_nr_1.md
+        - Runde 2 – 04.02.2004: Resultater/Bergensliga/2004.02.04,_Bergensliga_Spring_2004_nr_2.md
+        - Runde 3 – 11.02.2004: Resultater/Bergensliga/2004.02.11,_Bergensliga_Spring_2004_nr_3.md
+        - Runde 4 – 18.02.2004: Resultater/Bergensliga/2004.02.18,_Bergensliga_Spring_2004_nr_4.md
+        - Runde 5 – 25.02.2004: Resultater/Bergensliga/2004.02.25,_Bergensliga_Spring_2004_nr_5.md
+        - Runde 6 – 10.03.2004: Resultater/Bergensliga/2004.03.10,_Bergensliga_Spring_2004_nr_6.md
+        - Runde 7 – 17.03.2004: Resultater/Bergensliga/2004.03.17,_Bergensliga_Spring_2004_nr_7.md
+        - Runde 8 – 24.03.2004: Resultater/Bergensliga/2004.03.24,_Bergensliga_Spring_2004_nr_8.md
+        - Runde 9 – 14.04.2004: Resultater/Bergensliga/2004.04.14,_Bergensliga_Spring_2004_nr_9.md
+        - Runde 10 – 21.04.2004: Resultater/Bergensliga/2004.04.21,_Bergensliga_Spring_2004_nr_10.md
+        - Runde 12 – 05.05.2004: Resultater/Bergensliga/2004.05.05,_Bergensliga_Spring_2004_nr_12.md
+        - Runde 13 – 12.05.2004: Resultater/Bergensliga/2004.05.12,_Bergensliga_Spring_2004_nr_13.md
+        - Runde 14 – 20.05.2004: Resultater/Bergensliga/2004.05.20,_Bergensliga_Spring_2004_nr_14.md
+      - Haust 2003:
+        - Resultater/Bergensliga/2003-haust/index.md
+        - Runde 1 – 10.09.2003: Resultater/Bergensliga/2003.09.10,_Bergensliga_Autumn_2003_nr_1.md
+        - Runde 2 – 17.09.2003 (ufullstendig): Resultater/Bergensliga/2003.09.17,_Bergensliga_Autumn_2003_nr_2_(ufullstendig).md
+        - Runde 3 – 24.09.2003: Resultater/Bergensliga/2003.09.24,_Bergensliga_Autumn_2003_nr_3.md
+        - Runde 4 – 01.10.2003: Resultater/Bergensliga/2003.10.01,_Bergensliga_Autumn_2003_nr_4.md
+        - Runde 5 – 08.10.2003: Resultater/Bergensliga/2003.10.08,_Bergensliga_Autumn_2003_nr_5.md
+        - Runde 6 – 15.10.2003: Resultater/Bergensliga/2003.10.15,_Bergensliga_Autumn_2003_nr_6.md
+        - Runde 7 – 23.10.2003: Resultater/Bergensliga/2003.10.23,_Bergensliga_Autumn_2003_nr_7.md
+        - Runde 10 – 26.11.2003: Resultater/Bergensliga/2003.11.26,_Bergensliga_Autumn_2003_nr_10.md
+    - Jærligaen: Resultater/Jærligaen.md
+    - Lindåsligaen:
+      - Resultater/Lindasligaen/index.md
+      - Lindåsligaen vår 2014 – 04.04.2014: Resultater/Lindasligaen/2014.04.04,_Lindasligaen_Spring_2014.md
+      - Lindåsligaen vår 2014 – 21.03.2014: Resultater/Lindasligaen/2014.03.21,_Lindasligaen_Spring_2014.md
+      - Lindåsligaen vår 2014 – 14.03.2014: Resultater/Lindasligaen/2014.03.14,_Lindasligaen_Spring_2014.md
+    - Osloligaen: Resultater/Osloligaen.md
+    - Skiensligaen: Resultater/Skiensligaen.md
+    - Trondheimsligaen: Resultater/Trondheimsligaen.md
+    - Tønsbergligaen: Resultater/Tønsbergligaen.md
+  - Nasjonale turneringar:
+    - NBA-turneringar: Resultater/NBA.md
+    - Noregsmeisterskapen (NM):
+      - Resultater/Norwegian Championships/index.md
+      - NM 2014: Resultater/Norwegian Championships/Norwegian_Championships_2014.md
+      - NM 2012: Resultater/Norwegian Championships/Norwegian_Championships_2012.md
+      - NM 2011: Resultater/Norwegian Championships/Norwegian_Championships_2011.md
+      - NM 2010: Resultater/Norwegian Championships/Norwegian_Championships_2010.md
+      - NM 2009: Resultater/Norwegian Championships/Norwegian_Championships_2009.md
+      - NM 2008: Resultater/Norwegian Championships/Norwegian_Championships_2008.md
+      - NM 2007: Resultater/Norwegian Championships/Norwegian_Championships_2007.md
+      - NM 2006: Resultater/Norwegian Championships/Norwegian_Championships_2006.md
+      - NM 2005: Resultater/Norwegian Championships/Norwegian_Championships_2005.md
+      - NM 2004: Resultater/Norwegian Championships/Norwegian_Championships_2004.md
+      - NM 2003: Resultater/Norwegian Championships/Norwegian_Championships_2003.md
+      - NM 2002: Resultater/Norwegian Championships/Norwegian_Championships_2002.md
+      - NM 2001: Resultater/Norwegian Championships/Norwegian_Championships_2001.md
+      - NM 2000: Resultater/Norwegian Championships/Norwegian_Championships_2000.md
+      - NM 1999: Resultater/Norwegian Championships/Norwegian_Championships_1999.md
+      - NM 1998: Resultater/Norwegian Championships/Norwegian_Championships_1998.md
+      - NM 1994: Resultater/Norwegian Championships/Norwegian_Championships_1994.md
+    - Norway Open:
+      - Resultater/Norway Open/index.md
+      - Norway Open 2014: Resultater/Norway Open/Norway_Open_2014.md
+      - Norway Open 2013: Resultater/Norway Open/Norway_Open_2013.md
+      - Norway Open 2012: Resultater/Norway Open/Norway_Open_2012.md
+    - A2FPK Cup:
+      - Resultater/A2FPK Cup/index.md
+      - A2FPK Cup 2002: Resultater/A2FPK Cup/A2FPK_Cup_2002.md
+      - A2FPK Cup 2001: Resultater/A2FPK Cup/A2FPK_Cup_2001.md
+      - A2FPK Cup 1998: Resultater/A2FPK Cup/A2FPK_Cup_1998.md
+    - Bergen Open:
+      - Resultater/Bergen Open/index.md
+      - Bergen Open 2014: Resultater/Bergen Open/Bergen_Open_2014.md
+      - Bergen Open 2013: Resultater/Bergen Open/Bergen_Open_2013.md
+      - Bergen Open 2012: Resultater/Bergen Open/Bergen_Open_2012.md
+      - Bergen Open 2011: Resultater/Bergen Open/Bergen_Open_2011.md
+      - Bergen Open 2009: Resultater/Bergen Open/Bergen_Open_2009.md
+      - Bergen Open 2008/09: Resultater/Bergen Open/Bergen_Open_2008_09.md
+      - Bergen Open 2008: Resultater/Bergen Open/Bergen_Open_2008.md
+      - Bergen Open 2005: Resultater/Bergen Open/Bergen_Open_2005.md
+      - Bergen Open 2004: Resultater/Bergen Open/Bergen_Open_2004.md
+    - Copa Lørenskog:
+      - Resultater/Copa Lorenskog/index.md
+      - Copa Lørenskog 1999: Resultater/Copa Lorenskog/Copa_Lorenskog_1999.md
+      - Copa Lørenskog 1998: Resultater/Copa Lorenskog/Copa_Lorenskog_1998.md
+      - Copa Lørenskog 1993: Resultater/Copa Lorenskog/Copa_Lorenskog_1993.md
+    - Jæren Open:
+      - Resultater/Jæren Open/index.md
+      - Jæren Open 2014: Resultater/Jæren Open/Jaren_Open_2014.md
+      - Jæren Open 2013/14: Resultater/Jæren Open/Jaren_Open_2013_14.md
+      - Jæren Open 2013: Resultater/Jæren Open/Jaren_Open_2013.md
+      - Jæren Open 2011: Resultater/Jæren Open/Jaren_Open_2011.md
+      - Jæren Open 2010: Resultater/Jæren Open/Jaren_Open_2010.md
+      - Jæren Open 2009/10: Resultater/Jæren Open/Jaren_Open_2009_10.md
+      - Jæren Open 2009: Resultater/Jæren Open/Jaren_Open_2009.md
+      - Jæren Open 2007: Resultater/Jæren Open/Jaren_Open_2007.md
+      - Jæren Open 2006: Resultater/Jæren Open/Jaren_Open_2006.md
+      - Jæren Open 2004: Resultater/Jæren Open/Jaren_Open_2004.md
+      - Jæren Open 2003: Resultater/Jæren Open/Jaren_Open_2003.md
+      - Jæren Open 2002: Resultater/Jæren Open/Jaren_Open_2002.md
+      - Jæren Open 2001: Resultater/Jæren Open/Jaren_Open_2001.md
+      - Jæren Open 2000: Resultater/Jæren Open/Jaren_Open_2000.md
+      - Jæren Open 1999: Resultater/Jæren Open/Jaren_Open_1999.md
+      - Jæren Open 1998: Resultater/Jæren Open/Jaren_Open_1998.md
+    - Kvernaland Open:
+      - Resultater/Kvernaland Open/index.md
+      - Kvernaland Open 2015: Resultater/Kvernaland Open/Kvernaland_Open_2015.md
+      - Kvernaland Open 1999: Resultater/Kvernaland Open/Kvernaland_Open_1999.md
+      - Kvernaland Open 1998: Resultater/Kvernaland Open/Kvernaland_Open_1998.md
+    - Lambertseter Open:
+      - Resultater/Lambertseter Open/index.md
+      - Lambertseter Open 2015: Resultater/Lambertseter Open/Lambertseter_Open_2015.md
+      - Lambertseter Open 2014: Resultater/Lambertseter Open/Lambertseter_Open_2014.md
+      - Lambertseter Open 2012/13: Resultater/Lambertseter Open/Lambertseter_Open_2012_13.md
+      - Lambertseter Open 2012: Resultater/Lambertseter Open/Lambertseter_Open_2012.md
+      - Lambertseter Open 2011: Resultater/Lambertseter Open/Lambertseter_Open_2011.md
+      - Lambertseter Open 2010: Resultater/Lambertseter Open/Lambertseter_Open_2010.md
+      - Lambertseter Open 2009: Resultater/Lambertseter Open/Lambertseter_Open_2009.md
+      - Lambertseter Open 2007: Resultater/Lambertseter Open/Lambertseter_Open_2007.md
+      - Lambertseter Open 2005/06: Resultater/Lambertseter Open/Lambertseter_Open_2005_06.md
+      - Lambertseter Open 2005: Resultater/Lambertseter Open/Lambertseter_Open_2005.md
+      - Lambertseter Open 2003: Resultater/Lambertseter Open/Lambertseter_Open_2003.md
+    - Nidarospokalen:
+      - Resultater/Nidarospokalen/index.md
+      - Nidarospokalen 2008: Resultater/Nidarospokalen/Nidarospokalen_2008.md
+      - Nidarospokalen 2007: Resultater/Nidarospokalen/Nidarospokalen_2007.md
+      - Nidarospokalen 2005: Resultater/Nidarospokalen/Nidarospokalen_2005.md
+      - Nidarospokalen 2003: Resultater/Nidarospokalen/Nidarospokalen_2003.md
+      - Nidarospokalen 2001: Resultater/Nidarospokalen/Nidarospokalen_2001.md
+    - Oslo Open:
+      - Resultater/Oslo Open/index.md
+      - Oslo Open 2011: Resultater/Oslo Open/Oslo_Open_2011.md
+      - Oslo Open 2010: Resultater/Oslo Open/Oslo_Open_2010.md
+      - Oslo Open 2009: Resultater/Oslo Open/Oslo_Open_2009.md
+      - Oslo Open 2008: Resultater/Oslo Open/Oslo_Open_2008.md
+      - Oslo Open 2007: Resultater/Oslo Open/Oslo_Open_2007.md
+      - Oslo Open 2006: Resultater/Oslo Open/Oslo_Open_2006.md
+      - Oslo Open 2005/06: Resultater/Oslo Open/Oslo_Open_2005_06.md
+      - Oslo Open 2004: Resultater/Oslo Open/Oslo_Open_2004.md
+      - Oslo Open 2003: Resultater/Oslo Open/Oslo_Open_2003.md
+      - Oslo Open 2002: Resultater/Oslo Open/Oslo_Open_2002.md
+      - Oslo Open 2001: Resultater/Oslo Open/Oslo_Open_2001.md
+      - Oslo Open 2000: Resultater/Oslo Open/Oslo_Open_2000.md
+      - Oslo Open 1999: Resultater/Oslo Open/Oslo_Open_1999.md
+      - Oslo Open 1998: Resultater/Oslo Open/Oslo_Open_1998.md
+    - Oslo Stiga Cup:
+      - Resultater/Oslo Stiga Cup/index.md
+      - Oslo Stiga Cup 2000: Resultater/Oslo Stiga Cup/Oslo_Stiga_Cup_2000.md
+      - Oslo Stiga Cup 1999: Resultater/Oslo Stiga Cup/Oslo_Stiga_Cup_1999.md
+      - Oslo Stiga Cup 1997: Resultater/Oslo Stiga Cup/Oslo_Stiga_Cup_1997.md
+    - Sandnes Open:
+      - Resultater/Sandnes Open/index.md
+      - Sandnes Open 2006: Resultater/Sandnes Open/Sandnes_Open_2006.md
+      - Sandnes Open 2004: Resultater/Sandnes Open/Sandnes_Open_2004.md
+      - Sandnes Open 2003: Resultater/Sandnes Open/Sandnes_Open_2003.md
+      - Sandnes Open 2002: Resultater/Sandnes Open/Sandnes_Open_2002.md
+      - Sandnes Open 2000: Resultater/Sandnes Open/Sandnes_Open_2000.md
+    - Trondheim Open:
+      - Resultater/Trondheim Open/index.md
+      - Trondheim Open 2014: Resultater/Trondheim Open/Trondheim_Open_2014.md
+      - Trondheim Open 2013: Resultater/Trondheim Open/Trondheim_Open_2013.md
+      - Trondheim Open 2011: Resultater/Trondheim Open/Trondheim_Open_2011.md
+      - Trondheim Open 2010/11: Resultater/Trondheim Open/Trondheim_Open_2010_11.md
+      - Trondheim Open 2010: Resultater/Trondheim Open/Trondheim_Open_2010.md
+      - Trondheim Open 2008: Resultater/Trondheim Open/Trondheim_Open_2008.md
+      - Trondheim Open 2007: Resultater/Trondheim Open/Trondheim_Open_2007.md
+      - Trondheim Open 2006: Resultater/Trondheim Open/Trondheim_Open_2006.md
+      - Trondheim Open 2005: Resultater/Trondheim Open/Trondheim_Open_2005.md
+      - Trondheim Open 2004: Resultater/Trondheim Open/Trondheim_Open_2004.md
+      - Trondheim Open 2003: Resultater/Trondheim Open/Trondheim_Open_2003.md
+      - Trondheim Open 2002: Resultater/Trondheim Open/Trondheim_Open_2002.md
+      - Trondheim Open 2001: Resultater/Trondheim Open/Trondheim_Open_2001.md
+      - Trondheim Open 2000/01: Resultater/Trondheim Open/Trondheim_Open_2000_01.md
+      - Trondheim Open 2000: Resultater/Trondheim Open/Trondheim_Open_2000.md
+      - Trondheim Open 1997: Resultater/Trondheim Open/Trondheim_Open_1997.md
+    - Tønsberg Open:
+      - Resultater/Tonsberg Open/index.md
+      - Tønsberg Open 2008: Resultater/Tonsberg Open/Tonsberg_Open_2008.md
+      - Tønsberg Open 2007: Resultater/Tonsberg Open/Tonsberg_Open_2007.md
+      - Tønsberg Open 2003: Resultater/Tonsberg Open/Tonsberg_Open_2003.md
+      - Tønsberg Open 2002: Resultater/Tonsberg Open/Tonsberg_Open_2002.md
+      - Tønsberg Open 2001: Resultater/Tonsberg Open/Tonsberg_Open_2001.md
+      - Tønsberg Open 2000: Resultater/Tonsberg Open/Tonsberg_Open_2000.md
+    - Volda Open:
+      - Resultater/Volda Open/index.md
+      - Volda Open sommar 2015: Resultater/Volda Open/Volda_Open_Summer_2015.md
+      - Volda Open påske 2015: Resultater/Volda Open/Volda_Open_Easter_2015.md
+      - Volda Open vinter 2014: Resultater/Volda Open/Volda_Open_Winter_2014.md
+      - Volda Open sommar 2014: Resultater/Volda Open/Volda_Open_Summer_2014.md
+      - Volda Open påske 2014: Resultater/Volda Open/Volda_Open_Easter_2014.md
+      - Volda Open sommar 2013: Resultater/Volda Open/Volda_Open_Summer_2013.md
+      - Volda Open påske 2013: Resultater/Volda Open/Volda_Open_Easter_2013.md
+      - Volda Open vinter 2012: Resultater/Volda Open/Volda_Open_Winter_2012.md
+      - Volda Open sommar 2012: Resultater/Volda Open/Volda_Open_Sumer_2012.md
+      - Volda Open vinter 2011: Resultater/Volda Open/Volda_Open_Winter_2011.md
+      - Volda Open sommar 2011: Resultater/Volda Open/Volda_Open_Sumer_2011.md
+      - Volda Open 2010: Resultater/Volda Open/Volda_Open_2010.md
+  - Fleire turneringar i Bergen:
+    - Bergen Championships:
+      - Resultater/Bergen Championships/index.md
+      - Bergen Championships haust 2014 (Krohnengen skole): Resultater/Bergen Championships/2014.11.07,_Bergen_Championships_Autumn_2014_Krohnengen_skole.md
+      - Bergen Championships haust 2014 (studentar): Resultater/Bergen Championships/2014.09.06,_Bergen_Championships_Autumn_2014_Students.md
+      - Bergen Championships haust 2014 (Fana FHS, lag): Resultater/Bergen Championships/2014.08.26,_Bergen_Championships_Autumn_2014_Fana_FHS_teams.md
+      - Bergen Championships vår 2014 (Krohnengen skole): Resultater/Bergen Championships/2014.06.17,_Bergen_Championships_Spring_2014_Krohnengen_skole.md
+      - Bergen Championships vår 2014 (Nordnes skole): Resultater/Bergen Championships/2014.06.13,_Bergen_Championships_Spring_2014_Nordnes_skole.md
+      - Bergen Championships haust 2012 (studentar): Resultater/Bergen Championships/2012.12.08,_Bergen_Championships_Autumn_2012_Students.md
+      - Bergen Championships 2012: Resultater/Bergen Championships/2012.08.04,_Bergen_Championships_2012.md
+      - Bergen Championships vår 2012 (studentar): Resultater/Bergen Championships/2012.03.17,_Bergen_Championships_Spring_2012_Students.md
+      - Bergen Championships haust 2011 (studentar): Resultater/Bergen Championships/2011.11.26,_Bergen_Championships_Autumn_2011_Students.md
+      - Bergen Championships vår 2011 (studentar): Resultater/Bergen Championships/2011.03.24,_Bergen_Championships_Spring_2011_Students.md
+      - Bergen Championships vår 2010 (studentar): Resultater/Bergen Championships/2010.03.25,_Bergen_Championships_Spring_2010_Students.md
+      - Bergen Championships 2000 (studentar): Resultater/Bergen Championships/2000.03.18_Bergen_Championships_2000_Students.md
+    - KM Bergen:
+      - Resultater/KM Bergen/index.md
+      - KM Bergen 2014: Resultater/KM Bergen/2014.06.32,_KM_Bergen_2014.md
+      - KM Bergen 2009: Resultater/KM Bergen/2009.03.14,_KM_Bergen_2009.md
+      - KM Bergen 2008: Resultater/KM Bergen/2008.02.02,_KM_Bergen_2008.md
+      - KM Bergen 2007: Resultater/KM Bergen/2007.01.27,_KM_Bergen_2007.md
+      - KM Bergen 2006: Resultater/KM Bergen/2006.02.18,_KM_Bergen_2006.md
+      - KM Bergen 2005: Resultater/KM Bergen/2005.03.12,_KM_Bergen_2005.md
+    - Skulemeisterskap: Resultater/Skulemeisterskap.md
+    - Bergen Sumarliga:
+      - Resultater/Bergen Sumarliga/index.md
+      - Bergen Sumarliga 2014, runde 3 – 14.08.2014: Resultater/Bergen Sumarliga/2014.08.14,_Bergen_Sumarliga_2014_nr_3.md
+      - Bergen Sumarliga 2014, runde 1 – 13.08.2014: Resultater/Bergen Sumarliga/2014.08.13,_Bergen_Sumarliga_2014_nr_1.md
+      - Bergen Sumarliga 2014, runde 2 – 07.08.2014: Resultater/Bergen Sumarliga/2014.08.07,_Bergen_Sumarliga_2014_nr_2.md
+      - Bergen Sumarliga 2014, runde 1 – 19.06.2014: Resultater/Bergen Sumarliga/2014.06.19,_Bergen_Sumarliga_2014_nr_1.md
+      - Bergen Sumarliga 2014, runde 1 – 19.06.2014 (alternativ versjon): Resultater/Bergen Sumarliga/2014.06.19,_Bergen_Sumarliga_2014.md
+      - Bergen Sumarliga 2013, runde 5 – 08.08.2013: Resultater/Bergen Sumarliga/2013.08.08,_Bergen_Sumarliga_2013_nr_5.md
+      - Bergen Sumarliga 2013, runde 4 – 18.07.2013: Resultater/Bergen Sumarliga/2013.07.18,_Bergen_Sumarliga_2013_nr_4.md
+      - Bergen Sumarliga 2013, runde 3 – 04.07.2013: Resultater/Bergen Sumarliga/2013.07.04,_Bergen_Sumarliga_2013_nr_3.md
+      - Bergen Sumarliga 2013, runde 2 – 27.06.2013: Resultater/Bergen Sumarliga/2013.06.27,_Bergen_Sumarliga_2013_nr_2.md
+      - Bergen Sumarliga 2013, runde 1 – 13.06.2013: Resultater/Bergen Sumarliga/2013.06.13,_Bergen_Sumarliga_2013_nr_1.md
+      - Bergen Sumarliga 2012, runde 5 – 09.08.2012: Resultater/Bergen Sumarliga/2012.08.09,_Bergen_Sumarliga_2012_nr_5.md
+      - Bergen Sumarliga 2012, runde 4 – 05.07.2012: Resultater/Bergen Sumarliga/2012.07.05,_Bergen_Sumarliga_2012_nr_4.md
+      - Bergen Sumarliga 2012, runde 3 – 28.06.2012: Resultater/Bergen Sumarliga/2012.06.28,_Bergen_Sumarliga_2012_nr_3.md
+      - Bergen Sumarliga 2012, runde 2 – 21.06.2012: Resultater/Bergen Sumarliga/2012.06.21,_Bergen_Sumarliga_2012_nr_2.md
+      - Bergen Sumarliga 2012, runde 1 – 14.06.2012: Resultater/Bergen Sumarliga/2012.06.14,_Bergen_Sumarliga_2012_nr_1.md
+      - Bergen Sumarliga 2008, runde 1 – 04.06.2008: Resultater/Bergen Sumarliga/2008.06.04,_Bergen_Sumarliga_2008_nr_1.md
+      - Bergen Sumarliga 2005, runde 7 – 21.07.2005: Resultater/Bergen Sumarliga/2005.07.21,_Bergen_Sumarliga_2005_nr_7.md
+      - Bergen Sumarliga 2005, runde 6 – 05.07.2005: Resultater/Bergen Sumarliga/2005.07.05,_Bergen_Sumarliga_2005_nr_6.md
+      - Bergen Sumarliga 2005, runde 5 – 22.06.2005: Resultater/Bergen Sumarliga/2005.06.22,_Bergen_Sumarliga_2005_nr_5.md
+      - Bergen Sumarliga 2005, runde 4 – 15.06.2005: Resultater/Bergen Sumarliga/2005.06.15,_Bergen_Sumarliga_2005_nr_4.md
+      - Bergen Sumarliga 2005, runde 3 – 08.06.2005: Resultater/Bergen Sumarliga/2005.06.08,_Bergen_Sumarliga_2005_nr_3.md
+      - Bergen Sumarliga 2005, runde 2 – 01.06.2005: Resultater/Bergen Sumarliga/2005.06.01,_Bergen_Sumarliga_2005_nr_2.md
+    - Bergen Training League: Resultater/Bergen_Training_League.md
+    - Bizarro City Internliga:
+      - Resultater/Bizarro City Internliga/index.md
+      - Bizarro City Internliga nr 7 – 25.03.2007: Resultater/Bizarro City Internliga/2007.03.25,_Bizarro_City_Internliga_nr_7.md
+      - Bizarro City Internliga nr 2 – 05.06.2005: Resultater/Bizarro City Internliga/2005.06.05,_Bizarro_City_Internliga_nr_2.md
+      - Bizarro City Internliga nr 1 – 04.06.2005: Resultater/Bizarro City Internliga/2005.06.04,_Bizarro_City_Internliga_nr_1.md
+    - Minde Muthapuckers Training League:
+      - Resultater/Minde Muthapuckers Training League/index.md
+      - Minde Muthapuckers Training League 2015 nr 1: Resultater/Minde Muthapuckers Training League/Minde_Muthapuckers_Training_League_2015_nr_1.md
+      - Minde Muthapuckers Training League 2014 nr 2: Resultater/Minde Muthapuckers Training League/Minde_Muthapuckers_Training_League_2014_nr_2.md
+      - Minde Muthapuckers Training League 2014 nr 1: Resultater/Minde Muthapuckers Training League/Minde_Muthapuckers_Training_League_2014_nr_1.md
+  - Andre:
+    - Andre turneringar:
+      - Resultater/Andre/index.md
+      - Bergens Training 2005 nr 1: Resultater/Andre/2005.03.15,_Bergens_Training_2005_nr_1.md
+      - Fantoft Student Championships 2015: Resultater/Andre/2015.08.26,_Fantoft_Student_Championships_2015.md
+      - Flatøy Open: Resultater/Andre/Flatøy_Open.md
+      - Flatøy Open sommar 2014: Resultater/Andre/Flatøy_Open_Summer_2014.md
+      - Flatøy Open sommar 2015: Resultater/Andre/Flatøy_Open_Summer_2015.md
+      - Fredrikstad Open 2001: Resultater/Andre/Fredrikstad_Open_2001.md
+      - Fredrikstad Open 2002: Resultater/Andre/Fredrikstad_Open_2002.md
+      - Hello! Tablehockey Championships 2016: Resultater/Andre/Hello!_Tablehockey_Championships_2016.md
+      - Isotop Open 2015 nr 1: Resultater/Andre/Isotop_Open_2015_nr_1.md
+      - Jæren Sommerapent 2006: Resultater/Andre/Jaren_Sommerapent_2006.md
+      - Kolvereid Open 1998: Resultater/Andre/Kolvereid_Open_1998.md
+      - Kolvereid Open 1999: Resultater/Andre/Kolvereid_Open_1999.md
+      - Langhus Open 1998: Resultater/Andre/Langhus_Open_1998.md
+      - Langhus Open 1999: Resultater/Andre/Langhus_Open_1999.md
+      - Lørenskog Open 1997: Resultater/Andre/Lorenskog_Open_1997.md
+      - Risvollan Open 2004: Resultater/Andre/Risvollan_Open_2004.md
+      - Skien Open 2004: Resultater/Andre/Skien_Open_2004.md
+      - St. Halvards Vei Open 2008 nr 1: Resultater/Andre/2008.02.27,_St._Halvards_Vei_Open_nr_1.md
+      - Storm Open haust 2013: Resultater/Andre/2013.12.30,_Storm_Open_Autumn_2013.md
+      - Westpoint Resurrection 2007: Resultater/Andre/Westpoint_Resurrection_2007.md
+      - Westpoint Vampires Open 2005: Resultater/Andre/Westpoint_Vampires_Open_2005.md
+      - Westpoint Vampires Open 2005/06: Resultater/Andre/Westpoint_Vampires_Open_2005_06.md
+  - Kvalifisering:
+    - Mesterskapskvalifisering: Resultater/Mesterskapskvalifisering.md
+    - Mesterskapskvalifisering 2017/18: Resultater/Mesterskapskvalifisering201718.md
+- Historie:
+  - Historie/index.md
+  - Historier og personar:
+    - Bordhockey er tsjekke greier: Historie/Bordhockey_er_tsjekke_greier.md
+    - Hest er pølse: Historie/Hest_er_pølse.md
+    - Hvordan bli kvitt gamle spill: Historie/Hvordan_bli_kvitt_gamle_spill.md
+    - I Sentrifuga 1: Historie/I_Sentrifuga_1.md
+    - I Sentrifuga 2: Historie/I_Sentrifuga_2.md
+    - Legenden om Kung Fu Girls: Historie/Legenden_om_Kung_Fu_Girls.md
+    - Loppeopprøret: Historie/Loppeopprøret.md
+    - Månedens dobbeltgjenger på TBHK Web: Historie/Månedens_dobbeltgjenger_på_TBHK_Web.md
+    - Ole Frøslies nasjonale gjennombrudd: Historie/Ole_Frøslies_nasjonale_gjennombrudd.md
+    - Pål Bakken C-kjendis i Plzen: Historie/Pål_Bakken_C-kjendis_i_Plzen.md
+    - Pål Bakken trener treff: Historie/Pål_Bakken_trener_treff.md
+    - Smegmas endelikt: Historie/Smegmas_endelikt.md
+    - Sporty Spice Bakken viser sommerens moter: Historie/Sporty_Spice_Bakken_viser_sommerens_moter.md
+    - Sveklingenes hevn over ruslebiffene: Historie/Sveklingenes_hevn_over_ruslebiffene.md
+    - TBHKs bordhockeyskole – Reiersen: Historie/TBHKs_bordhockeyskole-Reiersen.md
+    - Øyvind Eggens aller første mål: Historie/Øyvind_Eggens_aller_første_mål.md
+  - Turneringsreportasjar:
+    - NM 2002 (reportasje): Resultater/Andre/NM_2002.md
+    - NM lag 2001: Resultater/Andre/NM_lag_2001.md
+    - Øyvind Hansen Testimonial 2006: Historie/Oyvind_Hansen_Testimonial_2006.md
+    - Reportasje TBHK Blot 1999: Historie/Reportasje_TBHK_Blot_1999.md
+    - Reportasje TBHK Blot 2000: Historie/Reportasje_TBHK_Blot_2000.md
+    - Svensk Mesterskap 1996: Resultater/Andre/Svensk_Mesterskap_1996.md
+    - Svensk Mesterskap 2001: Resultater/Andre/Svensk_Mesterskap_2001.md
+    - Terra Spiffs NBA debut: Resultater/Andre/Terra_Spiffs_NBA_debut.md
+  - Rankingar og kåringar:
+    - Ranking: Historie/Ranking.md
+    - Gamle rankinger: Historie/Gamle_rankinger.md
+    - GT vurderer Norge topp-25 tidlig på 2000-tallet: Historie/GT_vurderer_Norge_topp-25_tidlig_på_2000-tallet.md
+    - Liraren rangerer norgeseliten: Historie/Liraren_rangerer_norgeseliten.md
+    - Norges 4 kuleste spillere 1998: Historie/Norges_4_kuleste_spillere_1998.md
+- Turneringsguide:
+  - Turneringsguide/index.md
+  - Generelle retningslinjer: Turneringsguide/Turneringsguide:_Generelle_rettningslinjer.md
+  - Prepping: Turneringsguide/Turneringsguide:_Prepping.md
+  - Turneringsformer: Turneringsguide/Turneringsguide:_Turneringsformer.md
+  - Resultatprogram: Turneringsguide/Turneringsguide:_Resultatprogram.md
+  - Verktøy: Turneringsguide/Verktøy.md
+  - Kantine: Turneringsguide/Turneringsguide:_Kantine.md
+  - Økonomi: Turneringsguide/Turneringsguide:_Økonomi.md
+  - 'Appendix: Spillernes ansvar': Turneringsguide/Turneringsguide:_Appendix_Spillerensansvar.md
+- Lover og regler:
+  - Lover og regler/index.md
+  - Grunnlover for NBA: Lover og regler/Grunnlover_for_Norges_Bordhockeyallianse.md
+  - Spilleregler og turneringsregler for NBA: Resultater/Spilleregler_og_turneringsregler_for_Norges_Bordhockeyallianse.md
+  - Internasjonale spilleregler: Lover og regler/Internasjonale_spilleregler_for_bordhockey.md
+  - Referater fra årsmøtet i NBA: Resultater/Referater_fra_årsmøtet_i_Norges_Bordhockeyallianse.md
+- Puck Awards: Puck Awards/index.md
+- Gjestebok: Gjestebok/index.md
