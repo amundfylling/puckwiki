@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{#- Rounds are called "Runde 4 – 28.01.2016" in the menu. Add league and season to the browser title. -#}
+{% block htmltitle %}
+  {% if page.title and page.title[:6] == "Runde " and page.ancestors | length > 1 %}
+    <title>{{ page.ancestors[1].title }} {{ page.ancestors[0].title | lower }}, {{ page.title | lower }} - {{ config.site_name }}</title>
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
